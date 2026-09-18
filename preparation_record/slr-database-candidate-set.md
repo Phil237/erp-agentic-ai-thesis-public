@@ -1,7 +1,7 @@
-# SLR Database Candidate Set v0.1
+# SLR Database Candidate Set v0.2
 
 **Phase:** 2 — SLR Design  
-**Status:** Candidate set; institutional access must be confirmed before final protocol approval
+**Status:** Institutional-access evidence updated; final database set remains pending protocol/pilot validation
 
 ## 1. Selection principle
 
@@ -13,72 +13,82 @@ The database set should cover three overlapping evidence domains:
 
 No database is being treated as sufficient by itself.
 
-## 2. Candidate core sources
+## 2. TSI access evidence confirmed by the researcher
 
-| Source | Proposed role | Reason for inclusion | Status |
+The researcher has successfully authenticated to:
+
+- **Scopus** — access confirmed.
+- **ScienceDirect** — access confirmed.
+- **Academic Complete** — access confirmed.
+
+The researcher was **not able to log in to EBSCOhost**. This is recorded as an access issue, not as evidence that TSI no longer subscribes to EBSCOhost.
+
+TSI's published materials identify Academic Complete, EBSCOhost, ScienceDirect and Scopus among its electronic databases/resources. TSI's current library page also states that the library provides links to subscribed scientific databases and that electronic resources can be used remotely. Exact 2026 EBSCOhost availability and authentication should therefore be verified with the library if EBSCO is to be included in the final search set.
+
+## 3. Current database roles
+
+| Source | Proposed role | Current access status | Protocol implication |
 |---|---|---|---|
-| Scopus | Broad multidisciplinary core index | Broad scholarly coverage across business, IS, computing and conference literature; useful citation discovery and export. | Candidate core |
-| Web of Science Core Collection | Independent broad citation index | Multidisciplinary journal, conference and book coverage with structured citation links; useful for cross-checking retrieval and citation chaining. | Candidate core |
-| AIS eLibrary | IS-specific source | Direct access to AIS journals, affiliated journals and major IS conference proceedings; highly relevant to the thesis discipline. | Candidate core if accessible |
-| IEEE Xplore | Technology-focused source | Strong coverage of computing, software, cloud, AI and technical conference literature; relevant especially to FaaS/serverless and enterprise architecture. | Candidate supplementary/core depending access |
-| ACM Digital Library | Computing-focused source | Strong coverage of computing and IT research, including AI, software engineering, architecture and conference proceedings. | Candidate supplementary/core depending access |
+| **Scopus** | Broad multidisciplinary core index | **Confirmed accessible** | Core candidate; pilot first |
+| **ScienceDirect** | Publisher/full-text platform with substantial Elsevier coverage | **Confirmed accessible** | Core searchable source candidate; document separately from Scopus to avoid treating publisher coverage as equivalent to an independent index |
+| **Academic Complete** | eBook / background literature source | **Confirmed accessible** | Supporting source; not expected to be the principal peer-reviewed article discovery database |
+| **EBSCOhost** | Aggregated research platform | **Access not working** | Keep as pending; identify which underlying EBSCO databases are available before deciding whether/how to search |
+| Web of Science Core Collection | Independent broad citation index | **Not yet confirmed** | Candidate only if institutional access exists |
+| AIS eLibrary | IS-specific source | **Not yet confirmed** | Candidate only if accessible |
+| IEEE Xplore | Technology-focused source | **Not yet confirmed** | Candidate only if accessible |
+| ACM Digital Library | Computing-focused source | **Not yet confirmed** | Candidate only if accessible |
 
-## 3. Why publisher platforms are not automatically separate core databases
+## 4. Important distinction: EBSCOhost is a platform
 
-ScienceDirect, SpringerLink, Wiley, Taylor & Francis and similar publisher platforms may contain relevant studies, but searching every publisher independently can create unnecessary duplication.
+EBSCOhost should not be recorded in the final protocol as though it were a single homogeneous bibliographic database. If TSI access is confirmed, the protocol should identify the specific EBSCO databases available through the institution and explain which were searched.
 
-They may be used for:
+For the current protocol draft, EBSCOhost therefore remains **pending**, rather than being silently removed or treated as available.
 
-- full-text retrieval;
-- verification of records;
-- targeted supplementary searching where indexing gaps are demonstrated.
+## 5. ScienceDirect and Scopus should be documented separately
 
-Their role should be documented separately if they are searched as discovery sources.
+Scopus is an abstract/citation index, while ScienceDirect is an Elsevier content platform providing access to full-text journals and books. Searching both can therefore serve different purposes, but the protocol should record the exact role of each and the overlap between them.
 
-## 4. Google Scholar
+ScienceDirect should not be described as an independent multidisciplinary index equivalent to Scopus.
 
-Google Scholar may be useful for supplementary discovery and citation chasing, but it should not automatically replace structured bibliographic databases because reproducibility, result stability and export controls differ.
+## 6. Google Scholar and open-access resources
 
-If used, the protocol must define:
+The TSI open-science resource list supplied by the researcher includes resources such as Dimensions, CORE, Google Scholar, OpenAIRE, arXiv and others. These should be treated as **supplementary discovery/open-access resources**, not automatically as substitutes for the structured databases used for the main SLR search.
 
-- exact search strings;
-- date searched;
-- screening limit or stopping rule;
-- how duplicate records are handled;
-- why it adds material coverage beyond the core databases.
+If one is used systematically, the protocol should define its search procedure, date, stopping rule/limit, screening treatment and justification.
 
-## 5. Minimum decision required before final protocol
+## 7. Current working database architecture
 
-Confirm which of the candidate sources are available through the user's university/library access.
+For the next protocol draft, the working architecture is:
 
-The final database set should then be selected using:
+**Primary structured sources**
+- Scopus
+- ScienceDirect
 
-- disciplinary relevance;
-- coverage overlap;
-- technical/AI coverage;
-- ability to export complete bibliographic metadata;
-- citation-search capability;
-- reproducibility of the search interface;
-- institutional access.
+**Supporting source**
+- Academic Complete
 
-## 6. Current recommendation for testing
+**Pending institutional-access candidates**
+- EBSCOhost (with underlying databases to be identified)
+- Web of Science Core Collection
+- AIS eLibrary
+- IEEE Xplore
+- ACM Digital Library
 
-Subject to access, the first pilot should compare:
+**Supplementary discovery/citation sources**
+- Google Scholar
+- Dimensions / CORE / OpenAIRE and other relevant open-science resources
+- Backward and forward citation chaining
 
-**Scopus + Web of Science Core Collection + AIS eLibrary + IEEE Xplore + ACM Digital Library**
-
-The comparison is a pilot design, not a final commitment. Retrieval overlap and unique relevant records should be recorded before the database set is frozen.
-
-## 7. Official source notes
-
-- Scopus describes itself as a multidisciplinary abstract and citation database with broad scholarly coverage.
-- Web of Science Core Collection provides multidisciplinary journal, conference and book coverage with citation linking.
-- AIS eLibrary provides IS journals, affiliated journals and conference proceedings.
-- IEEE Xplore provides technical journals, conference proceedings and related computing/engineering content.
-- ACM Digital Library provides computing and IT literature, including ACM publications and bibliographic records from the broader computing literature.
-
-These descriptions should be treated as source characteristics, not evidence that any one database is objectively superior for this thesis.
+This is a **working architecture**, not the final frozen database set. Final selection should be justified using relevance, coverage, overlap, unique relevant retrieval, export capability, reproducibility and institutional access.
 
 ## 8. Next action
 
-Before running the search pilot, confirm the user's institutional access to each candidate source. The exact database list will then be recorded in the formal SLR protocol and search log.
+Do **not** begin the main SLR screening yet.
+
+First:
+1. draft/pilot the database-specific search strings;
+2. test Scopus and ScienceDirect first;
+3. verify whether EBSCOhost access can be resolved and identify the actual databases behind the platform;
+4. check whether TSI provides access to Web of Science, AIS eLibrary, IEEE Xplore or ACM Digital Library;
+5. compare retrieval overlap and unique relevant records;
+6. freeze the database set and strings in the formal SLR protocol/search log after supervisor review.
