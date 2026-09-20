@@ -3,7 +3,7 @@
 **Phase:** 2 — SLR Design  
 **Status:** Draft for pilot and supervisor review; not frozen  
 **Evidence window:** 2020–2026  
-**Databases currently accessible:** Scopus, ScienceDirect  
+**Database entitlement status:** Scopus full access **not currently verified**; ScienceDirect accessible for browsing/LeapSpace; Academic Complete confirmed  
 **Supporting source:** Academic Complete  
 **Pending:** EBSCOhost and other candidate databases
 
@@ -344,9 +344,9 @@ Caution: This is expected to be noisy. During the pilot, inspect which terms act
 
 ScienceDirect uses a different search system from Scopus. The draft ScienceDirect searches should therefore reproduce the same conceptual logic using its advanced search fields rather than copying Scopus field codes.
 
-For the first pilot, use the Title, Abstract, Keywords field where available in the Advanced Search interface. Record the exact interface label displayed on the day of the search.
+For the first pilot, use the main ScienceDirect search or Advanced Search interface, not LeapSpace. If the Advanced Search form is available, use its Title, Abstract or Keywords field. If the interface exposes a character limit, document it and use a deliberately shortened pilot query rather than splitting one Boolean search into independent AI prompts.
 
-ScienceDirect supports Boolean operators, quoted phrases and wildcards. The search syntax and precedence should be recorded exactly as executed.
+ScienceDirect supports Boolean operators, quoted phrases, wildcards and field searching (including Title-Abstr-Key / TAK). The search syntax and precedence should be recorded exactly as executed. Do **not** copy the Scopus-specific `TITLE-ABS-KEY(...)` wrapper into LeapSpace and treat the output as a database search.
 
 ## 3.2 ScienceDirect S1
 
@@ -713,7 +713,17 @@ After the pilot:
 6. send the protocol + draft/frozen search strings to Dr. Popovs;
 7. begin main screening only after the supervisor review gate.
 
-## 9. Syntax/source notes
+## 9. Pilot-interface correction
+
+The 2026-09-20 pilot exposed an important interface distinction:
+
+- **Scopus Preview** is not evidence of full Scopus search entitlement.
+- **ScienceDirect LeapSpace** is an AI discovery/conversation feature. Its generated synthesis may be useful for terminology and seed discovery, but it does not substitute for a reproducible database query with a recorded result count.
+- The two LeapSpace prompts used during the pilot separated the ERP concept block from the process-agility block. The resulting outputs therefore do not establish the intersection of the two blocks and should not be entered as S1 retrieval results.
+
+The LeapSpace outputs may be retained as exploratory discovery notes only. Any references discovered there must be independently verified in the formal database/search workflow before they enter the review corpus.
+
+## 10. Syntax/source notes
 
 Scopus's current Advanced Search documentation supports field codes such as TITLE-ABS-KEY, Boolean operators and proximity operators such as W/n and PRE/n. It also documents wildcard and phrase-search behaviour.
 
