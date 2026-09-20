@@ -344,39 +344,51 @@ Caution: This is expected to be noisy. During the pilot, inspect which terms act
 
 ScienceDirect uses a different search system from Scopus. The draft ScienceDirect searches should therefore reproduce the same conceptual logic using its advanced search fields rather than copying Scopus field codes.
 
-For the first pilot, use the main ScienceDirect search or Advanced Search interface, not LeapSpace. If the Advanced Search form is available, use its Title, Abstract or Keywords field. If the interface exposes a character limit, document it and use a deliberately shortened pilot query rather than splitting one Boolean search into independent AI prompts.
+For the first pilot, use the main ScienceDirect search or Advanced Search interface, not LeapSpace. If the Advanced Search form is available, use its Title, Abstract or Keywords field. The current interface reports a maximum of 8 Boolean operators for a query. This is a database-interface constraint, not a change to the conceptual SLR architecture.
+
+Where the conceptual S1 string exceeds that limit, implement it as a documented set of logically complete subqueries and merge/deduplicate the returned records. Do **not** split the ERP and process-agility blocks into independent searches and treat their separate outputs as the S1 intersection. Each subquery must retain at least one ERP term group AND one process-agility term group.
 
 ScienceDirect supports Boolean operators, quoted phrases, wildcards and field searching (including Title-Abstr-Key / TAK). The search syntax and precedence should be recorded exactly as executed. Do **not** copy the Scopus-specific `TITLE-ABS-KEY(...)` wrapper into LeapSpace and treat the output as a database search.
 
-## 3.2 ScienceDirect S1
+## 3.2 ScienceDirect S1 — interface-constrained implementation
 
-Use the following conceptual query in the Title/Abstract/Keywords search field:
+The full conceptual S1 logic is:
 
-    (
-    "enterprise resource planning"
-    OR ERP
-    OR "ERP system*"
-    OR "enterprise system*"
-    OR "enterprise information system*"
-    OR "cloud ERP"
-    OR "cloud-based ERP"
-    OR "ERP-enabled"
-    )
+    (ERP / enterprise-system terms) AND (process-agility terms)
+
+The current ScienceDirect interface allows up to 8 Boolean operators in a query. The original S1 contains more than that limit, so it should **not** be entered as one query. The correct implementation is to split each concept block into two synonym groups and run the four cross-combinations below. Each query preserves the required ERP AND process-agility intersection.
+
+Use the **Title, Abstract or Keywords** search field (or the equivalent Title-Abstr-Key/TAK field if exposed by the interface). If the interface accepts the following Boolean syntax, run each query separately and record its exact result count.
+
+### SD-S1a
+
+    ("enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system")
     AND
-    (
-    "business process agility"
-    OR "process agility"
-    OR "business process flexibility"
-    OR "process flexibility"
-    OR "process adaptability"
-    OR "business process adaptability"
-    OR "process reconfiguration"
-    OR "business process reconfiguration"
-    OR "process adaptation"
-    OR "business process adaptation"
-    OR "dynamic process*"
-    OR "agile process*"
-    )
+    ("business process agility" OR "process agility" OR "business process flexibility" OR "process flexibility" OR "process adaptability")
+
+### SD-S1b
+
+    ("enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system")
+    AND
+    ("business process adaptability" OR "process reconfiguration" OR "business process reconfiguration" OR "process adaptation" OR "business process adaptation")
+
+### SD-S1c
+
+    ("enterprise information system" OR "cloud ERP" OR "cloud-based ERP" OR "ERP-enabled")
+    AND
+    ("business process agility" OR "process agility" OR "business process flexibility" OR "process flexibility" OR "process adaptability")
+
+### SD-S1d
+
+    ("enterprise information system" OR "cloud ERP" OR "cloud-based ERP" OR "ERP-enabled")
+    AND
+    ("business process adaptability" OR "process reconfiguration" OR "business process reconfiguration" OR "process adaptation" OR "business process adaptation")
+
+Each query uses exactly 8 Boolean operators (7 OR + 1 AND), staying within the reported ScienceDirect limit. Together, the four queries reproduce the intended cross-product of the two ERP synonym groups and the two process-agility synonym groups. The four result sets should be exported/recorded and then deduplicated before screening.
+
+**Wildcard decision for this pilot:** remove wildcard truncation from S1 rather than replacing it with additional terms. The current S1 terms are already largely phrase-based, and removing truncation keeps the interface-constrained pilot reproducible. If pilot inspection shows that plural/variant forms are being missed, add specific variants in a later documented revision rather than silently changing the query.
+
+**Important:** do not run the ERP block alone and the process-agility block alone as substitutes for S1. That would not test the logical intersection required by RQ1.
 
 ## 3.3 ScienceDirect S2
 
@@ -651,9 +663,9 @@ For each stream and database, record:
 | Database | Scopus / ScienceDirect |
 | Interface | Exact interface/version if visible |
 | Search date | YYYY-MM-DD |
-| Stream | S1–S5 |
-| Search field | e.g. TITLE-ABS-KEY |
-| Exact query | Copy/paste the actual executed string |
+| Stream | S1–S5; for interface-split searches use subquery IDs such as SD-S1a–SD-S1d |
+| Search field | e.g. TITLE-ABS-KEY or ScienceDirect Title/Abstract/Keywords |
+| Exact query | Copy/paste the actual executed string; record each subquery separately when interface limits require decomposition |
 | Date filter | Exact filter used |
 | Other filters | Document type, language, subject area, etc. |
 | Result count | Exact number returned |
@@ -720,6 +732,7 @@ The 2026-09-20 pilot exposed an important interface distinction:
 - **Scopus Preview** is not evidence of full Scopus search entitlement.
 - **ScienceDirect LeapSpace** is an AI discovery/conversation feature. Its generated synthesis may be useful for terminology and seed discovery, but it does not substitute for a reproducible database query with a recorded result count.
 - The two LeapSpace prompts used during the pilot separated the ERP concept block from the process-agility block. The resulting outputs therefore do not establish the intersection of the two blocks and should not be entered as S1 retrieval results.
+- The ScienceDirect Advanced Search interface currently reports a maximum of 8 Boolean operators. This requires interface-constrained decomposition of S1 into complete ERP AND process-agility subqueries (SD-S1a–SD-S1d), not independent concept-block searches. The subqueries must be merged and deduplicated before screening.
 
 The LeapSpace outputs may be retained as exploratory discovery notes only. Any references discovered there must be independently verified in the formal database/search workflow before they enter the review corpus.
 
@@ -727,7 +740,7 @@ The LeapSpace outputs may be retained as exploratory discovery notes only. Any r
 
 Scopus's current Advanced Search documentation supports field codes such as TITLE-ABS-KEY, Boolean operators and proximity operators such as W/n and PRE/n. It also documents wildcard and phrase-search behaviour.
 
-ScienceDirect uses a separate search database from Scopus and primarily provides full-text journal/book content; therefore its searches should be documented independently rather than represented as a duplicate Scopus search.
+ScienceDirect uses a separate search database from Scopus and primarily provides full-text journal/book content; therefore its searches should be documented independently rather than represented as a duplicate Scopus search. Elsevier's current ScienceDirect search guidance states that Advanced Search supports up to 8 Boolean operators, with grouping via parentheses. This interface constraint is documented here as a database-specific implementation decision, not as a change to the underlying SLR concept blocks.
 
 External syntax references used for this draft:
 
