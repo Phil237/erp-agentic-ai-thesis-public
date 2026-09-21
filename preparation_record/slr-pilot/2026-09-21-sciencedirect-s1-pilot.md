@@ -70,3 +70,22 @@ Before freezing S1:
 **Current conclusion:** The four-query S1 implementation is operationally workable in ScienceDirect and has passed an initial known-item retrieval check. The date-filtered pilot counts are **245 / 99 / 44 / 19** for 2020–2027. The listed contemporary seed studies were not found in the inspected result sets, so seed coverage requires investigation. The attached sample PDFs must be assessed before S1 is frozen.
 
 The 2026-09-20 LeapSpace exploratory outputs remain discovery notes only and are not combined with these database retrieval counts.
+
+
+## Known-item retrieval follow-up — 2026-09-21
+
+The user independently searched three contemporary seed studies by title/author in ScienceDirect and could not locate them:
+
+- Jesus & Lima (2021), *Business Processes Reconfiguration Through the Implementation of an Enterprise Resource Planning System* — located externally via Google/Google Scholar/ResearchGate; the supplied article cover identifies Journal of Applied Engineering Science, 19(2), 488–497, DOI 10.5937/jaes0-27393, and displays Scopus indexing.
+- Syamil et al. (2022), *The Positive Impact of ERP Usage on Business Process Outcomes and Organizational Agility* — located externally via ResearchGate, Academia.edu and other web sources.
+- Wang, Xu & She (2022/2023), *Effect of cloud-based information systems on the agile development of industrial business process management* — located externally via ResearchGate.
+
+### Interpretation
+
+These checks establish that the papers exist, but their absence from ScienceDirect search results does **not** constitute a ScienceDirect search failure. The papers may be outside ScienceDirect's indexed journal/content coverage even when a paper is indexed by Scopus or discoverable through Google Scholar.
+
+The Jesus & Lima cover is particularly useful as a reminder that **Scopus indexing and ScienceDirect indexing are distinct coverage questions**. The cover's Scopus logo should not be interpreted as evidence that the article is searchable in ScienceDirect.
+
+Therefore, the three studies should remain **known-item validation seeds for the overall SLR search architecture**, but they should not be used as a reason to modify the ScienceDirect S1 query unless their ScienceDirect indexing/searchability is independently established.
+
+The next validation target is the database for which they are expected to be indexed (especially Scopus, once institutional access is resolved).
