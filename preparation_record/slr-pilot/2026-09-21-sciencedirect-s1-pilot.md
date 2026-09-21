@@ -3,7 +3,7 @@
 **Status:** Pilot evidence recorded; S1 not yet frozen  
 **Database:** ScienceDirect  
 **Interface:** Main ScienceDirect search / Advanced Search  
-**Search window shown during pilot:** interface default ranges visible in screenshots (not yet restricted to final 2020–2026 evidence window)  
+**Pilot date filter:** 2020–2027 (as applied by the user; 2027 is future relative to the current 2026 pilot date and should be checked/standardised before final protocol freeze)  
 **Purpose:** Test interface-compatible S1 retrieval, known-item retrieval, and vocabulary/noise before freezing the search.
 
 ## 1. Interface-constrained S1 implementation
@@ -24,7 +24,7 @@ This preserves the logical intersection. The four result sets must ultimately be
 | SD-S1a | 458 | 2026-09-21 screenshot | Retrieves the historical seed **“Influence of ERP systems on business process agility”** (Seethamraju & Diatha, 2013), confirming known-item retrieval for the core ERP/agility terminology. |
 | SD-S1b | 195 | 2026-09-21 screenshot | Retrieves ERP literature using the second process-agility synonym group; visible top result is older ERP implementation literature, indicating the query is not restricted to the final evidence window yet. |
 | SD-S1c | 96 | 2026-09-21 screenshot | Retrieves records using the second enterprise-system/ERP group with the first agility group. Visible result includes **“Developing business process agility: Evidence from inter-organizational information systems of airlines and travel agencies”** (2022), which is relevant to process agility but requires eligibility inspection for ERP-specific relevance. |
-| SD-S1d | 38 | 2026-09-21 screenshot | Smallest retrieval set. Visible results include older process-adaptation / enterprise-information-system literature; final eligibility and date filtering remain pending. |
+| SD-S1d | 38 | 2026-09-21 screenshot | Smallest retrieval set. Visible results include older process-adaptation / enterprise-information-system literature; the screenshot was taken before the 2020–2027 filter was applied. |
 
 ## 3. Interpretation
 
@@ -36,9 +36,11 @@ Its publication date does **not** make it part of the primary 2020–2026 eviden
 
 ### Date-window status
 
-The screenshots show broad/default year ranges (including years before 2020). This is appropriate for the vocabulary/known-item pilot and should not yet be interpreted as the final SLR retrieval count for the 2020–2026 evidence base.
+The user subsequently applied a **2020–2027** year filter and recorded the following counts: **SD-S1a = 245; SD-S1b = 99; SD-S1c = 44; SD-S1d = 19**.
 
-After the search logic is validated, the final evidence-window filter must be applied consistently and the resulting counts recorded separately.
+These are the current date-filtered pilot counts. They should not yet be treated as the final SLR corpus size because the four result sets may overlap and because the protocol currently defines the primary evidence window as **2020–2026**. The 2027 endpoint appears to have been selected by the interface/user during the pilot; before protocol freeze, standardise the final endpoint to the agreed study period and document the reason.
+
+The historical seed retrieval and the date-filtered retrieval should remain separately documented.
 
 ### Scope/noise signal
 
@@ -56,15 +58,15 @@ No inclusion decision should be made from title alone.
 
 Before freezing S1:
 
-1. Apply the agreed 2020–2026 evidence-window filter to each subquery and record the filtered counts separately.
-2. Check whether the known 2021/2022 ERP/process studies in the seed set are retrieved where ScienceDirect indexes them.
-3. Inspect a small, consistent sample of top results from each subquery for precision/noise.
+1. Standardise the final evidence-window endpoint (the user applied 2020–2027 in the pilot; the working protocol currently states 2020–2026) and rerun counts if necessary.
+2. Check whether the known 2021/2022 ERP/process studies in the seed set are retrieved where ScienceDirect indexes them; the user did not find the listed seed studies in the inspected result sets.
+3. Inspect the attached sample PDFs for relevance/noise and classify them against the scope boundaries.
 4. Export or otherwise capture the four result sets if ScienceDirect permits, then deduplicate across SD-S1a–SD-S1d.
 5. Record any false negatives or missing terminology before revising the concept dictionary.
-6. Do not yet treat the four raw counts as a single corpus size; overlap is unknown until deduplication.
+6. Do not yet treat the four date-filtered counts as a single corpus size; overlap is unknown until deduplication.
 
 ## 5. Methodological disposition
 
-**Current conclusion:** The four-query S1 implementation is operationally workable in ScienceDirect and has passed an initial known-item retrieval check. It is not yet frozen because precision, date-filtered counts, overlap, and seed coverage still need to be assessed.
+**Current conclusion:** The four-query S1 implementation is operationally workable in ScienceDirect and has passed an initial known-item retrieval check. The date-filtered pilot counts are **245 / 99 / 44 / 19** for 2020–2027. The listed contemporary seed studies were not found in the inspected result sets, so seed coverage requires investigation. The attached sample PDFs must be assessed before S1 is frozen.
 
 The 2026-09-20 LeapSpace exploratory outputs remain discovery notes only and are not combined with these database retrieval counts.
