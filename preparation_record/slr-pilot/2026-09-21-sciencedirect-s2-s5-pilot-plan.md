@@ -1,13 +1,13 @@
 # ScienceDirect S2–S5 Pilot Plan — 2026-09-21
 
-**Status:** Ready for user execution  
+**Status:** Pilot execution in progress  
 **Database:** ScienceDirect  
 **Interface:** Main ScienceDirect search / Advanced Search  
 **Purpose:** Pilot the capability (S2), FaaS/serverless (S3), Agentic AI (S4), and mechanism/context (S5) streams before freezing the operational search strings.
 
 ## User action required
 
-Run the **11 pilot queries below** in ScienceDirect.
+Run the **13 pilot queries below** in ScienceDirect.
 
 For every query:
 
@@ -20,7 +20,7 @@ For every query:
 7. If a query returns zero/fewer than ~5 results, do not immediately change it; record that result and continue.
 8. Send the counts/screenshots back for analysis. Do not start screening the records.
 
-The queries deliberately use only 5 Boolean operators each, staying below the ScienceDirect Advanced Search limit of 8 documented by Elsevier. citeturn0search12turn0search13
+The queries deliberately use only 5 Boolean operators each, staying below the ScienceDirect Advanced Search limit of 8 documented by Elsevier.
 
 ---
 
@@ -136,9 +136,9 @@ Do not treat historical "intelligent agent" literature as Agentic AI merely beca
 
 | ID | Query | 2020–2026 count | First ~10–20 results: relevance/noise | Notes |
 |---|---|---:|---|---|
-| SD-S2a | Capability | | | |
-| SD-S2b | Integration/interoperability | | | |
-| SD-S2c | Automation/orchestration | | | |
+| SD-S2a | Capability | **50** | Preliminary visual inspection: mixed; direct ERP/IT-capability items appear, but broader dynamic-capability/IT-governance literature is also present. | First visible records include an ERP bibliometric framework, IT governance/IT capability, and IT-enabled dynamic capabilities. |
+| SD-S2b | Integration/interoperability | **54** | Preliminary visual inspection: mixed; direct ERP/integration material appears, alongside broader ERP adoption and IT-capability records. | First visible records include an ERP bibliometric framework, ERP adoption, and IT governance/IT capability. |
+| SD-S2c | Automation/orchestration | **42** | Preliminary visual inspection: mixed/noisy; ERP/process material is present, but orchestration also retrieves broader non-ERP organisational studies. | First visible records include an ERP bibliometric framework, ERP adoption, and an entrepreneurial-orchestration study. |
 | SD-S3a | FaaS/serverless + agility | | | |
 | SD-S3b | Serverless terminology | | | |
 | SD-S3c | FaaS + enterprise workflow | | | |
@@ -150,7 +150,17 @@ Do not treat historical "intelligent agent" literature as Agentic AI merely beca
 | SD-S5c | Coordination/competence | | | |
 | SD-S5d | Institutional/regulatory | | | |
 
-**Note:** The table contains 13 rows because S5 has four mechanism probes; the execution batch therefore contains **13 queries**, not 11.
+## Preliminary interpretation of S2
+
+The first three S2 counts are all moderate (**42–54 records**) rather than sparse. The visible results suggest that S2 is retrieving a mixture of:
+
+- directly relevant ERP/capability literature;
+- ERP adoption/implementation literature that may become relevant to RQ3 rather than RQ2;
+- broader IT capability, dynamic capability, governance, or orchestration studies that may not establish ERP-enabled process agility.
+
+This is **not yet sufficient evidence to narrow S2**. The key next check is whether the first ~10–20 results show enough distinctive, phenomenon-relevant literature and how much overlap exists among S2a, S2b, S2c and S1.
+
+The current counts should be treated as **pilot retrieval counts**, not as the final SLR corpus size.
 
 ## What happens after execution
 
