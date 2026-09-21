@@ -34,13 +34,18 @@ A study should normally enter the core review only when it contributes evidence 
 
 Where a study addresses a peripheral concept but provides no material evidence for these questions, it should normally be excluded or retained only as background literature outside the core SLR corpus.
 
-## Open decisions for protocol v1.0
+## Protocol decisions now drafted for supervisor review
 
-- Exact databases and indexing coverage.
-- Whether and how grey/practitioner evidence will be included.
-- Exact operational definition of Agentic AI for screening.
-- Exact operational definition and synonym set for ERP-enabled process agility.
-- Whether a separate capability block belongs in the core Boolean search or should be handled through supplementary searches/citation chaining.
-- Quality-assessment instrument appropriate to the mixed evidence designs expected.
+- Formal operational database: ScienceDirect; Scopus/EBSCO access limitations documented; Academic Complete supplementary.
+- Core scholarly publication types: peer-reviewed journal articles and relevant peer-reviewed conference papers/proceedings.
+- Reviews: secondary evidence for terminology, mapping and citation chaining; not independent primary observations where underlying studies are included.
+- Grey/practitioner evidence: excluded from the core corpus by default.
+- Working language rule: English-language full text.
+- Agentic AI screening: contemporary agentic/autonomous enterprise-process relevance required; historical intelligent-agent terminology is not sufficient.
+- ERP-enabled process agility: remains a provisional construct to be refined by the SLR evidence.
+- Capability searches: representative S2 targeted streams plus S3/S4 sensitivity routes; no full synonym cross-product before supervisor review.
+- Quality appraisal: MMAT 2018 for eligible empirical studies; structured credibility/relevance assessment for eligible conceptual/theoretical papers; no single overall score.
+- Screening: controlled exclusion taxonomy, calibration set, single-reviewer transparency measures.
+- PRISMA 2020: reporting workflow documented separately.
 
-These decisions must be resolved before the main screening stage and documented in the formal SLR protocol.
+These remain subject to supervisor review before main screening.
