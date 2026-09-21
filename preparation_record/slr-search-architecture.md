@@ -1,7 +1,7 @@
-# SLR Search Architecture v0.1
+# SLR Search Architecture v0.2
 
 **Phase:** 2 — Systematic Literature Review Design  
-**Status:** Working design for supervisor review  
+**Status:** Working design for supervisor review; operational source set constrained by verified access  
 **Primary evidence window:** 2020–2026
 
 ## 1. Purpose
@@ -10,7 +10,7 @@ This document defines the architecture for locating literature relevant to RQ1�
 
 The search strategy is deliberately **multi-stream and concept-block based**. A single giant Boolean query is not treated as the default because the three RQs require different kinds of evidence and some constructs—especially organisational mechanisms and emerging Agentic AI terminology—are unlikely to be captured reliably by one fixed query.
 
-PRISMA 2020 requires the final review to report the full search strategy for each database/source, including limits and filters. The final database-specific strings will therefore be recorded separately after the concept blocks are piloted and translated to each interface.
+PRISMA 2020 requires the final review to report the full search strategy for each database/source, including limits and filters. The final database-specific strings will therefore be recorded separately after the concept blocks are piloted and translated to each interface. The conceptual architecture is retained even where an intended database cannot be operationally searched.
 
 ## 2. Search architecture principle
 
@@ -275,7 +275,24 @@ would retrieve only studies using all of those concepts simultaneously. That wou
 
 The multi-stream design preserves breadth while allowing focused sensitivity searches.
 
-## 6. Initial database-translation principle
+## 6. Operational source strategy
+
+The intended multi-database design was constrained by verified institutional access during the access-validation period.
+
+### Formal database retrieval
+
+- **ScienceDirect:** accessible and used for formal operational searching.
+- **Scopus:** institutional/full access not verified; Scopus Preview is not treated as a formal Scopus search.
+- **EBSCO:** not operationally available because TSI Library confirmed that remote access requires National Library of Latvia registration, which the researcher cannot currently complete remotely.
+
+### Supplementary sources
+
+- **Academic Complete:** accessible; used as a supplementary scholarly/full-text source rather than treated as a multidisciplinary citation index.
+- **Citation chaining and scholarly discovery:** used to identify and verify candidate studies, with every candidate subject to the same eligibility criteria.
+
+These constraints affect coverage, not the research questions or conceptual search architecture. They must be reported explicitly in the final methodology.
+
+## 7. Initial database-translation principle
 
 The conceptual blocks will be translated into database-specific syntax after the database set is confirmed.
 
@@ -288,7 +305,7 @@ Expected field strategy:
 
 The final protocol must preserve the exact string actually run in each database, rather than reporting only a generic master query.
 
-## 7. Search-pilot and validation procedure
+## 8. Search-pilot and validation procedure
 
 Before supervisor submission of the final draft search strings:
 
@@ -305,7 +322,7 @@ Before supervisor submission of the final draft search strings:
 
 PRISMA 2020 specifically recommends reporting full search strategies and describing how search terms were developed and validated.
 
-## 8. Seed-study validation set
+## 9. Seed-study validation set
 
 The following sources are useful for terminology and search-pilot validation. They are not automatically part of the final evidence corpus:
 
@@ -317,7 +334,7 @@ The following sources are useful for terminology and search-pilot validation. Th
 
 The pre-2020 Seethamraju study is a terminology/validation seed and does not override the 2020–2026 primary evidence window.
 
-## 9. Search decision rules
+## 10. Search decision rules
 
 - Do not add terms merely because they produce more results.
 - Do not remove a term merely because it produces a large result set; first inspect relevance and false positives.
@@ -329,16 +346,17 @@ The pre-2020 Seethamraju study is a terminology/validation seed and does not ove
 - Treat citation chaining as a supplementary retrieval method, not as an excuse to abandon systematic database searching.
 - A technology is relevant because the included evidence connects it to ERP-enabled process agility, not because it is fashionable or technically novel.
 
-## 10. Current status
+## 11. Current status
 
-**Architecture status: Working v0.1.**
+**Architecture status: Working v0.2.**
+
+The conceptual search architecture is retained. The operational formal database set is currently limited to ScienceDirect because institutional Scopus access could not be verified and EBSCO access is not currently available.
 
 The next protocol tasks are:
 
-1. confirm the database set and access;
-2. build the synonym dictionary;
-3. pilot S1–S5;
-4. inspect retrieval quality;
-5. freeze draft strings;
-6. complete eligibility criteria;
-7. send the protocol and draft strings to Dr. Popovs before main screening.
+1. complete the ScienceDirect S1–S5 pilot;
+2. inspect retrieval quality and seed-study coverage;
+3. freeze the accessible database strings;
+4. finalise eligibility, screening and quality-appraisal rules;
+5. maintain the documented Scopus/EBSCO access limitation;
+6. send the SLR protocol and database-specific search strings to Dr. Popovs before main screening.
