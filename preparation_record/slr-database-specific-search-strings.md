@@ -1,11 +1,11 @@
-# Database-Specific SLR Search Strings — Draft v0.1
+# Database-Specific SLR Search Strings — Draft v0.2
 
 **Phase:** 2 — SLR Design  
 **Status:** Draft for pilot and supervisor review; not frozen  
 **Evidence window:** 2020–2026  
-**Database entitlement status:** Scopus full access **not currently verified**; ScienceDirect accessible for browsing/LeapSpace; Academic Complete confirmed  
-**Supporting source:** Academic Complete  
-**Pending:** EBSCOhost and other candidate databases
+**Database entitlement status:** ScienceDirect accessible for formal searching; Scopus full institutional access **not verified**; EBSCO unavailable for current operational use; Academic Complete confirmed as supplementary source  
+**Formal database:** ScienceDirect  
+**Supplementary sources:** Academic Complete, scholarly discovery and citation chaining
 
 ## 1. Purpose
 
@@ -713,7 +713,7 @@ Do not optimise solely for result volume.
 
 # 8. Current status
 
-Draft v0.1 — ready for pilot execution, not ready for final SLR screening.
+Draft v0.2 — ScienceDirect is the current formal database; search strings remain subject to pilot validation and supervisor review. Main screening has not started.
 
 After the pilot:
 
