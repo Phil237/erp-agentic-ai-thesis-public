@@ -9,7 +9,7 @@ Author: Ajugonyi Ekwebe Phelim. Programme: Master of Management of Information S
 | Folder | Content |
 |---|---|
 | `evidence/` | Evidence of the implementation process and results: preparation plan, supervision log, data sets, source code, feedback, version history, grey literature log. Start with `evidence/README.md`. |
-| `manuscript/` | Current text of the Introduction, Chapters One to Three, appendices and references, the figures, a typeset PDF, and the outline for Chapters Four and Five. |
+| `manuscript/` | Current text of the Introduction, Chapters One to Five, appendices and references, the figures, a typeset PDF, and the planning outline for Chapters Four and Five. |
 | `preparation_record/` | Early design drafts of the review protocol and search strategy, kept as written at the time. Where they differ from Chapter One and Appendix A, the thesis is the authoritative version. |
 
 ## Checking the numbers
@@ -18,7 +18,7 @@ Run `python3 evidence/04_Source_Code/verify_counts.py`. It recomputes the screen
 
 ## Status
 
-The thesis is in progress. Chapters Four and Five are not yet written. The repository will be updated as the work is completed.
+The thesis is in progress. Chapters One to Three are approved by the supervisor. Chapters Four and Five are first drafts and are still under review. The repository will be updated as the work is completed.
 
 ## Rights
 

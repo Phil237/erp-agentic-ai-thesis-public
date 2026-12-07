@@ -97,7 +97,7 @@ It explains why the cloud and serverless literature has not contributed to the q
 
 ## 3.7 Relationship to theory
 
-The theoretical position adopted for this thesis is stated in the project's positioning note and is applied, not re-argued, here.
+This section states the theoretical position adopted for the thesis and the use made of each theory. It applies the position and does not argue it afresh.
 
 Social systems theory supplies the primary lens: the ERP is a formally rational subsystem whose logic is transactional consistency, and the process is the point at which that logic meets the substantive rationality of operational work. Adaptation is therefore always a translation between two rationalities, and a failure of agility is frequently a failure of translation and not of technology. This is what Wijnhoven et al. (2023) observe as workaround practice, and it is why the framework places integrity constraints in Layer 1 rather than treating them as obstacles.
 
