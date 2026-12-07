@@ -1,0 +1,173 @@
+9236b44 | 2026-12-06 | Restore background and rationale in the Introduction
+2bcff6f | 2026-12-06 | Clear label and footnote collisions in Figures 3.1 and 3.2
+cc67b2c | 2026-12-06 | Add figures and typeset Milestone 1 package
+ead353a | 2026-12-06 | Add Milestone 1 manuscript: Introduction, Chapters One to Three, Appendices A, C, D, cover note
+c8f133a | 2026-12-06 | Record audited full-text eligibility on 125 PDFs and working PRISMA
+7ab7c17 | 2026-12-06 | Record 6 Dec evening interim M1 package with chapter drafts
+6109313 | 2026-12-06 | Add 6 Dec 2026 interim M1 inventory and status update
+cf22066 | 2026-12-05 | docs: add November 30 supervisor feedback actions
+bab412f | 2026-12-05 | docs: update supervisor communication chronology through December 5
+8dfe601 | 2026-12-05 | docs: update thesis recovery roadmap and current evidence audit
+4d7e8a8 | 2026-12-05 | docs: link current thesis status and Work handoff
+d65edab | 2026-12-05 | docs: add end-to-end ChatGPT Work thesis handoff prompt
+8959d39 | 2026-12-05 | docs: consolidate thesis chronology and supervisor communications
+b466463 | 2026-12-05 | docs: record current thesis integrity status and completion gate
+dd27c23 | 2026-12-02 | docs: track supervisor feedback implementation at milestone 1
+ab14edf | 2026-12-02 | docs: record milestone 1 execution status
+151ad42 | 2026-12-02 | docs: record provisional milestone 1 theory fit decision
+cfb57d7 | 2026-12-02 | docs: record milestone 1 source reconciliation audit
+bb4e65e | 2026-12-01 | docs: record supervisor feedback and actionable research controls
+f0d796c | 2026-11-30 | docs: update thesis repository status and next steps
+8cee5f0 | 2026-11-30 | docs: record thesis status and repository reconciliation risks
+12365a3 | 2026-11-30 | docs: replace outdated roadmap with pre-defence recovery plan
+3cee97f | 2026-09-21 | docs: refresh SLR governance index and access status
+f26391c | 2026-09-21 | docs: record protocol finalisation decisions
+a8fcc4a | 2026-09-21 | docs: complete SLR protocol preparation artifacts
+fa29ff9 | 2026-09-21 | docs: update SLR protocol boundary decisions
+7322f9b | 2026-09-21 | docs: finalise draft screening appraisal and reporting rules
+4cd8f9b | 2026-09-21 | docs: add study dataset schema
+56868a5 | 2026-09-21 | docs: add PRISMA reporting workflow
+22e4952 | 2026-09-21 | docs: add SLR quality appraisal plan
+0593fc5 | 2026-09-21 | docs: add SLR screening procedure
+2b60804 | 2026-09-21 | docs: update supervisor email with SLR pilot status
+93a4963 | 2026-09-21 | docs: mark S2-S5 pilot complete
+8b5ea59 | 2026-09-21 | docs: integrate S2-S5 pilot into SLR protocol
+c9aa0c6 | 2026-09-21 | docs: record completed S2-S5 pilot decisions
+a4aa597 | 2026-09-21 | docs: prepare ScienceDirect operational search strategy
+2ef24d3 | 2026-09-21 | docs: analyse ScienceDirect S2-S5 pilot
+a42e66c | 2026-09-21 | Record S2-S5 pilot syntax and result decisions
+9bcf61b | 2026-09-21 | Record S3-S5 ScienceDirect pilot results and syntax constraints
+75150ec | 2026-09-21 | Record ScienceDirect S2 pilot results
+de7c696 | 2026-09-21 | Record compact S2-S5 pilot strategy
+e4c6d44 | 2026-09-21 | Prepare ScienceDirect S2-S5 pilot execution plan
+a71c85d | 2026-09-21 | Update supervisor draft with database-access limitation
+44638f8 | 2026-09-21 | Record operational SLR source-set decision
+32be635 | 2026-09-21 | Document verified SLR database access constraints
+3720c73 | 2026-09-21 | Update SLR roadmap for database-access decision and protocol draft
+8ac7783 | 2026-09-21 | Revise database search plan to reflect verified access constraints
+2080e47 | 2026-09-21 | Update SLR workbench with verified database-access position
+7e200c7 | 2026-09-21 | Update SLR search architecture for confirmed database-access constraints
+cf3dae4 | 2026-09-21 | Add SLR Protocol v1.0 draft with database access constraints
+c42c1b6 | 2026-09-21 | Document ScienceDirect known-item follow-up and indexing distinction
+cb0c896 | 2026-09-21 | Audit ScienceDirect S1 pilot sample PDFs
+147687f | 2026-09-21 | Update ScienceDirect S1 pilot with filtered counts and seed-coverage result
+bcaba12 | 2026-09-21 | Record ScienceDirect S1 pilot retrieval results
+a1fa493 | 2026-09-21 | Record ScienceDirect S1 pilot results and observations
+4026b83 | 2026-09-21 | Record ScienceDirect Boolean-limit search decision
+edd1cbf | 2026-09-21 | Document ScienceDirect Boolean limit and split S1 pilot queries
+0d20a5b | 2026-09-20 | Document exploratory LeapSpace search pilot
+08d4898 | 2026-09-20 | Correct SLR pilot interface and access-status documentation
+260eb0e | 2026-09-20 | Record database access and pilot-interface findings
+f3bef11 | 2026-09-19 | Update SLR roadmap after database access and search draft
+23f50ec | 2026-09-19 | Index database-specific SLR search strings
+b603056 | 2026-09-19 | Add draft database-specific SLR search strings
+8fdb6b3 | 2026-09-18 | Record confirmed TSI database access status
+b96ea6a | 2026-09-18 | Update SLR database set with confirmed TSI access
+aea0ebf | 2026-09-18 | Record candidate database architecture
+89abf15 | 2026-09-18 | Track database candidate selection and access confirmation
+b914544 | 2026-09-18 | Add database candidate artefact to governance index
+f35702a | 2026-09-18 | Add candidate SLR database set
+e6bc1b0 | 2026-09-18 | Record SLR search architecture decisions
+c08fecf | 2026-09-18 | Index SLR search architecture artefacts
+0031e5c | 2026-09-18 | Advance Phase 2 search architecture tasks
+d3bf12c | 2026-09-18 | Develop SLR workbench search architecture
+0fe95dd | 2026-09-18 | Add SLR search concept dictionary v0.1
+1ce0552 | 2026-09-18 | Add SLR search architecture v0.1
+42d33b6 | 2026-09-18 | Record supervisor clearance and Phase 2 SLR design decisions
+e239a7d | 2026-09-18 | Open Phase 2 SLR design after supervisor clearance
+1ee8439 | 2026-09-18 | Document Phase 2 SLR workbench and supervisor gate
+5e4e0b3 | 2026-09-18 | Update Phase 2 governance index
+fcd55a2 | 2026-09-18 | Add SUP-002 supervisor response draft
+a413ee9 | 2026-09-18 | Open Phase 2 SLR design workbench
+45f6592 | 2026-09-18 | Add SLR evidence model and traceability rules
+da6e05e | 2026-09-18 | Add RQ-to-evidence matrix for SLR design
+f4957f0 | 2026-09-18 | Add SLR scope boundary matrix
+af1a842 | 2026-09-18 | Record supervisor Introduction review and SLR guidance
+36c1f13 | 2026-09-18 | Record supervisor review and Phase 2 clearance
+9a0babc | 2026-09-18 | Correct RQ4 remnants after supervisor review
+7b6cfea | 2026-08-28 | Consolidate RQs into current three-question formulation
+8d65216 | 2026-08-28 | Align Introduction with three-RQ SLR structure
+c61c3fa | 2026-08-27 | Point M1 email to Introduction foundation v0.3
+4d4d54e | 2026-08-27 | Mark Introduction foundation as v0.3
+da4c81a | 2026-08-27 | Clarify figure source and maintenance workflow
+ad15cfa | 2026-08-27 | Update M1 email with current three-RQ formulation
+4a5412a | 2026-08-27 | Clarify supervisor folder usage and current M1 package
+71536ce | 2026-08-27 | Update project guide for RQs v1.1 and SLR workflow
+99f3450 | 2026-08-27 | Correct roadmap to three RQs and four-part thesis structure
+bd07bdd | 2026-08-27 | Remove superseded Conclusion folder structure
+7ac7836 | 2026-08-27 | Remove superseded Chapter Four structure
+46557bf | 2026-08-27 | Remove superseded Chapter Three structure
+5c26436 | 2026-08-27 | Remove superseded Chapter Two structure
+ab11c1f | 2026-08-27 | Remove superseded Chapter One structure
+9674e35 | 2026-08-27 | Remove superseded Chapter One structure
+44a16d5 | 2026-08-27 | Create standalone Conclusion manuscript placeholder
+e8b19a9 | 2026-08-27 | Create standalone Conclusion structure
+1f81348 | 2026-08-27 | Create Part Four discussion manuscript placeholder
+ac6f69c | 2026-08-27 | Create Part Four discussion structure
+9e0764c | 2026-08-27 | Create Part Three framework manuscript placeholder
+d54ad32 | 2026-08-27 | Create Part Three framework structure
+cc7736e | 2026-08-27 | Create Part Two findings manuscript placeholder
+074c915 | 2026-08-27 | Create Part Two systematic findings structure
+184827e | 2026-08-27 | Create Part One methodology manuscript placeholder
+5dfc1ac | 2026-08-27 | Create Part One SLR methodology structure
+d437608 | 2026-08-27 | Clarify Introduction scope and drafting workflow
+f213592 | 2026-08-27 | Update thesis manuscript structure and folder usage
+bfb37b1 | 2026-08-27 | Correct thesis structure and SLR evidence model
+6980c5a | 2026-08-27 | Align M1 report with RQs v1.1 and four-part thesis structure
+72e142b | 2026-08-27 | Revise Introduction to RQs v1.1 and correct thesis structure
+e632983 | 2026-08-27 | Record RQ consolidation and SLR manuscript ordering decisions
+49e9792 | 2026-08-27 | Align blueprint with SLR order and RQs v1.1
+e45394e | 2026-08-27 | Update RQs to v1.1 with three primary questions
+d9170a7 | 2026-08-27 | Add editable vector rendering of Introduction research-focus figure
+c81945c | 2026-08-27 | Record standalone Introduction structure and deferred formatting decision
+6c95099 | 2026-08-27 | Correct roadmap to standalone Introduction and approved chapter milestones
+6fe94f7 | 2026-08-27 | Refine M1 report into concise supervisor-facing research summary
+1402fa6 | 2026-08-27 | Align feedback log terminology with standalone Introduction structure
+3bc206c | 2026-08-27 | Record both M1 supervisor deliverables
+99c26d3 | 2026-08-27 | Update M1 email to include Introduction foundation draft
+73244ad | 2026-08-27 | Remove incorrect Chapter 1 Introduction path after structure correction
+3df4482 | 2026-08-27 | Create correct Chapter One manuscript entry point
+b1af7d9 | 2026-08-27 | Create Chapter Five workspace and usage guidance
+0ebcad2 | 2026-08-27 | Create Chapter Four workspace and usage guidance
+5e2dabe | 2026-08-27 | Create Chapter Three workspace and usage guidance
+596118e | 2026-08-27 | Create Chapter Two workspace and usage guidance
+a5c06e4 | 2026-08-27 | Create Chapter One workspace and usage guidance
+4503ff1 | 2026-08-27 | Add editable Introduction research-focus figure source
+238fb90 | 2026-08-27 | Add Introduction figure workspace guidance
+d53e6fa | 2026-08-27 | Replace incorrect Chapter 1 draft with standalone Introduction foundation
+1d8b55f | 2026-08-27 | Create Introduction workspace README
+7e68e10 | 2026-08-27 | Create thesis workspace README with official structure and usage guidance
+4f10d20 | 2026-08-27 | Clarify supervisor folder purpose and deliverable workflow
+bbece39 | 2026-08-27 | Add project workspace README and usage guidance
+405bd8e | 2026-08-27 | Align master blueprint with standalone Introduction and Chapter One structure
+8aff119 | 2026-08-27 | Correct repository structure and thesis stage after M1
+403b0b6 | 2026-08-26 | docs: supersede separate roadmap file with unified M1 report
+38fe2a5 | 2026-08-26 | docs: supersede separate M1 alignment file with unified report
+0f7e14f | 2026-08-26 | thesis: clean foundation chapter citations and keep sources provisional
+7d2f21f | 2026-08-26 | docs: update blueprint for foundation chapter and refined Phase 2 transition
+d4acb7e | 2026-08-26 | docs: shorten SUP-001 email and align it with unified M1 deliverable
+8cf7134 | 2026-08-26 | docs: update supervisor communication log for unified M1 deliverable
+6b2e972 | 2026-08-26 | docs: convert supervisor feedback log to structured table
+57677f3 | 2026-08-26 | thesis: add foundation draft of Chapter 1 Introduction
+1104166 | 2026-08-26 | docs: replace M1 supervisor attachments with unified research alignment report
+acaba92 | 2026-08-26 | Update SUP-001_Roadmap_and_Next_Steps.md
+0fe961b | 2026-08-26 | Update SUP-001_Email_Draft.md
+2acb7f6 | 2026-08-26 | docs: mark M1 alignment complete and move roadmap to SLR design
+cf13855 | 2026-08-26 | docs: add M1 supervisor email draft
+7e55811 | 2026-08-26 | fix: correct student name in M1 deliverable
+adc3793 | 2026-08-26 | fix: correct student name in M1 deliverable
+f701e88 | 2026-08-26 | docs: add M1 roadmap and next steps deliverable
+97b44dc | 2026-08-26 | docs: add M1 supervisor deliverable
+7750a08 | 2026-08-26 | docs: add supervisor communication log
+779079e | 2026-08-26 | docs: add supervisor feedback tracking protocol
+cbead54 | 2026-08-26 | docs: establish supervisor collaboration workspace
+ba42f4e | 2026-08-26 | docs: update blueprint with supervisor governance and milestone workflow
+97f4823 | 2026-08-26 | Advance master blueprint through RQ approval
+c2e7d55 | 2026-08-26 | Record approved RQs and alignment decisions
+d73b704 | 2026-08-26 | Document theoretical positioning and theory selection criteria
+d36c71f | 2026-08-26 | Approve research questions v1.0
+27ba68d | 2026-08-25 | Create initial thesis master blueprint
+8bf670a | 2026-08-25 | Initialize research decision log
+4978a5b | 2026-08-25 | Add thesis roadmap
+e2b0fc4 | 2026-08-25 | Add thesis constitution draft
+e970e86 | 2026-08-25 | Initialize thesis repository README

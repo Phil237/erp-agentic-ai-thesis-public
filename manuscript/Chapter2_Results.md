@@ -1,0 +1,177 @@
+# CHAPTER TWO: RESULTS AND FINDINGS
+
+## 2.1 Reporting boundary
+
+This chapter reports what the included evidence contains. It does not yet interpret: the conceptual synthesis is Chapter Three.
+
+The evidence base is 43 studies, of which 18 were read in full and appraised and 25 were assessed at abstract level only. Findings drawn from the 25 are marked as such throughout, and no finding in this chapter rests on an abstract-only study alone where a full-text study is available on the same point. Where the two groups disagree, the full-text evidence governs.
+
+The chapter proceeds by research question. Section 2.2 describes the corpus. Sections 2.3 to 2.5 answer RQ1, RQ2 and RQ3 respectively. Section 2.6 draws the cross-cutting pattern that the three answers share, and Section 2.7 states interim answers and the confidence attached to each.
+
+## 2.2 Characteristics of the included evidence
+
+### 2.2.1 Distribution and recency
+
+Of the 43 included studies, one was published in 2020, eight in 2021, four in 2022, six in 2023, five in 2024, three in 2025 and sixteen in 2026. The concentration in the search year is a property of the retrieval, not of the field: the broad queries returned large volumes of very recent material, and the 2026 cohort includes several studies still in press at the time of search.
+
+The corpus is concentrated in a small number of venues. Information Systems, Procedia Computer Science, the Business Process Management Journal, the Journal of Enterprise Information Management, the Journal of Manufacturing Systems and the Journal of Industrial Information Integration account for the majority of included studies. This is a business-process and enterprise-systems literature, not a general management literature.
+
+By stream, S1 contributed 27 included studies, S4 fifteen, S2 seven, S5 seven and S3 two, with thirteen studies belonging to more than one stream.
+
+![Figure 2.1. Included studies by publication year (n = 43). Sixteen of the 43 were published in 2026, the year of the search.](fig/fig_2_3_years.png){width=4.9in}
+
+![Figure 2.2. Retrieval and screening yield by conceptual stream. S2 and S5 contributed no unique records beyond S1; S3 contributed two, neither appraised at full text.](fig/fig_2_1_streams.png){width=6.0in}
+
+
+### 2.2.2 Design families
+
+**Table 2.1. Design families in the full-text corpus (n = 18)**
+
+| Design family | n | Studies |
+|---|---:|---|
+| Design science / technical artefact | 6 | Andrews et al. 2021; Seiger et al. 2022; Skolik et al. 2026; Kapkowicz & Wieczorkowski 2026; Crespo Márquez & Gómez Fernández 2026 (Expert Systems with Applications); Behrendt et al. 2026 |
+| Systematic or bibliometric review | 5 | Nguyen et al. 2024; Martins & Belfo 2024; Márquez & Gómez Fernández 2026 (Computers & Industrial Engineering); Göndöcs et al. 2025; Arslan et al. 2026 |
+| Qualitative empirical | 3 | Gessa et al. 2023; Wijnhoven et al. 2023; Ofoeda et al. 2024 |
+| Conceptual | 3 | Calvanese et al. 2026; Dziembek & Turek 2025; Kumar et al. 2026 |
+| Mixed methods | 1 | Eris Maghfiroh et al. 2026 |
+
+The design-science dominance is the single most important characteristic of the corpus. Six of eighteen studies build an artefact and demonstrate it. That is a literature about what is technically possible, not a literature about what organisations achieve. Its findings are admissible as evidence of capability and inadmissible as evidence of realised agility, and the rest of this chapter keeps that distinction.
+
+### 2.2.3 Where the evidence sits
+
+Thirteen of the eighteen extracted findings are direct: the study measures or observes a process-level agility outcome. Five are adjacent: the study addresses the technology or the condition but stops short of the outcome.
+
+Relationship codes are distributed as follows: enabling 9, conditional 7, neutral 1, mixed 1, constraining 0, unsupported 0.
+
+![Figure 2.3. Relationship and proximity codes across the 18 full-text studies. No study reports a constraining relationship; five address the technology or condition without reaching a process-level agility outcome.](fig/fig_2_2_codes.png){width=6.0in}
+
+
+That distribution is reported as a property of the literature. Fourteen of eighteen findings report that the capability or condition helps, and none reports that it harms. A literature in which no study finds a negative effect is a literature whose publication practices reward positive results, and the absence of constraining findings should not be read as evidence that constraints are rare. Two of the included studies make this point from inside the corpus: the modular agent architecture of Skolik et al. (2026) reports improved adaptability alongside reduced predictability and greater complexity, and it is coded mixed for that reason, and Kumar et al. (2026) build their agenda around the managerial risks of autonomy and not its benefits.
+
+## 2.3 RQ1: How is ERP-enabled process agility conceptualised and characterised?
+
+Four conceptualisations appear in the evidence, and they are not variants of one another. They describe different things.
+
+### 2.3.1 Agility as runtime flexibility
+
+The first treats process agility as the capacity of a process to depart from its model while continuing to execute correctly. Andrews et al. (2021) develop mechanisms that allow data-centric and data-driven process engines to support ad-hoc change at runtime, including the reconstruction of a consistent process state after a change has been introduced, and they show that activity-centric engines cannot do this because process logic is bound to a fixed model while data-centric engines bind it to data objects. The conceptual move is important for this thesis: flexibility is not a feature that is added to a process, it is a property of where the process definition lives.
+
+Wijnhoven et al. (2023) reach a compatible conclusion from the opposite direction. Studying workarounds in a small enterprise through process mining, they show that deviation from the designed process is systematic and not exceptional, and that the executed process can be observed and analysed. Agility, on this account, is already present in every organisation as workaround practice; what varies is whether the organisation can see it.
+
+Taken together, these two studies support a definition of process agility as the capacity to accommodate deviation without loss of process integrity, and they locate that capacity in the relationship between the process model, the data it operates on and the systems that execute it.
+
+### 2.3.2 Agility as event-driven responsiveness
+
+The second conceptualisation treats agility as the speed and appropriateness of a process response to an event. Seiger et al. (2022) integrate business process management with industrial internet-of-things event processing so that process models react to shop-floor events at runtime, and they separate domain, event and process layers precisely so that adaptation stays local and does not spread through the architecture. Behrendt et al. (2026) apply the same logic to production planning and control, closing the loop between planning and execution so that planning is revised as execution events arrive and not at fixed intervals.
+
+This conceptualisation differs from the first in what it treats as the source of change. In the flexibility account, change originates in an unanticipated situation that the process must absorb. In the event-driven account, change originates in the environment and the process must notice it. The first is about tolerance, the second about attention.
+
+### 2.3.3 Agility as governed autonomy
+
+The third is the newest and the least settled. Calvanese et al. (2026), in a manifesto developed with practitioners, define agentic business process management as the governance of autonomous agents that execute processes, in place of the orchestration of predefined models by human designers. Skolik et al. (2026) operationalise the idea in a modular architecture of frame, task and execution agents, and demonstrate it on a meter-to-cash process against a robotic process automation baseline. Dziembek and Turek (2025) place the same shift in an evolutionary sequence, from transactional ERP through assisted analytics to autonomous business management, with each level depending on the ERP remaining the system of record for the process.
+
+On this account agility is the capacity of the process to decide, not merely to respond. The responsibility for adapting the process moves from the process designer to the executing system. That is a genuine conceptual change and it carries a cost that the literature states but does not resolve: autonomy and predictability trade against each other (Skolik et al., 2026), and the governing question becomes who is accountable when an agent adapts a process in a way no one authorised (Kumar et al., 2026).
+
+### 2.3.4 Agility as an outcome bundle
+
+The fourth conceptualisation is empirical and breaks agility into separate parts. Ofoeda et al. (2024), studying API integration in a digital music firm, identify four distinct agility outcomes, of which operational agility, expressed as improved business process and reduced delay, is the one relevant here. Ku (2022), in an abstract-level study of airline and travel-agency inter-organisational systems, models business process agility as a dependent construct shaped by external IT linkage, proactive IT stance and analytical capability through absorptive capacity.
+
+The value of this fourth position is that it refuses to treat agility as a single thing. The cost is that it multiplies constructs without a common measurement, and the corpus contains no study that compares two of these conceptualisations against each other.
+
+### 2.3.5 What the evidence does not settle
+
+Three gaps are visible in the RQ1 evidence.
+
+No study defines ERP-enabled process agility as such. Each defines agility in a process setting, and the ERP appears as background and not as an essential part of the definition. The nearest approaches are Martins and Belfo (2024), whose systemic framework positions process integration as the link between ERP modules and organisational performance, and Nguyen et al. (2024), who connect cloud ERP to enterprise resilience through visibility, integration and continuity of execution. Neither treats the ERP as shaping what agility is possible.
+
+No study measures agility at the process level and at the firm level simultaneously. The construct is either a process property or an organisational capability, and the transfer between the two is assumed.
+
+And no study examines the negative case: a process that became less agile because of its ERP. The absence is a property of the literature, not a finding about the world.
+
+## 2.4 RQ2: Which technological capabilities enable or constrain ERP-enabled process agility?
+
+The evidence identifies six capability families. They are ordered here by the strength of the evidence, not by their prominence in the literature.
+
+### 2.4.1 Runtime flexibility mechanisms
+
+The best-evidenced capability is the capacity of the process engine to support change at execution time. Andrews et al. (2021) provide a design-level demonstration with an implemented prototype and scenarios, and Wijnhoven et al. (2023) provide an empirical demonstration that flexibility is exercised in practice. This is the only capability family in the corpus supported by both a technical and an observational study, and it is the only one where the mechanism is specified precisely enough to be tested.
+
+### 2.4.2 Event-driven integration
+
+Seiger et al. (2022) and Behrendt et al. (2026) establish event-driven integration as a capability that changes the temporal structure of process response. The mechanism is architectural: separating event processing from process logic allows a process to react without the reaction being pre-modelled. Both are design-science studies evaluated in single settings, and the capability is therefore shown to be feasible but not shown to be generally effective.
+
+### 2.4.3 Modularity and interoperability
+
+Modularity appears as an enabling capability in three places. Seiger et al. (2022) rely on layer separation; Plugge et al. (2023), in an abstract-level study, examine modularised business processes as the mechanism through which a global business services portfolio is orchestrated across plural sourcing arrangements; and Qu et al. (2026), also abstract-level, trace the evolution of manufacturing enterprise integration from connectivity to cognitive interoperability. The full-text evidence supports modularity as an architectural precondition for the other capabilities and not as an independent source of agility.
+
+### 2.4.4 API and service integration
+
+Ofoeda et al. (2024) provide the clearest empirical link between an integration capability and a process-level agility outcome: API integration produced operational agility through improved business process and reduced delay, and it did so by changing partner and process arrangements, not through the technology alone. This is a single qualitative case in one industry, and it is the strongest direct evidence in the corpus for any capability.
+
+### 2.4.5 Agent orchestration
+
+Agent orchestration is the most active and least established capability. Skolik et al. (2026) demonstrate an architecture that adapts and executes processes; Kapkowicz and Wieczorkowski (2026) demonstrate an end-to-end accounts-payable pipeline producing ERP-ready postings from one hundred synthetic invoices; Crespo Márquez and Gómez Fernández (2026, Expert Systems with Applications) demonstrate autonomous revision of preventive-maintenance intervals; and Calvanese et al. (2026) supply the conceptual frame. All four are 2026 publications, three are design-science demonstrations in single settings, and one is a manifesto. The capability is real in the laboratory. Whether it is real in an operating ERP landscape is not established by any study in the corpus.
+
+### 2.4.6 Cloud and serverless process platforms
+
+This is where the evidence is thinnest, and the thinness is itself a result.
+
+Stream S3 retrieved 51 records, of which two were included. Neither was appraised at full text. Ritter (2022), assessed at abstract level, models cost-aware deployment of business processes across multiclouds, treating process platform-as-a-service as a cost-optimisation problem. Wang et al. (2021), also abstract-level, describe a cloud-based advanced planning and scheduling system deployed alongside ERP and manufacturing execution systems in small and medium manufacturers. Neither treats agility as an outcome.
+
+Of the 21 documents assessed at full text, one was excluded precisely because it optimises business-process placement across cloud and edge for throughput and timeliness without conceptualising adaptability at all. The pattern is consistent across the stream: the cloud and serverless literature is an engineering literature about deployment, elasticity and cost, and it does not engage the question of whether the process using it is more or less adaptable.
+
+For this thesis the implication is direct. Function-as-a-service and serverless architectures cannot be presented as an established enabler of ERP-enabled process agility on this evidence. They can be presented as a plausible substrate whose relationship to agility is unexamined. Chapter Three treats it that way.
+
+### 2.4.7 Capabilities claimed but not evidenced
+
+Three capabilities appear in the corpus as claims without supporting observation. Predictive and prescriptive analytics appears in Arslan et al. (2026) as a condition for LLM operationalisation in workflows, and in Eris Maghfiroh et al. (2026) as an enabler of BPM improvement, but no study measures an agility outcome from it. Knowledge management appears in Santoro et al. (2026) as a mediating organisational practice. Digital twins appear in the abstract-level literature but not in any full-text study in the included set.
+
+These are reported here because a capability that is frequently claimed and never measured is a candidate for the research agenda rather than a finding.
+
+## 2.5 RQ3: Which organisational, environmental and relational mechanisms connect capability to realised agility?
+
+Seven of the eighteen extracted findings are coded conditional: the capability produces agility only where something else is present. The conditions cluster into four mechanisms.
+
+### 2.5.1 Governance and accountability
+
+Calvanese et al. (2026) treat governance as a core part of the process and not as a supporting extra: in an agentic process, the question is not whether the agent can adapt but whether the adaptation is authorised, observable and reversible. Kumar et al. (2026) extend this to evaluation frameworks that balance efficiency against transparency and contestability, and to human-in-the-loop oversight that preserves accountability without destroying the scalability that made autonomy attractive. Kapkowicz and Wieczorkowski (2026) build governance into the artefact itself, treating ERP-ready output as a control requirement and not only as an output format.
+
+The mechanism is not motivational but structural: autonomy without a governance layer does not produce process agility, it produces process drift that no one can see. This is the most consistent mechanism in the corpus and the one with the strongest conceptual grounding.
+
+### 2.5.2 Explainability as a condition of acceptance
+
+Crespo Márquez and Gómez Fernández (2026, Expert Systems with Applications) show that autonomous revision of maintenance policy is technically feasible under changing failure regimes, and that what makes it acceptable is that each revision is accompanied by a human-readable justification, with reproducibility preserved. The finding is narrow, in one domain, with a prototype and an industrial architecture and no field deployment. Its significance is that it identifies the mechanism through which autonomy becomes usable: the organisation must be able to see why the process changed.
+
+### 2.5.3 Staged adoption and prerequisite conditions
+
+Márquez and Gómez Fernández (2026, Computers & Industrial Engineering) derive a six-stage workflow for introducing agentic AI into maintenance management, and the substance of the framework is that each stage specifies the data, organisational and governance prerequisites that must hold before the next becomes possible. Their term for the failure mode is pilot purgatory: organisations that adopt the technology before the conditions exist do not fail openly, they stall.
+
+Eris Maghfiroh et al. (2026) report a compatible finding from a mixed-methods study of 67 practitioners and five executives: AI improves efficiency in business process management, but integration with strategic goals is limited, and adoption depends on strategic alignment and not on tool availability.
+
+### 2.5.4 Human and relational conditions
+
+Göndöcs et al. (2025), in a qualitative meta-analysis, find that hybrid human-AI performance is non-linear and depends on task, interaction mode and learning over time, which is to say that the relationship between AI capability and performance is shaped by how the collaboration is organised and not by the capability alone. Chen et al. (2026), at abstract level, examine training, trust and satisfaction in a mandatory cloud expense system and find that post-adoption outcomes depend on facilitating conditions and trust and not on the system's features. Sasidharan (2021), also abstract level, shows that knowledge acquired through workplace social networks reduces technostress during the use of a new and complex information system, which locates a relational condition for effective use outside the implementation project.
+
+### 2.5.5 Conditions that the corpus does not test
+
+Environmental conditions are almost absent. Institutional pressure, competitive intensity and regulatory regimes appear in the excluded literature and in the conceptual framing of Kumar et al. (2026) but no included study measures an environmental condition against a process-level agility outcome. The TOE framework's environmental dimension therefore remains a classification in this thesis and is not a finding.
+
+Nor does any study test a condition as a moderator in a design that could disconfirm it. The conditional findings are inferences from cases and frameworks, not interaction effects.
+
+## 2.6 The cross-cutting pattern
+
+Read across the three questions, the corpus supports one proposition more strongly than any other: technological capability is necessary but never sufficient, and what converts it into process agility is the organisational capacity to govern, observe and justify process change.
+
+The pattern is visible in the relationship codes. Every study coded enabling either demonstrates a mechanism in a controlled setting (Andrews et al., 2021; Seiger et al., 2022) or observes a capability being used in an organisation that had already arranged itself to use it (Ofoeda et al., 2024; Wijnhoven et al., 2023). Every study coded conditional names a governance, explainability or readiness condition. No study reports a capability producing agility in an organisation lacking those conditions, and none reports a condition producing agility without a capability.
+
+The pattern also helps explain what the agent-based literature looks like. The design-science studies establish that autonomy is technically achievable and, in the same papers, identify governance as the main constraint. The literature has arrived at the organisational question faster than it arrived at the technical one, which is unusual. Chapter Three treats this as a real finding and not as a side effect of how the studies were sampled.
+
+## 2.7 Interim answers
+
+**RQ1.** ERP-enabled process agility is conceptualised in four incompatible ways in the evidence: runtime flexibility, event-driven responsiveness, governed autonomy and an outcome bundle. No study defines the construct with the ERP as an essential part of it. The definition this thesis adopts, developed in Chapter Three, is a synthesis of the first three: the capacity of an ERP-anchored process to absorb deviation, notice relevant change and revise its own execution, without loss of integrity or accountability.
+
+**RQ2.** Six capability families are identified. Two are well evidenced (runtime flexibility mechanisms, API and service integration), two are established as feasible but not as effective (event-driven integration, agent orchestration), one is a precondition and not a capability (modularity and interoperability), and one is unexamined with respect to agility (cloud and serverless platforms).
+
+**RQ3.** Four mechanisms are identified: governance and accountability, explainability, staged adoption with prerequisites, and human and relational conditions. Environmental conditions are not tested anywhere in the corpus.
+
+Confidence is graded in Chapter Three. In summary: moderate for RQ1 and RQ3, where multiple designs converge; low for RQ2, where the evidence is dominated by single-setting design-science demonstrations; and very low for the cloud and serverless component of RQ2, where the corpus contains no direct evidence at all.

@@ -1,0 +1,19 @@
+Record,Design,Family,Criterion ratings,Overall judgement
+R019,Systematic review with bibliometric analysis of cloud ERP and enterprise resilience,Review,RV1=Y; RV2=Y; RV3=N; RV4=Y; RV5=Y,High
+R025,PRISMA-guided systematic review with VOSviewer bibliometric network of 126 eligible publications,Review,RV1=Y; RV2=Y; RV3=N; RV4=Y; RV5=Y,High
+R040,"Qualitative content analysis of SME customer stories published on the SAP website, analysed in R",Qualitative,S1=P; S2=P; S3=P; S4=P; S5=P,Low
+R058,"Design science: runtime flexibility mechanisms implemented in the PHILharmonicFlows engine, evaluated by prototype and scenarios",Design science,CR1=Y; CR2=Y; CR3=Y; CR4=Y; CR5=P,Moderate
+R235,Qualitative case study of a digital music firm using interviews and documents,Qualitative,S1=Y; S2=Y; S3=Y; S4=Y; S5=Y,High
+R277,"Design science research: systems architecture integrating BPM with IIoT event processing, instantiated in smart-factory use cases",Design science,CR1=Y; CR2=Y; CR3=Y; CR4=Y; CR5=Y,High
+R290,"Mixed methods: survey of 67 practitioners plus five executive interviews, Indonesian industries",Mixed methods,S1=Y; S2=Y; S3=P; S4=P; S5=P; S41=Y; S42=P; S43=P; S44=P; S45=P; S51=P; S52=P; S53=N,Moderate
+R291,Single case study of an SME using process mining on event logs to analyse workarounds,Qualitative,S1=Y; S2=Y; S3=Y; S4=P; S5=P,Moderate
+R350,Design science: modular LLM agent architecture evaluated on a meter-to-cash process against an RPA bot,Design science,CR1=Y; CR2=Y; CR3=P; CR4=Y; CR5=P,Moderate
+R391,Conceptual manifesto developed with practitioners and discussed at a research workshop,Conceptual,CC1=Y; CC2=Y; CC3=Y; CC4=Y; CC5=Y,High
+R407,Conceptual maturity model of AI application levels in ERP systems,Conceptual,CC1=Y; CC2=Y; CC3=P; CC4=Y; CC5=Y,Moderate
+R424,Design science: three-stage agentic pipeline evaluated on 100 synthetic invoices across ten expense categories,Design science,CR1=Y; CR2=Y; CR3=P; CR4=Y; CR5=P,Moderate
+R435,Process-centric narrative review with a six-stage adoption framework,Review,RV1=P; RV2=P; RV3=N; RV4=Y; RV5=Y,Low
+R445,Qualitative meta-analysis of empirical studies of human-AI collaborative performance,Review,RV1=Y; RV2=Y; RV3=P; RV4=Y; RV5=Y,Moderate
+R454,Conceptual agenda article with socio-technical framing,Conceptual,CC1=Y; CC2=Y; CC3=Y; CC4=Y; CC5=Y,High
+R461,Design science: multi-agent architecture implemented as a Python prototype and as an industrial supervisory architecture,Design science,CR1=Y; CR2=Y; CR3=P; CR4=Y; CR5=P,Moderate
+R462,Design science: closed-loop software-defined production planning and control system,Design science,CR1=Y; CR2=Y; CR3=P; CR4=Y; CR5=Y,Moderate
+R465,Bibliometric and thematic review of LLM applications in business and management,Review,RV1=Y; RV2=Y; RV3=N; RV4=Y; RV5=Y,High

@@ -1,0 +1,21 @@
+Item,n,Note
+Raw records exported,928,"14 queries, 5 streams, ScienceDirect"
+Duplicates removed,388,"DOI, then normalised title + year"
+Unique records screened,540,screening population
+Included at title/abstract,46,
+Excluded at title/abstract,494,
+Reports sought for retrieval,46,
+Reports retrieved (verified full text),21,title-verified against archive PDFs
+Reports not retrieved,25,
+Reports assessed for eligibility,21,F1-F11
+Excluded at full text (F2),3,"R065, R331, R457"
+Studies included,43,18 full-text appraised + 25 abstract-only
+,,
+Exclusion code,n,Definition
+T1 no enterprise-system context,377,
+T6 publication type,45,"book chapters, indexes, contents pages"
+T8 out of domain,28,
+T2 no process-agility phenomenon,25,title/abstract stage
+F2 process-agility phenomenon insufficient,3,"full-text stage: R065, R331, R457"
+T4 technology incidental,11,
+T3 wrong agility domain,8,
