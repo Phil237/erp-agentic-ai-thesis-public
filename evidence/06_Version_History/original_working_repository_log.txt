@@ -1,3 +1,4 @@
+# Log of the original working repository (173 commits, 25 Aug to 6 Dec 2026). Commit identifiers refer to that private repository, which is kept as a backup. Format: short id | date | message.
 9236b44 | 2026-12-06 | Restore background and rationale in the Introduction
 2bcff6f | 2026-12-06 | Clear label and footnote collisions in Figures 3.1 and 3.2
 cc67b2c | 2026-12-06 | Add figures and typeset Milestone 1 package

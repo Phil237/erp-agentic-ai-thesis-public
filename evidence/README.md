@@ -19,7 +19,7 @@ This folder is provided as supplementary material to the thesis, as requested by
 | 06_Version_History | Other materials | Full commit log of the project repository, 25 August 2026 onward |
 | 07_Grey_Literature_Log | Other materials | Practitioner sources identified for the comparison in Chapter Four, with their status |
 
-Chapter outlines and the manuscript itself are in the main repository under 02_thesis and 04_manuscript.
+The manuscript (Introduction and Chapters One to Three, appendices, figures and the Chapter Four and Five outline) is in `../manuscript`. Early protocol and search-design drafts are in `../preparation_record`.
 
 ## How to check the numbers
 

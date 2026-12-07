@@ -1,0 +1,28 @@
+8cd3849 | 2026-12-07 | Add submission evidence folder and current manuscript (Introduction to Chapter 3, chapter 4-5 outline)
+00af74c | 2026-09-21 | docs: update SLR protocol boundary decisions
+9246e3d | 2026-09-21 | docs: add study dataset schema
+81d078e | 2026-09-21 | docs: add PRISMA reporting workflow
+b1c7f7a | 2026-09-21 | docs: add SLR quality appraisal plan
+1177733 | 2026-09-21 | docs: add SLR screening procedure
+4eabb6b | 2026-09-21 | docs: prepare ScienceDirect operational search strategy
+523aea3 | 2026-09-21 | docs: analyse ScienceDirect S2-S5 pilot
+a257ff6 | 2026-09-21 | Record S3-S5 ScienceDirect pilot results and syntax constraints
+b22ded5 | 2026-09-21 | Record ScienceDirect S2 pilot results
+c981975 | 2026-09-21 | Prepare ScienceDirect S2-S5 pilot execution plan
+dbcc5a0 | 2026-09-21 | Document verified SLR database access constraints
+60fec45 | 2026-09-21 | Revise database search plan to reflect verified access constraints
+15ffac8 | 2026-09-21 | Update SLR search architecture for confirmed database-access constraints
+9931d94 | 2026-09-21 | Document ScienceDirect known-item follow-up and indexing distinction
+4045dce | 2026-09-21 | Audit ScienceDirect S1 pilot sample PDFs
+4906f54 | 2026-09-21 | Update ScienceDirect S1 pilot with filtered counts and seed-coverage result
+d27b292 | 2026-09-21 | Record ScienceDirect S1 pilot results and observations
+9838768 | 2026-09-21 | Document ScienceDirect Boolean limit and split S1 pilot queries
+4cdc0b2 | 2026-09-20 | Document exploratory LeapSpace search pilot
+0798913 | 2026-09-20 | Correct SLR pilot interface and access-status documentation
+cddcc32 | 2026-09-19 | Add draft database-specific SLR search strings
+9be121c | 2026-09-18 | Update SLR database set with confirmed TSI access
+b8e481a | 2026-09-18 | Add candidate SLR database set
+98b886d | 2026-09-18 | Add SLR search concept dictionary v0.1
+882a567 | 2026-09-18 | Add SLR search architecture v0.1
+3344c04 | 2026-09-18 | Add SLR evidence model and traceability rules
+c143199 | 2026-09-18 | Add SLR scope boundary matrix
