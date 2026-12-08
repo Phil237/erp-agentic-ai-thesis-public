@@ -20,7 +20,7 @@ A systematic literature review was conducted following Okoli (2015) and reported
 
 Four incompatible conceptualisations of process agility are present in the evidence: runtime flexibility, event-driven responsiveness, governed autonomy, and an outcome bundle. Six capability families are identified, of which runtime flexibility mechanisms and API integration are best supported, event-driven integration and agent orchestration are established as feasible but not as effective, modularity functions as a precondition, and cloud and serverless platforms are not examined with respect to agility at all. Seven of eighteen extracted findings are conditional, and the conditions cluster into governance and accountability, explainability, staged adoption with prerequisites, and human and relational factors.
 
-The thesis proposes a four-layer framework in which capability does not convert into realised agility without those conversion mechanisms, states six propositions with graded confidence and a seventh recording the claim the evidence cannot support, and specifies the evidence that would test it. The discussion applies the framework to an illustrative scenario, a confirmed customer order that is changed, and compares vendor and consultancy claims about AI agents in ERP with the findings. The claims agree with the findings on the direction of the main conditions and go further than the evidence on how well the technology works. Two weaknesses in the search are reported openly: the executed queries matched any search term instead of all of them, and two streams added no records. No included study defines process agility with the ERP as an essential part of it, which is the framework's principal vulnerability and the first item on the research agenda.
+The thesis proposes a four-layer framework in which capability does not convert into realised agility without those conversion mechanisms, states six propositions with graded confidence and a seventh recording the claim the evidence cannot support, and specifies the evidence that would test it. The discussion applies the framework to an illustrative scenario, a confirmed customer order that is changed, and compares vendor and consultancy claims about AI agents in ERP with the findings. The claims agree with the findings on the direction of the main conditions and exceed the evidence on how well the technology works. Two weaknesses in the search are reported openly: the executed queries matched any search term instead of all of them, and two streams added no records. No included study defines process agility with the ERP as an essential part of it, which is the framework's principal vulnerability and the first item on the research agenda.
 
 **Keywords:** enterprise resource planning; process agility; business process management; organisational conditions; systematic literature review
 
@@ -62,6 +62,10 @@ The thesis proposes a four-layer framework in which capability does not convert 
 | D.7 | Appraisal and extraction summary |
 | D.8 | Relationship and proximity codes |
 | D.9 | Reconciliation checkpoints |
+
+## Appendices
+
+Appendix A describes the search architecture. Appendix B is the record-level workbook (screening register, counts, streams, PRISMA 2020 checklist, appraisal and extraction), supplied separately as a spreadsheet. Appendix C lists the references for the corpus. Appendix D presents the PRISMA 2020 flow and the reconciliation of counts.
 
 ## Abbreviations
 

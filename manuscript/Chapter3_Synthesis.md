@@ -1,6 +1,6 @@
 # CHAPTER THREE: SYNTHESIS AND CONCEPTUAL FRAMEWORK
 
-## 3.1 What this chapter does
+## 3.1 Purpose of the chapter
 
 Chapter Two reported what the included evidence contains. This chapter assembles it into a provisional conceptual framework, states the propositions the framework rests on, and grades the confidence that the evidence can support for each. The framework is provisional in a specific sense: it is the best account the corpus currently permits, it is stated in a form that could be shown to be wrong, and Section 3.8 specifies what evidence would be required to test it.
 
@@ -85,9 +85,9 @@ Confidence: moderate. Two designs converge, and the claim is consistent with the
 Basis: two abstract-level studies in stream S3 (Ritter, 2022; Wang et al., 2021), neither treating agility as an outcome, and one full-text exclusion of a study that optimises process placement across cloud and edge for throughput and timeliness without conceptualising adaptability.
 Confidence: this is a finding about the evidence, not about the world, and it is stated as such. The proposition is that the claim cannot be made on this corpus.
 
-## 3.6 What the framework explains
+## 3.6 Explanatory scope of the framework
 
-Three things, which the four competing accounts in the literature do not explain individually.
+Three phenomena, which the four competing accounts in the literature do not explain individually.
 
 It explains why technically successful implementations produce variable agility outcomes. Anchorage and capability can be identical across two organisations while conversion differs, and the framework predicts divergence in realised agility with no difference in the technology. This is what Márquez and Gómez Fernández (2026) and Eris Maghfiroh et al. (2026) observe.
 
@@ -107,7 +107,7 @@ The technology–organisation–environment framework is used as a taxonomy only
 
 Dynamic capabilities were considered and not retained. The construct would have required firm-level measures of sensing, seizing and reconfiguring that no included study provides, and using it would have produced a framework that the evidence could not support at any level of confidence.
 
-## 3.8 What would test the framework
+## 3.8 Requirements for testing the framework
 
 The framework is stated so that it can be wrong. Four tests would settle it.
 
@@ -121,7 +121,7 @@ And a study that measures the environmental dimension against a process-level ou
 
 Until at least the first of these exists, the framework should be described in the thesis as provisional and in any publication as a mid-range framework requiring empirical test.
 
-## 3.9 Weaknesses of the framework
+## 3.9 Limitations of the framework
 
 Three weaknesses are stated here so that the reader does not have to find them.
 

@@ -2,31 +2,31 @@
 
 ## 5.1 Answers to the research questions
 
-**RQ1: How is ERP-enabled process agility conceptualised and characterised?** The literature offers four accounts: agility as runtime flexibility, as event-driven responsiveness, as governed autonomy and as a bundle of outcomes. No included study defines the idea with the ERP as an essential part of it. This thesis therefore adopts one definition: the capacity of an ERP-anchored business process to absorb unanticipated deviation, detect relevant change in its environment, and revise its own execution, without loss of transactional integrity or of accountability for the change. Confidence in this answer is moderate.
+**RQ1: How is ERP-enabled process agility conceptualised and characterised in the literature?** The literature offers four accounts: agility as runtime flexibility, as event-driven responsiveness, as governed autonomy and as a bundle of outcomes. No included study defines the idea with the ERP as an essential part of it. This thesis therefore adopts one definition: the capacity of an ERP-anchored business process to absorb unanticipated deviation, detect relevant change in its environment, and revise its own execution, without loss of transactional integrity or of accountability for the change. Confidence in this answer is moderate.
 
-**RQ2: Which technological capabilities does the literature identify as enabling or constraining it?** Six families were found. Runtime flexibility and API integration are the best evidenced. Event-driven integration and agent orchestration have been shown to be feasible and not shown to be effective in operation. Modular design works mainly as a precondition. Cloud and serverless platforms have no evidence on agility at all. Confidence is low, because most of the evidence consists of single-setting demonstrations.
+**RQ2: Which technological capabilities does the literature identify as enabling or constraining ERP-enabled process agility?** Six families were found. Runtime flexibility and API integration are the best evidenced. Event-driven integration and agent orchestration have been shown to be feasible and not shown to be effective in operation. Modular design works mainly as a precondition. Cloud and serverless platforms have no evidence on agility at all. Confidence is low, because most of the evidence consists of single-setting demonstrations.
 
-**RQ3: Which mechanisms connect capability to realised agility?** Four were found: governance and accountability, explainability, staged adoption with prerequisites, and human and relational conditions. No study tests an environmental condition against a process-level outcome. Confidence is moderate for the general claim and low for governance and explainability in particular, because they have been argued more than tested.
+**RQ3: Which organisational, environmental and relational mechanisms connect those capabilities to realised process agility?** Four were found: governance and accountability, explainability, staged adoption with prerequisites, and human and relational conditions. No study tests an environmental condition against a process-level outcome. Confidence is moderate for the general claim and low for governance and explainability in particular, because they have been argued more than tested.
 
-**The overarching question.** Technological capabilities and organisational conditions work together in a specific way. Capability sets what an ERP-supported process could do. Whether it becomes agility depends on whether the organisation can authorise, observe, explain and reverse the change. The review found no case of the first without the second, and no case of the second without the first.
+**The overarching question.** Technological capabilities and organisational conditions operate together in a specific way. Capability determines what an ERP-supported process could do. Whether it becomes agility depends on whether the organisation can authorise, observe, explain and reverse the change. The review found no case of the first producing agility without the second, and no case of the second producing it without the first.
 
 ## 5.2 Contribution
 
 The thesis makes three contributions.
 
-1. It defines ERP-enabled process agility with the ERP as an essential part of the idea, and it shows that four competing accounts in the literature can be read as facets of one construct.
+1. It defines ERP-enabled process agility with the ERP as an essential element of the construct, and it shows that four competing accounts in the literature can be read as facets of one construct.
 2. It proposes a four-layer framework and six graded propositions, and a seventh that records an absence, that separate capability from the conditions that convert it into practice. Each proposition states what would count against it.
-3. It maps what the literature cannot yet support: the effect of cloud and serverless platforms, the environmental dimension, the central role of the ERP, and the difference between available and exercised agility.
+3. It identifies what the literature cannot yet support: the effect of cloud and serverless platforms, the environmental dimension, the central role of the ERP, and the difference between available and exercised agility.
 
 The thesis does not offer a new theory, and the framework is provisional until it is tested in the field.
 
 ## 5.3 Implications
 
-For theory, the separation of capability from conversion offers a way to explain why the same technology gives different results, and the missing evidence points to where empirical work is needed. For practice, the most useful hypothesis is that the governance question should come before the technology question. Practitioner claims about agents agree with this direction and go further than the evidence on how well the technology works (Section 4.6).
+For theory, the separation of capability from conversion offers an explanation of why the same technology yields different results, and the missing evidence indicates where empirical work is needed. For practice, the most useful hypothesis is that the governance question should precede the technology question. Practitioner claims about agents agree with this direction and exceed the evidence on how well the technology performs (Section 4.6).
 
 ## 5.4 Limitations
 
-The limitations are stated in the sections where they apply, and they are recalled here only briefly. One researcher carried out the review, with the mitigations described in Section 1.10. The search used one database and its strings matched more broadly than written, so only 7 per cent of retrieved records mention an ERP term. Two search streams were designed around technologies named in the original topic. Full texts could not be retrieved for 25 of the 43 included studies, which were assessed at abstract level. The literature is young, with 16 of the 43 studies published in 2026, and it rarely reports failure. The framework was built from the same studies it uses, and the scenario in Section 4.5 illustrates it and does not confirm it.
+The limitations are stated in the sections where they apply and are recalled here only briefly. One researcher carried out the review, with the mitigations described in Section 1.10. The search used one database and its strings matched more broadly than written, so only 7 per cent of retrieved records mention an ERP term. Two search streams were designed around technologies named in the original topic. Full texts could not be retrieved for 25 of the 43 included studies, which were assessed at abstract level. The literature is young, with 16 of the 43 studies published in 2026, and it rarely reports failure. The framework was built from the same studies it uses, and the scenario in Section 4.5 illustrates it and does not confirm it.
 
 ## 5.5 Future research
 
@@ -40,6 +40,6 @@ Each direction follows from a limitation above.
 6. Any study that compares deployment models, cloud or serverless against others, on how easily a process can be changed.
 7. A repeat of the search in more than one database, with strings that require all key terms, and with a second reviewer coding a sample of the records.
 
-## 5.6 Closing statement
+## 5.6 Concluding remarks
 
-Making an ERP-supported process easier to change is partly a technical task and mostly an organisational one. The literature shows much of the technical side and little of the organisational side. This thesis has set out what is known, what is argued and what remains open, so that the next studies can start from there.
+Making an ERP-supported process easier to change is partly a technical task and largely an organisational one. The literature documents much of the technical side and little of the organisational side. This thesis has set out what is known, what is argued and what remains open, so that subsequent studies can build on that basis.

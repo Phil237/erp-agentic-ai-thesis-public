@@ -30,7 +30,7 @@ ScienceDirect was the operational database. Scopus institutional access could no
 
 The search architecture was organised into five conceptual streams, each corresponding to an element of the research questions, plus a sixth route for citation chaining. Stream S1 addressed the core phenomenon, pairing ERP and enterprise-system terms with process agility, flexibility, adaptability and reconfiguration terms. S2 added technological-capability terms: integration, interoperability, modularity, composability, API, service orientation, microservices, event-driven processing, automation and orchestration. S3 addressed cloud computing, function-as-a-service and serverless architectures. S4 addressed autonomous and agent-based AI in enterprise and workflow contexts. S5 addressed organisational, environmental and relational conditions: governance, readiness, competence, coordination and institutional pressure.
 
-Fourteen queries were executed across the five streams between 25 and 28 November 2026, producing 422 raw records in S1, 152 in S2, 51 in S3, 131 in S4 and 172 in S5, a total of 928. The exports, the query strings and the retrieval dates are preserved in the project archive.
+Fourteen queries were executed across the five streams between 25 and 28 November 2026, producing 422 raw records in S1, 152 in S2, 51 in S3, 131 in S4 and 172 in S5, a total of 928. The exports, the query strings and the retrieval dates are provided in the supplementary materials.
 
 Two properties of the retrieved set are stated here because they affect how the rest of the review should be read.
 

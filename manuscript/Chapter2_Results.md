@@ -48,13 +48,13 @@ Relationship codes are distributed as follows: enabling 9, conditional 7, neutra
 
 That distribution is reported as a property of the literature. Sixteen of eighteen findings report that the capability or condition helps, nine without qualification and seven only under a stated condition, and none reports that it harms. A literature in which no study finds a negative effect is a literature whose publication practices reward positive results, and the absence of constraining findings should not be read as evidence that constraints are rare. Two of the included studies make this point from inside the corpus: the modular agent architecture of Skolik et al. (2026) reports improved adaptability alongside reduced predictability and greater complexity, and it is coded mixed for that reason, and Kumar et al. (2026) build their agenda around the managerial risks of autonomy and not its benefits.
 
-## 2.3 RQ1: How is ERP-enabled process agility conceptualised and characterised?
+## 2.3 RQ1: How is ERP-enabled process agility conceptualised and characterised in the literature?
 
 Four conceptualisations appear in the evidence, and they are not variants of one another. They describe different things.
 
 ### 2.3.1 Agility as runtime flexibility
 
-The first treats process agility as the capacity of a process to depart from its model while continuing to execute correctly. Andrews et al. (2021) develop mechanisms that allow data-centric and data-driven process engines to support ad-hoc change at runtime, including the reconstruction of a consistent process state after a change has been introduced, and they show that activity-centric engines cannot do this because process logic is bound to a fixed model while data-centric engines bind it to data objects. The conceptual move is important for this thesis: flexibility is not a feature that is added to a process, it is a property of where the process definition lives.
+The first treats process agility as the capacity of a process to depart from its model while continuing to execute correctly. Andrews et al. (2021) develop mechanisms that allow data-centric and data-driven process engines to support ad-hoc change at runtime, including the reconstruction of a consistent process state after a change has been introduced, and they show that activity-centric engines cannot do this because process logic is bound to a fixed model while data-centric engines bind it to data objects. The conceptual move is important for this thesis: flexibility is not a feature added to a process but a property of where the process definition resides.
 
 Wijnhoven et al. (2023) reach a compatible conclusion from the opposite direction. Studying workarounds in a small enterprise through process mining, they show that deviation from the designed process is systematic and not exceptional, and that the executed process can be observed and analysed. Agility, on this account, is already present in every organisation as workaround practice; what varies is whether the organisation can see it.
 
@@ -88,7 +88,7 @@ No study measures agility at the process level and at the firm level simultaneou
 
 And no study examines the negative case: a process that became less agile because of its ERP. The absence is a property of the literature, not a finding about the world.
 
-## 2.4 RQ2: Which technological capabilities enable or constrain ERP-enabled process agility?
+## 2.4 RQ2: Which technological capabilities does the literature identify as enabling or constraining ERP-enabled process agility?
 
 The evidence identifies six capability families. They are ordered here by the strength of the evidence, not by their prominence in the literature.
 
@@ -128,7 +128,7 @@ Three capabilities appear in the corpus as claims without supporting observation
 
 These are reported here because a capability that is frequently claimed and never measured is a candidate for the research agenda rather than a finding.
 
-## 2.5 RQ3: Which organisational, environmental and relational mechanisms connect capability to realised agility?
+## 2.5 RQ3: Which organisational, environmental and relational mechanisms connect those capabilities to realised process agility?
 
 Seven of the eighteen extracted findings are coded conditional: the capability produces agility only where something else is present. The conditions cluster into four mechanisms.
 
@@ -136,7 +136,7 @@ Seven of the eighteen extracted findings are coded conditional: the capability p
 
 Calvanese et al. (2026) treat governance as a core part of the process and not as a supporting extra: in an agentic process, the question is not whether the agent can adapt but whether the adaptation is authorised, observable and reversible. Kumar et al. (2026) extend this to evaluation frameworks that balance efficiency against transparency and contestability, and to human-in-the-loop oversight that preserves accountability without destroying the scalability that made autonomy attractive. Kapkowicz and Wieczorkowski (2026) build governance into the artefact itself, treating ERP-ready output as a control requirement and not only as an output format.
 
-The mechanism is not motivational but structural: autonomy without a governance layer does not produce process agility, it produces process drift that no one can see. This is the most consistent mechanism in the corpus and the one with the strongest conceptual grounding.
+The mechanism is not motivational but structural: autonomy without a governance layer does not produce process agility, it produces process drift that no one can observe. This is the most consistent mechanism in the corpus and the one with the strongest conceptual grounding.
 
 ### 2.5.2 Explainability as a condition of acceptance
 
@@ -164,7 +164,7 @@ Read across the three questions, the corpus supports one proposition more strong
 
 The pattern is visible in the relationship codes. Every study coded enabling either demonstrates a mechanism in a controlled setting (Andrews et al., 2021; Seiger et al., 2022) or observes a capability being used in an organisation that had already arranged itself to use it (Ofoeda et al., 2024; Wijnhoven et al., 2023). Every study coded conditional names a governance, explainability or readiness condition. No study reports a capability producing agility in an organisation lacking those conditions, and none reports a condition producing agility without a capability.
 
-The pattern also helps explain what the agent-based literature looks like. The design-science studies establish that autonomy is technically achievable and, in the same papers, identify governance as the main constraint. The literature has arrived at the organisational question faster than it arrived at the technical one, which is unusual. Chapter Three treats this as a real finding and not as a side effect of how the studies were sampled.
+The pattern also helps explain what the agent-based literature looks like. The design-science studies establish that autonomy is technically achievable and, in the same papers, identify governance as the main constraint. The literature has reached the organisational question more quickly than it reached the technical one, which is unusual. Chapter Three treats this as a real finding and not as a side effect of how the studies were sampled.
 
 ## 2.7 Interim answers
 

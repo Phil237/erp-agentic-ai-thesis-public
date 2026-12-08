@@ -111,8 +111,8 @@ These observations were used to interpret the evidence base. They did not permit
 
 The document archive contains 377 unique PDFs assembled from four upload routes. Deduplication was by SHA-256 hash, not by filename, because 120 files in the archive share only 76 distinct filenames. Files were matched to records by title verification at the document level. Automated token-coverage matching initially proposed 339 links; inspection showed that title tokens frequently occur in the reference lists of unrelated papers, and the count was rejected. Only links confirmed at title level were accepted, producing 21 verified full texts corresponding to included records.
 
-The archive, the RIS exports and the matching record are retained in the project repository and are not reproduced here. The screening register in Appendix B carries, for each record, the stream membership, the decision, the reason code and the full-text status.
+The archive, the RIS exports and the matching record are retained in the supplementary materials and are not reproduced here. The screening register in Appendix B carries, for each record, the stream membership, the decision, the reason code and the full-text status.
 
 ---
 
-**Data availability.** The RIS exports, the register build scripts, the appraisal and extraction records, and the document archive index are held in the project repository `Phil237/erp-agentic-ai-thesis` and can be supplied to an examiner on request.
+**Data availability.** The ScienceDirect export files, the screening register, the appraisal and extraction records and the scripts that recompute the counts are provided in the supplementary materials submitted with the thesis (a shared repository, `Phil237/erp-agentic-ai-thesis-public`, and an archive of the same files).
