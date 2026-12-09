@@ -1,6 +1,6 @@
 # REFERENCES
 
-This list covers the methodological and theoretical sources cited in the Introduction and Chapters One to Three. The 43 included studies are listed with DOIs in Appendix C and are not repeated here. The consolidated bibliography for the full thesis will be assembled when Chapters Four and Five are written; at that point all three lists merge into a single reference list in the required style.
+This is the reference list for the thesis. Every source cited in the Introduction and in Chapters One to Five appears either in this list or in Appendix C, which gives the 43 included studies in full with their record identifiers and evidence status; the two together form the bibliography, and no citation in the text is left without an entry. Grey and practitioner sources are listed at the end of this section and are identified as such wherever they appear in the text.
 
 ## Methodology and reporting standards
 
@@ -16,13 +16,13 @@ Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulr
 
 ## Note on sources cited in the chapters
 
-Chapters One to Three cite the 43 included studies by author and year. Every such citation resolves to an entry in Appendix C, where each study carries its record identifier (R0xx), its evidence status (FT or AB) and its DOI. Where two included studies share a first author and year, the venue is given in the text to disambiguate: Márquez and Gómez Fernández (2026) appears once in *Computers & Industrial Engineering* and once, as Crespo Márquez and Gómez Fernández (2026), in *Expert Systems with Applications*.
+Chapters Two to Five cite the 43 included studies by author and year. Every such citation resolves to an entry in Appendix C, where each study carries its record identifier (R0xx), its evidence status (FT or AB) and its DOI. Where two included studies share a first author and year, the venue is given in the text to disambiguate: Márquez and Gómez Fernández (2026) appears once in *Computers & Industrial Engineering* and once, as Crespo Márquez and Gómez Fernández (2026), in *Expert Systems with Applications*.
 
 No grey or practitioner literature is cited in Chapters One to Three. The methodology permits it only where a claim about current industry practice cannot be sourced from peer-reviewed evidence; no such claim was needed in these chapters. Where practice is described, namely the accounts-payable demonstration in Kapkowicz and Wieczorkowski (2026) and the maintenance deployments in Crespo Márquez and Gómez Fernández (2026), the source is the peer-reviewed study itself. Chapter Four, Section 4.6, uses six vendor, consultancy and analyst sources to compare practitioner claims with the review findings. They are listed below, are marked as grey literature wherever they appear in the text, and are never used as evidence for or against a proposition.
 
-## Grey literature (Chapter Four, Section 4.6 only)
+## Grey and practitioner literature
 
-These sources are not part of the evidence base. They are cited only as claims in circulation. All were accessed on 8 December 2026.
+These six sources are cited only in Section 4.6 and are not part of the evidence base. They are cited only as claims in circulation. All were accessed on 8 December 2026.
 
 - Gartner (2025). Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027. Analyst press release, 25 June 2025. https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027
 - Oracle (2026). Oracle Expands AI Agent Studio for Fusion Applications with Agentic Applications Builder and New Intelligent Workflow Tools. Vendor press release, 24 March 2026. https://www.oracle.com/news/announcement/oracle-expands-ai-agent-studio-for-fusion-applications-with-agentic-applications-builder-2026-03-24/

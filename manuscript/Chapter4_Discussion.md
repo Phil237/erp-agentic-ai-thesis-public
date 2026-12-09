@@ -38,7 +38,7 @@ One limitation applies to the whole group. Several of the studies behind P1 to P
 
 P4 states that autonomous execution produces agility only where a governance layer authorises, records and can reverse the change. P5 states that explainability is the means by which autonomous change becomes accepted practice. P6 states that where the conversion conditions are absent, the result is stalled adoption and not partial agility.
 
-These three propositions are central to the framework, and they differ in strength. P4 is the most strongly argued in the corpus and the least tested. Calvanese et al. (2026), Kumar et al. (2026), Kapkowicz and Wieczorkowski (2026) and Skolik et al. (2026) all reach governance from different directions, but no study compares the same process with and without a governance layer. P5 rests on one domain, maintenance management, and one prototype (Crespo Márquez and Gómez Fernández, 2026). P6 has moderate confidence because two designs agree, but it comes with a warning built into its own wording: a literature that rarely reports failure will always seem to support a claim about failure.
+These three propositions are central to the framework, and they differ in strength. P4 is the most strongly argued in the corpus and the least tested. Calvanese et al. (2026), Kumar et al. (2026), Kapkowicz and Wieczorkowski (2026) and Skolik et al. (2026) all reach governance from different directions, but no study compares the same process with and without a governance layer. A quasi-experimental comparison of two similar processes that differ only in their governance arrangements, a longitudinal case of one deployment observed before and after a governance layer is introduced, or a natural experiment created by a change in audit or regulatory requirements would each permit that comparison, and Section 5.5 sets out the first of these as a research direction. P5 rests on one domain, maintenance management, and one prototype (Crespo Márquez and Gómez Fernández, 2026). P6 has moderate confidence because two designs agree, but it comes with a warning built into its own wording: a literature that rarely reports failure will always seem to support a claim about failure.
 
 Two points deserve emphasis because they bear on how the framework should be used.
 
@@ -178,7 +178,7 @@ The third concerns the theories themselves. Social systems theory proved useful 
 
 ## 4.8 Implications for practice
 
-The implications are stated as hypotheses drawn from the evidence and not as tested advice. They are ordered according to the sequence in which a manager is likely to encounter the questions.
+The implications are stated as working principles, each contingent on the conditions described in the framework. They are not tested advice, and each should be read as a guide to what to examine rather than as a recommendation that the evidence has already settled. They are ordered according to the sequence in which a manager is likely to encounter the questions.
 
 1. Establish where the process logic resides before assessing what the system can do. If the process cannot be changed while it runs without failure, a richer toolset will not help (P1).
 2. Determine who may approve a change, and of what size, before any software proposes one. The governance question precedes the technology question (P4).

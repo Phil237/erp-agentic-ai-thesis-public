@@ -32,7 +32,7 @@ The limitations are stated in the sections where they apply and are recalled her
 
 Each direction follows from a limitation above.
 
-1. A field comparison of two ERP process implementations that differ in governance, to test P4 and P6 (Section 3.8).
+1. A field comparison of two ERP process implementations that differ only in governance, to test P4 and P6 (Section 3.8). The design would take one process, such as order-to-cash, in two comparable units running the same ERP release, and vary only the governance arrangements: who may approve a change, whether the change is recorded, and whether it can be reversed. The outcome measure would be the number of process changes made and the time each took over a fixed period, together with the proportion that had to be reversed, which separates agility from disruption.
 2. A before-and-after study of event-driven separation in one process, to test P2 and remove the single-setting limitation.
 3. A field deployment of an agent-based process with and without an explainability layer, to test P5.
 4. Studies that measure an environmental condition, such as regulation or audit demands, against a process-level outcome.
@@ -42,4 +42,4 @@ Each direction follows from a limitation above.
 
 ## 5.6 Concluding remarks
 
-Making an ERP-supported process easier to change is partly a technical task and largely an organisational one. The literature documents much of the technical side and little of the organisational side. This thesis has set out what is known, what is argued and what remains open, so that subsequent studies can build on that basis.
+Making an ERP-supported process easier to change is partly a technical task and largely an organisational one. The literature documents much of the technical side and little of the organisational side. This thesis has set out what is known, what is argued and what remains open, so that subsequent studies can build on that basis. It also records something about the state of the field, and not only about ERP systems. Across almost every family of technology examined here, the evidence is strongest where a capability is built and weakest where that capability is converted into practice. The gap identified at the outset is therefore a finding about information systems research as much as a limitation of this review: the field has learned to demonstrate what a process can be made to do, and has not yet learned to explain what organisations then do with it.
