@@ -241,7 +241,7 @@ readme=[
 ['  ERP_Anchor','Per included study: how often ERP or enterprise-system terms occur, and a three-level anchor class.'],
 ['  Proposition_Trace, Robustness','Which studies support each proposition, and how the grade holds up when abstract-level, adjacent or non-ERP studies are removed, and under leave-one-out.'],
 ['  Change_Log','What changed in this version and why.'],
-['Limits','Single researcher; one database; AI-assisted second pass is a consistency check, not independent dual screening. The 21 Dec 2026 re-run reproduced 740 of 757 results but not 180 of the 928 export entries; matching was by normalised title because results pages show no DOI; the November search box was not recorded and is inferred (general box).']]
+['Limits','Single researcher; one database; AI-assisted second pass is a consistency check, not independent dual screening. The 21 Dec 2026 re-run reproduced 740 of 757 results but not 180 of the 928 export entries; matching was by normalised title because results pages show no DOI; 62 of the 68 titles not returned are Emerald articles; the November search box was not recorded and is inferred (general box).']]
 for i,(a,b) in enumerate(readme,1):
     ws.cell(i,1,a).font=Font(bold=True); ws.cell(i,2,b).alignment=Alignment(wrap_text=True,vertical='top')
 ws.column_dimensions['A'].width=30; ws.column_dimensions['B'].width=120
