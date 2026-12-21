@@ -4,115 +4,141 @@
 
 | Item | Value |
 |---|---|
-| Formal database | ScienceDirect |
+| Formal database | ScienceDirect (Elsevier) |
 | Supplementary source available | Academic Complete (not used to extend the record set) |
 | Scopus | Institutional access not verified; not used |
 | EBSCO | Unavailable; not used |
-| Field searched | Title, Abstract or Keywords |
-| Evidence window | 2020–2026 |
-| Retrieval dates | 25–28 November 2026 |
-| Export format | RIS, one file per results page |
+| Interface | Advanced Search form |
+| Field specified in the protocol | Title, abstract or keywords |
+| Box used on the retrieval dates | Not recorded at the time; see Section A.6 |
+| Evidence window | 2020 to 2026, applied as the year filter |
+| Retrieval dates | 25 to 28 November 2026 (pilot of the strings on 21 September 2026) |
+| Export format | RIS, up to 100 records per file |
+| Full detail per query | Master evidence workbook (Appendix B), sheet Query_Log |
 
-ScienceDirect's interface reports a limit of 8 Boolean operators per query. The conceptual stream strings were therefore implemented as logically complete sub-queries, each retaining at least one enterprise-system term group AND one process-agility term group, and the returned sets were merged and deduplicated. No stream was implemented by running its two blocks independently.
+The interface allows at most eight Boolean operators per search field. S1 uses eight in each of its four sub-queries. S2 to S5 use five. Wildcards were not accepted by the interface in the pilot, so none were used, and plural and variant forms were therefore not systematically captured. This is a limitation of the executed search.
 
 ## A.2 Stream structure
 
-| Stream | Research question | Concept |
+| Stream | Research question | Concept added to the enterprise-system block and the phenomenon block |
 |---|---|---|
-| S1 | RQ1 | Core phenomenon: ERP / enterprise systems and process agility, flexibility, adaptability, reconfiguration |
-| S2 | RQ2 | Technological capability: integration, interoperability, automation, orchestration |
-| S3 | RQ2 | Cloud computing, function-as-a-service and serverless process platforms |
-| S4 | RQ2 | Agentic AI, autonomous agents and AI-enabled workflows |
-| S5 | RQ3 | Organisational, environmental and relational mechanisms: implementation, readiness, governance, coordination, competence, institution, regulation |
-| S6 | Supplementary | Citation chaining (not executed as a systematic route; recorded as unused) |
+| S1 | RQ1 | Core phenomenon: ERP and enterprise-system terms with process agility, flexibility, adaptability, reconfiguration and adaptation terms |
+| S2 | RQ2 | Technological or IT capability; integration or interoperability; automation or orchestration |
+| S3 | RQ2 | Function as a service or serverless; sensitivity route with workflow or business process in place of the agility block |
+| S4 | RQ2 | Agentic AI or AI agent; sensitivity route with workflow or business process in place of the agility block |
+| S5 | RQ3 | Implementation or adoption; readiness or governance; coordination or competence; institution or regulation |
 
-## A.3 Queries and per-query retrieval
+Citation chaining was planned as a supplementary route. It was not carried out, and no record entered the review from any source other than the 14 queries.
 
-Fourteen queries were executed, producing eighteen export files. Counts are raw records before deduplication.
+## A.3 Queries as executed
 
-**Table A.1. Queries, streams and raw retrieval**
+Fourteen queries were run and exported as eighteen files. Each string below is the string entered, with its grouping brackets. Counts are raw records before deduplication.
 
-| Query | Stream | Raw records | Result-set files |
-|---|---|---:|---:|
-| SD-S1a ERP × process agility | S1 | 247 | 3 |
-| SD-S1b ERP × process reconfiguration | S1 | 111 | 2 |
-| SD-S1c Enterprise systems × process agility | S1 | 44 | 1 |
-| SD-S1d Enterprise systems × process adaptation | S1 | 20 | 1 |
-| SD-S2a Technological capabilities | S2 | 52 | 1 |
-| SD-S2b Integration and interoperability | S2 | 56 | 1 |
-| SD-S2c Automation and orchestration | S2 | 44 | 1 |
-| SD-S3a FaaS / serverless and agility | S3 | 1 | 1 |
-| SD-S3c Serverless workflows | S3 | 50 | 1 |
-| SD-S4c Agentic AI workflows | S4 | 131 | 2 |
-| SD-S5a Implementation and adoption | S5 | 55 | 1 |
-| SD-S5b Readiness and governance | S5 | 38 | 1 |
-| SD-S5c Coordination and competence | S5 | 43 | 1 |
-| SD-S5d Institution and regulation | S5 | 36 | 1 |
-| **Total** | | **928** | **18** |
+**S1a.** ERP block 1 with agility block 1; the core pairing. Operators: 8. Pilot count (21 September): 245. Export count (November): 247, in 3 files.
 
-**Table A.2. Stream-level reconciliation**
+    ("enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system") AND ("business process agility" OR "process agility" OR "business process flexibility" OR "process flexibility" OR "process adaptability")
 
-| Stream | Raw | Unique after dedup | Included at title/abstract | Appraised at full text |
-|---|---:|---:|---:|---:|
-| S1 | 422 | 372 | 27 | 9 |
-| S2 | 152 | 56 | 7 | 3 |
-| S3 | 51 | 50 | 2 | 0 |
-| S4 | 131 | 131 | 15 | 9 |
-| S5 | 172 | 57 | 7 | 3 |
-| **Total** | **928** | **540 unique (13 records in more than one stream)** | **46** | **18** |
+**S1b.** ERP block 1 with agility block 2 (reconfiguration, adaptation). Operators: 8. Pilot count (21 September): 99. Export count (November): 111, in 2 files.
 
-## A.4 Query strings as executed: S1
+    ("enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system") AND ("business process adaptability" OR "process reconfiguration" OR "business process reconfiguration" OR "process adaptation" OR "business process adaptation")
 
-Each S1 sub-query joins one enterprise-system block to one phenomenon block with AND. They are shown below as blocks; the conjunction applies across the row.
+**S1c.** ERP block 2 (enterprise information system, cloud ERP) with agility block 1. Operators: 8. Pilot count (21 September): 44. Export count (November): 44, in 1 file.
 
-**Table A.3. S1 sub-queries**
+    ("enterprise information system" OR "cloud ERP" OR "cloud-based ERP" OR "ERP-enabled") AND ("business process agility" OR "process agility" OR "business process flexibility" OR "process flexibility" OR "process adaptability")
 
-| Query | Enterprise-system block | Phenomenon block (joined by AND) |
-|---|---|---|
-| SD-S1a | "enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system" | "business process agility" OR "process agility" OR "business process flexibility" OR "process flexibility" OR "process adaptability" |
-| SD-S1b | "enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system" | "business process adaptability" OR "process reconfiguration" OR "business process reconfiguration" OR "process adaptation" OR "business process adaptation" |
-| SD-S1c | "enterprise information system" OR "cloud ERP" OR "cloud-based ERP" OR "ERP-enabled" | "business process agility" OR "process agility" OR "business process flexibility" OR "process flexibility" OR "process adaptability" |
-| SD-S1d | "enterprise information system" OR "cloud ERP" OR "cloud-based ERP" OR "ERP-enabled" | "business process adaptability" OR "process reconfiguration" OR "business process reconfiguration" OR "process adaptation" OR "business process adaptation" |
+**S1d.** ERP block 2 with agility block 2; smallest set. Operators: 8. Pilot count (21 September): 19. Export count (November): 20, in 1 file.
 
-Each sub-query uses exactly eight Boolean operators (seven OR plus one AND), which is the interface maximum. Wildcard truncation was removed from the S1 pilot so that the queries remain reproducible within that limit; plural and variant forms were therefore not systematically captured, which is a limitation of the executed search rather than of the design.
+    ("enterprise information system" OR "cloud ERP" OR "cloud-based ERP" OR "ERP-enabled") AND ("business process adaptability" OR "process reconfiguration" OR "business process reconfiguration" OR "process adaptation" OR "business process adaptation")
 
-## A.5 Query strings as specified for S2 to S5
+**S2a.** Adds technological or IT capability (RQ2). Operators: 5. Pilot count (21 September): 50. Export count (November): 52, in 1 file.
 
-The protocol specifies three-block conjunctive strings for S2 to S5. The interface limit rules out entering them as written, so each was implemented as a set of logically complete sub-queries retaining the same conjunction, and the returned sets were merged. The specified blocks are reproduced below; the as-executed sub-query variants are preserved in the export archive and can be supplied on request.
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND ("technological capability" OR "IT capability")
 
-**Table A.4. S2 to S5 query blocks**
+**S2b.** Adds integration or interoperability (RQ2). Operators: 5. Pilot count (21 September): 54. Export count (November): 56, in 1 file.
 
-| Query | Block 1: enterprise system | Block 2: phenomenon | Block 3: added concept |
-|---|---|---|---|
-| SD-S2 technological capability | "enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system" OR "enterprise information system" OR "cloud ERP" OR "cloud-based ERP" OR "ERP-enabled" | process agility, flexibility, adaptability, reconfiguration and adaptation phrases (as S1a and S1b combined) | "technological capability" OR "IT capability" OR "digital capability" OR integration OR interoperability OR modularity OR extensibility OR composability OR API OR "application programming interface" OR "service-oriented architecture" OR microservice OR "event-driven" OR automation OR orchestration OR "real-time" OR "cloud computing" |
-| SD-S3 FaaS and serverless, primary | as S1 | as S1 | "function as a service" OR FaaS OR serverless OR "serverless computing" OR "cloud function" OR "function-based computing" |
-| SD-S3 FaaS and serverless, sensitivity variant | "enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system" OR "enterprise application" | "function as a service" OR FaaS OR serverless OR "serverless computing" OR "cloud function" OR "function-based computing" | workflow OR "business process" OR integration OR API OR orchestration OR automation |
-| SD-S4 agentic AI, primary | as S1 | as S1 | "agentic AI" OR "agentic artificial intelligence" OR "AI agent" OR "artificial intelligence agent" OR "autonomous AI" OR "autonomous agent" OR "intelligent agent" OR "AI-driven autonomous" OR "goal-directed agent" |
-| SD-S4 agentic AI, sensitivity variant | "enterprise resource planning" OR ERP OR "ERP system" OR "enterprise system" OR "enterprise application" | "agentic AI" OR "agentic artificial intelligence" OR "AI agent" OR "autonomous AI" OR "autonomous agent" OR "AI-driven autonomous" OR "goal-directed agent" | workflow OR "business process" OR orchestration OR automation OR "enterprise application" |
-| SD-S5 mechanisms and context | as S1 | as S1 | organisation OR organization OR implementation OR adoption OR readiness OR governance OR coordination OR capability OR skill OR competence OR culture OR structure OR leadership OR "human technology" OR "human-technology" OR appropriation OR enactment OR environment OR institution OR regulation OR stakeholder OR "business process management capability" |
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND (integration OR interoperability)
 
-Where a row reads "as S1", the block is the eight-term enterprise-system block and the twelve-term process-agility block of the S1 specification, used unchanged.
+**S2c.** Adds automation or orchestration (RQ2). Operators: 5. Pilot count (21 September): 42. Export count (November): 44, in 1 file.
 
-### Note on the executed queries
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND (automation OR orchestration)
 
-The per-query record names in Table A.1, for example SD-S5a implementation and adoption and SD-S5b readiness and governance, reflect the sub-query division actually used. Splitting a three-block conjunction into sub-queries that each retain all three blocks cannot broaden a result set; the behaviour reported in Section A.6 therefore indicates that the interface applied the blocks disjunctively in practice. The specification above is reported as the design, and the behaviour is reported as an execution defect.
+**S3a.** Adds function as a service or serverless (RQ2). Operators: 5. Pilot count (21 September): 1. Export count (November): 1, in 1 file.
+
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND ("function as a service" OR serverless)
+
+**S3c.** Sensitivity route: agility block relaxed to workflow or business process, because S3a returned one record. Operators: 5. Pilot count (21 September): 47. Export count (November): 50, in 1 file.
+
+    ("enterprise resource planning" OR ERP) AND (workflow OR "business process") AND ("function as a service" OR serverless)
+
+**S4c.** Sensitivity route: agility block relaxed to workflow or business process, because the direct pilot variants S4a and S4b returned none. Operators: 5. Pilot count (21 September): 111. Export count (November): 131, in 2 files.
+
+    ("enterprise resource planning" OR ERP) AND (workflow OR "business process") AND ("agentic AI" OR "AI agent")
+
+**S5a.** Adds implementation or adoption (RQ3). Operators: 5. Pilot count (21 September): 53. Export count (November): 55, in 1 file.
+
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND (implementation OR adoption)
+
+**S5b.** Adds readiness or governance (RQ3). Operators: 5. Pilot count (21 September): 36. Export count (November): 38, in 1 file.
+
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND (readiness OR governance)
+
+**S5c.** Adds coordination or competence (RQ3). Operators: 5. Pilot count (21 September): 41. Export count (November): 43, in 1 file.
+
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND (coordination OR competence)
+
+**S5d.** Adds institution or regulation (RQ3). Operators: 5. Pilot count (21 September): 34. Export count (November): 36, in 1 file.
+
+    ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND (institution OR regulation)
+
+**Table A.1. Stream-level reconciliation**
+
+| Stream | Raw | Unique with stream membership | Included at title and abstract | Included after full text | Of which read in full |
+|---|---:|---:|---:|---:|---:|
+| S1 | 422 | 372 | 29 | 26 | 10 |
+| S2 | 152 | 56 | 7 | 7 | 3 |
+| S3 | 51 | 50 | 2 | 1 | 0 |
+| S4 | 131 | 131 | 16 | 14 | 9 |
+| S5 | 172 | 57 | 7 | 7 | 3 |
+| **Total** | **928** | **540 unique** | **46** | **40** | **19** |
+
+Records belonging to several streams count in each of them, so the stream columns do not sum to the totals. Of the 540 unique records, 69 belong to more than one stream (13 to two, 55 to three, one to four). Of the 46 included at title and abstract, 8 do.
+
+## A.4 Queries run only as pilots
+
+Three pilot variants returned no results on 21 September 2026 and were not exported. They are recorded so that the absence of exports is explained.
+
+**Table A.2. Pilot-only queries**
+
+| Query | String | Pilot count |
+|---|---|---:|
+| S3b | (\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (\"serverless computing\" OR \"cloud function\") | 0 |
+| S4a | (\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (\"agentic AI\" OR \"agentic artificial intelligence\") | 0 |
+| S4b | (\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (\"AI agent\" OR \"autonomous AI\") | 0 |
+
+## A.5 Provenance of the strings, and why 14 queries
+
+The 14 strings are the strings tested in the pilot of 21 September 2026 and recorded in the pilot notes held in the evidence package. The strings entered in November were not saved with the exports. Their identity with the pilot strings is inferred from the export file names and from the counts: twelve of the 14 export counts are within three records of the pilot count, and the larger differences are in S1b (99 to 111) and S4c (111 to 131), sets that grow quickly because the literature is recent. The inference is reasonable but it is an inference.
+
+The number of queries follows from the design. The eight-operator limit forced the S1 vocabulary into four complete sub-queries, which together form the S1 concept. For S2 to S5 the pilot plan keeps each string to five operators and tests one concept group per sub-query, so that the contribution of each group can be seen separately. S3 and S4 were also run in a sensitivity form because the direct intersections returned none or one record in the pilot. The reason for each query is given in Section A.3 and in the Query_Log sheet. The pilot plan asked for the title, abstract or keywords field "or the equivalent field exposed by the interface", so the wording of the protocol and the field actually used may differ, as Section A.6 shows.
 
 ## A.6 Retrieval behaviour observed
 
-Two properties of the retrieved corpus are reported as findings about the search, not about the literature.
+Three properties of the retrieved corpus are reported as findings about the search, not about the literature.
 
-**Boolean expansion.** The documented strings require both blocks to be present. In the returned corpus, 38 of the 540 unique records (7.0 per cent) contain an ERP term. The proportion is stable across all fourteen queries, ranging from 4.9 to 7.6 per cent. A uniform rate of that kind indicates that the interface matched terms disjunctively across the query rather than requiring the two blocks to intersect, so that records matching only a generic phenomenon term were returned alongside records matching both blocks. The effect was verified by full-text and abstract term counts on the retrieved set, and it accounts for the majority of the 377 T1 exclusions.
+**Mismatch with the written strings.** Each string requires an enterprise-system term and a phenomenon term, and the protocol specified the title, abstract or keywords field. In the exports, 40 of the 540 unique records (7.4 per cent) carry an enterprise-system term in title, abstract or keywords, 14 carry a phenomenon term, none carries both, and 486 carry neither. The share with an enterprise-system term differs by query (S1a 15 of 247, 6.1 per cent; S1b 8 of 111; S4c 13 of 131; S3a, S5c none), so it is not stable across queries. Of the 376 archived documents, only 17 contain both an ERP term and a process-agility term anywhere in the full text. Neither a title-abstract-keyword search nor a full-text search with the written logic would therefore have produced this set.
 
-**Stream redundancy.** All 56 unique records from S2 also appear in S1, and all 57 unique records from S5 appear in S1 or S2. Because both streams add a conjunct to the S1 concept, a subset relationship is expected; the practical consequence is that S2 and S5 did not extend coverage, and the review does not claim five independent bodies of evidence.
+**Probes on 21 December 2026.** To see how the interface behaves, S1a and S2a were run again in the general search box and in the title, abstract and keywords box. S1a returned 205 results in the general box and 2 in the title, abstract and keywords box. S2a returned 35 and 0. S1a without its brackets returned 4,560, which shows that the November strings must have been entered with brackets. The recorded November and pilot counts (247 and 245 for S1a, 52 and 50 for S2a) were higher than the general-box probe counts, and no screenshots of the November searches were kept. The cause of the mismatch is not established. The publisher then blocked further automated access from the research environment, so the re-run of all 14 queries could not be completed. The Rerun_Protocol sheet of the master workbook lists the permalink of each query in both boxes, so that a reader with access can complete it, and the first 100 DOIs of each result can be compared with the RIS exports.
 
-These observations were used to interpret the evidence base. They did not permit retrospective correction of retrieval, and a corrected search is the first item on the research agenda in Chapter Five.
+**Stream redundancy.** All 56 unique records from S2 and all 57 from S5 also appear in S1. Because both streams add a conjunct to the S1 concept, a subset relationship is expected. S2 and S5 did not extend coverage, and the review does not claim five independent bodies of evidence.
+
+These observations were used to interpret the evidence base. They did not permit a correction of the retrieval, and a corrected search is the first item on the research agenda in Chapter Five.
 
 ## A.7 Provenance of the document archive
 
-The document archive contains 377 unique PDFs assembled from four upload routes. Deduplication was by SHA-256 hash, not by filename, because 120 files in the archive share only 76 distinct filenames. Files were matched to records by title verification at the document level. Automated token-coverage matching initially proposed 339 links; inspection showed that title tokens frequently occur in the reference lists of unrelated papers, and the count was rejected. Only links confirmed at title level were accepted, producing 21 verified full texts corresponding to included records.
+The document archive contains 377 unique PDFs assembled from four upload routes. Deduplication was by SHA-256 hash, not by filename, because 120 files in the archive share only 76 distinct filenames. Files were matched to records by title verification at the document level. Automated token-coverage matching initially proposed 339 links; inspection showed that title tokens frequently occur in the reference lists of unrelated papers, and the count was rejected. Only links confirmed at title level were accepted, producing 21 verified full texts corresponding to included records. Four further full texts were obtained from open-access sources on 21 December 2026, so 25 included records were read in full.
 
-The archive, the RIS exports and the matching record are retained in the supplementary materials and are not reproduced here. The screening register in Appendix B carries, for each record, the stream membership, the decision, the reason code and the full-text status.
+The archive, the RIS exports and the matching record are retained in the evidence package and are not reproduced here. The screening register in Appendix B carries, for each record, the stream membership, the decision, the reason code and the full-text status.
 
 ---
 
-**Data availability.** The ScienceDirect export files, the screening register, the appraisal and extraction records and the scripts that recompute the counts are provided in the supplementary materials submitted with the thesis (a shared repository, `Phil237/erp-agentic-ai-thesis-public`, and an archive of the same files).
+**Data availability.** The evidence package is a public repository at https://github.com/Phil237/erp-agentic-ai-thesis-public, released as version v1.1 (tag v1.1-review-response). It contains the ScienceDirect export files, the screening register, the appraisal and extraction records, the scripts that recompute the counts and the master evidence workbook (Appendix B).

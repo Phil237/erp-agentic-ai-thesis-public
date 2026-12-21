@@ -68,9 +68,9 @@ The research has two practical implications. The first concerns investment. Orga
 
 ## Overview of the method
 
-A systematic literature review was carried out following Okoli (2015) and reported according to PRISMA 2020. Fourteen searches across five conceptual streams were run in ScienceDirect between 25 and 28 November 2026. They returned 928 records, of which 540 remained after duplicates were removed. Screening of titles and abstracts excluded 494 and left 46 for full-text retrieval. Twenty-one were retrieved and assessed, and three of those were excluded at full text. The review includes 43 studies. Of these, 18 were appraised and extracted in full and 25 remain at abstract level.
+A systematic literature review was carried out following Okoli (2015) and reported according to PRISMA 2020. Fourteen searches across five conceptual streams were run in ScienceDirect between 25 and 28 November 2026. They returned 928 records, of which 540 remained after duplicates were removed. Screening of titles and abstracts excluded 494 and left 46 for full-text retrieval. Twenty-five were retrieved and assessed in full, and six of those were excluded at full text. The review includes 40 studies. Of these, 19 were appraised and extracted in full and 21 remain at abstract level.
 
-Two weaknesses in the search itself are reported in the thesis. The queries returned a wider set of records than their written logic implies, so that only 7 per cent of the retrieved records contain an ERP term. Two of the five streams also returned no records that the others had not already returned. Both are described in Section 1.3, and both limit what the review can claim.
+Two weaknesses in the search itself are reported in the thesis. The retrieved records do not match what the written queries should return, and only 7 per cent of them carry an ERP term in the title, abstract or keywords. Two of the five streams also returned no records that the core stream had not already returned. Both are described in Section 1.3, and both limit what the review can claim. The exact search strings, the second-pass screening check and the record of what could and could not be re-run are in Appendices A and B.
 
 ## Structure of the thesis
 

@@ -9,6 +9,7 @@ Author: Ajugonyi Ekwebe Phelim. Programme: Master of Management of Information S
 | Folder | Content |
 |---|---|
 | `evidence/` | Evidence of the implementation process and results: preparation plan, supervision log, data sets, source code, feedback, version history, grey literature log. Start with `evidence/README.md`. |
+| `evidence/08_Master_Workbook/` | One spreadsheet with every log in a separate sheet: query log, re-run permalinks, PRISMA and stream reconciliation, screening register, second-pass check, full-text retrieval, extraction, appraisal, ERP anchor, proposition trace and robustness, change log. |
 | `manuscript/` | Current text of the Introduction, Chapters One to Five, appendices and references, the figures, a typeset PDF, and the planning outline for Chapters Four and Five. |
 | `preparation_record/` | Early design drafts of the review protocol and search strategy, kept as written at the time. Where they differ from Chapter One and Appendix A, the thesis is the authoritative version. |
 
@@ -16,9 +17,9 @@ Author: Ajugonyi Ekwebe Phelim. Programme: Master of Management of Information S
 
 Run `python3 evidence/04_Source_Code/verify_counts.py`. It recomputes the screening counts from `evidence/03_Data_Sets/Screening_Register_540.csv`.
 
-## Status
+## Version
 
-The thesis is in progress. Chapters One to Three are approved by the supervisor. Chapters Four and Five are first drafts and are still under review. The repository will be updated as the work is completed.
+Version 1.1 (tag `v1.1-review-response`, 21 December 2026) follows a review of the submitted thesis. It documents the 14 executed queries, recomputes every count from the exports, reads four further full texts, adds a blind second-pass screening check, an ERP-anchor classification and a proposition trace, and adds the master evidence workbook. `evidence/06_Version_History/Change_Log_v1.1.md` lists the changes.
 
 ## Rights
 

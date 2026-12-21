@@ -1,6 +1,6 @@
-# APPENDIX C: REFERENCE LIST OF INCLUDED STUDIES (n = 43)
+# APPENDIX C: REFERENCE LIST OF INCLUDED STUDIES (n = 40)
 
-All 43 included studies are listed alphabetically by first author. The record identifier (R0xx) is the stable identifier used throughout Chapters Two and Three and in the screening register in Appendix B. Status indicates the level of evidence: FT = full text retrieved, appraised and extracted; AB = abstract-level evidence only, full text not retrievable.
+All 40 included studies are listed alphabetically by first author. The record identifier (R0xx) is the stable identifier used in the screening register and workbook in Appendix B. Chapters Two and Three give the identifier at first mention of each study. Status indicates the level of evidence: FT = full text read, appraised and extracted; AB = abstract-level evidence only, full text not retrieved. Three records that were included at title and abstract and later excluded at full text after open-access retrieval (R336, R470, R500) are listed in Table D.3 and not here.
 
 Volume, issue and page ranges are to be completed from publisher records at final formatting; every entry carries a DOI that resolves to the version of record.
 
@@ -50,8 +50,6 @@ Volume, issue and page ranges are to be completed from publisher records at fina
 
 **R435** (FT). Márquez, Adolfo Crespo; Gómez Fernández, Juan F. (2026). Agentic AI for maintenance management: a process-centric review and a staged framework for industrial adoption. *Computers & Industrial Engineering*. https://doi.org/10.1016/j.cie.2026.112285
 
-**R336** (AB). Necula, Sabina-Cristiana; Sireteanu, Napoleon-Alexandru (2025). A Hierarchical Attention Framework for Business Information Systems: Theoretical Foundation and Proof-of-Concept Implementation. *Computers, Materials and Continua*. https://doi.org/10.32604/cmc.2025.070861
-
 **R019** (FT). Nguyen, Ngoc Dang Khoa; Ali, Imran; Gupta, Shivam; Chen, Ruihong; Naresho, Bajjet Sylvester (2024). Bridging the Nexus Between Cloud ERP and Enterprise Resilience. *Journal of Global Information Management*. https://doi.org/10.4018/jgim.336556
 
 **R235** (FT). Ofoeda, Joshua; Boateng, Richard; Effah, John (2024). API integration and organisational agility outcomes in digital music platforms: A qualitative case study. *Heliyon*. https://doi.org/10.1016/j.heliyon.2024.e31756
@@ -62,13 +60,11 @@ Volume, issue and page ranges are to be completed from publisher records at fina
 
 **R373** (AB). Qu, Mengjin; Li, Qing; Panetto, Hervé (2026). From connection to cognitive interoperability: An evolutionary review of manufacturing enterprise integration and interoperability. *Annual Reviews in Control*. https://doi.org/10.1016/j.arcontrol.2026.101085
 
-**R500** (AB). Ritter, Daniel (2022). Cost-aware process modeling in multiclouds. *Information Systems*. https://doi.org/10.1016/j.is.2021.101969
-
 **R446** (AB). Santoro, Gabriele; Beimer, Pietro; Lazari, Andrea (2026). Ok CESARE, can you do this for me? Insights on how artificial intelligence fosters knowledge management. *Journal of Knowledge Management*. https://doi.org/10.1108/jkm-01-2025-0070
 
 **R430** (AB). Sasidharan, Sharath (2021). Technostress in the workplace: a social network perspective. *Information Technology & People*. https://doi.org/10.1108/itp-09-2020-0649
 
-**R320** (AB). Saïah, Félicia; Vega, Diego; Kovács, Gyöngyi (2023). Toward a common humanitarian supply chain process model: the Frontline Humanitarian Logistics Initiative. *International Journal of Operations & Production Management*. https://doi.org/10.1108/ijopm-01-2023-0054
+**R320** (FT). Saïah, Félicia; Vega, Diego; Kovács, Gyöngyi (2023). Toward a common humanitarian supply chain process model: the Frontline Humanitarian Logistics Initiative. *International Journal of Operations & Production Management*. https://doi.org/10.1108/ijopm-01-2023-0054
 
 **R277** (FT). Seiger, Ronny; Malburg, Lukas; Weber, Barbara; Bergmann, Ralph (2022). Integrating process management and event processing in smart factories: A systems architecture and use cases. *Journal of Manufacturing Systems*. https://doi.org/10.1016/j.jmsy.2022.05.012
 
@@ -85,7 +81,5 @@ Volume, issue and page ranges are to be completed from publisher records at fina
 **R526** (AB). Wang, Li-Chih; Chen, Chun-Chih; Liu, Jen-Li; Chu, Pei-Chun (2021). Framework and deployment of a cloud-based advanced planning and scheduling system. *Robotics and Computer-Integrated Manufacturing*. https://doi.org/10.1016/j.rcim.2020.102088
 
 **R291** (FT). Wijnhoven, Fons; Hoffmann, Petra; Bemthuis, Rob; Boksebeld, Jurian (2023). Using process mining for workarounds analysis in context: Learning from a small and medium-sized company case. *International Journal of Information Management Data Insights*. https://doi.org/10.1016/j.jjimei.2023.100163
-
-**R470** (AB). Witkowski, Aron; Wodecki, Andrzej (2026). A prescriptive generative AI maturity model for new product development processes. *Journal of Manufacturing Technology Management*. https://doi.org/10.1108/jmtm-09-2025-0884
 
 **R266** (AB). Yoshikuni, Adilson Carlos; Dwivedi, Rajeev; Favaretto, José Eduardo Ricciardi; Zhou, Duanning (2023). How enterprise information systems strategies-enabled strategy-making influences organizational agility: mediated role of IT-enabled dynamic capabilities in two BRICS countries study. *Journal of Enterprise Information Management*. https://doi.org/10.1108/jeim-06-2023-0275

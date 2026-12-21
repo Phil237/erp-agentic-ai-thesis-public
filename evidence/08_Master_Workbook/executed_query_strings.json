@@ -1,0 +1,16 @@
+{
+ "S1a": "(\"enterprise resource planning\" OR ERP OR \"ERP system\" OR \"enterprise system\") AND (\"business process agility\" OR \"process agility\" OR \"business process flexibility\" OR \"process flexibility\" OR \"process adaptability\")",
+ "S1b": "(\"enterprise resource planning\" OR ERP OR \"ERP system\" OR \"enterprise system\") AND (\"business process adaptability\" OR \"process reconfiguration\" OR \"business process reconfiguration\" OR \"process adaptation\" OR \"business process adaptation\")",
+ "S1c": "(\"enterprise information system\" OR \"cloud ERP\" OR \"cloud-based ERP\" OR \"ERP-enabled\") AND (\"business process agility\" OR \"process agility\" OR \"business process flexibility\" OR \"process flexibility\" OR \"process adaptability\")",
+ "S1d": "(\"enterprise information system\" OR \"cloud ERP\" OR \"cloud-based ERP\" OR \"ERP-enabled\") AND (\"business process adaptability\" OR \"process reconfiguration\" OR \"business process reconfiguration\" OR \"process adaptation\" OR \"business process adaptation\")",
+ "S2a": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (\"technological capability\" OR \"IT capability\")",
+ "S2b": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (integration OR interoperability)",
+ "S2c": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (automation OR orchestration)",
+ "S3a": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (\"function as a service\" OR serverless)",
+ "S3c": "(\"enterprise resource planning\" OR ERP) AND (workflow OR \"business process\") AND (\"function as a service\" OR serverless)",
+ "S4c": "(\"enterprise resource planning\" OR ERP) AND (workflow OR \"business process\") AND (\"agentic AI\" OR \"AI agent\")",
+ "S5a": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (implementation OR adoption)",
+ "S5b": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (readiness OR governance)",
+ "S5c": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (coordination OR competence)",
+ "S5d": "(\"enterprise resource planning\" OR ERP) AND (\"business process agility\" OR \"process agility\") AND (institution OR regulation)"
+}

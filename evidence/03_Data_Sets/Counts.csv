@@ -5,17 +5,17 @@ Unique records screened,540,screening population
 Included at title/abstract,46,
 Excluded at title/abstract,494,
 Reports sought for retrieval,46,
-Reports retrieved (verified full text),21,title-verified against archive PDFs
-Reports not retrieved,25,
-Reports assessed for eligibility,21,F1-F11
-Excluded at full text (F2),3,"R065, R331, R457"
-Studies included,43,18 full-text appraised + 25 abstract-only
+Reports retrieved and read in full,25,21 from document archive (title-verified) + 4 open-access PDFs on 21 Dec 2026
+Reports not retrieved,21,abstract-level evidence only
+Reports assessed for eligibility,25,F1-F11
+Excluded at full text (F2),6,"R065, R331, R457, R336, R470, R500"
+Studies included,40,19 full-text appraised + 21 abstract-only
 ,,
 Exclusion code,n,Definition
-T1 no enterprise-system context,377,
-T6 publication type,45,"book chapters, indexes, contents pages"
+T1 no enterprise-system or business-process-system context,377,
+T6 publication type,45,"40 book chapters, 5 index/contents entries"
 T8 out of domain,28,
 T2 no process-agility phenomenon,25,title/abstract stage
-F2 process-agility phenomenon insufficient,3,"full-text stage: R065, R331, R457"
+F2 process-agility phenomenon insufficient,6,full-text stage
 T4 technology incidental,11,
 T3 wrong agility domain,8,

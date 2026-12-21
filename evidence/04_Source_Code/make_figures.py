@@ -94,9 +94,9 @@ def fig_prisma():
         (0.535, "Retrieval",
          "Reports sought for retrieval\nn = 46"),
         (0.390, "Eligibility",
-         "Reports assessed for eligibility\nat full text   n = 21"),
+         "Reports assessed for eligibility\nat full text   n = 25"),
         (0.245, "Included",
-         "Studies included in the review\nn = 43"),
+         "Studies included in the review\nn = 40"),
     ]
 
     for y, stage, text in main_rows:
@@ -112,15 +112,15 @@ def fig_prisma():
     box(ax, XS, 0.855, WS, H, "Records identified from\nother sources\nn = 0", fs=7.6)
     box(ax, XS, 0.645, WS, 0.181,
         "Records excluded   n = 494\n\n"
-        "T1  no enterprise context  377\n"
+        "T1  no enterprise-system context  377\n"
         "T6  publication type  45\n"
         "T8  out of domain  28\n"
         "T2  no agility phenomenon  25\n"
         "T4  technology incidental  11\n"
         "T3  wrong agility domain  8", fs=6.9, fc="#f7f7f7")
-    box(ax, XS, 0.535, WS, H, "Reports not retrieved\nn = 25", fs=7.6)
+    box(ax, XS, 0.535, WS, H, "Reports not retrieved\nn = 21", fs=7.6)
     box(ax, XS, 0.390, WS, H,
-        "Reports excluded   n = 3\nF2: process-agility\nphenomenon insufficient", fs=7.2, fc="#f7f7f7")
+        "Reports excluded   n = 6\nF2: process-agility\nphenomenon insufficient", fs=7.2, fc="#f7f7f7")
 
     for y in (0.855, 0.690, 0.535, 0.390):
         arrow(ax, XM + WM, y + H / 2, XS, y + H / 2, lw=0.9)
@@ -132,9 +132,9 @@ def fig_prisma():
             color=GREY, style="italic", ha="left", va="center")
 
     box(ax, XM + 0.012, 0.095, 0.190, 0.085,
-        "Appraised and\nextracted in full\nn = 18", fc="white", fs=8)
+        "Appraised and\nextracted in full\nn = 19", fc="white", fs=8)
     box(ax, XM + 0.233, 0.095, 0.190, 0.085,
-        "Abstract-level\nevidence only\nn = 25", fc="white", fs=8)
+        "Abstract-level\nevidence only\nn = 21", fc="white", fs=8)
     arrow(ax, XM + WM / 2, 0.245, XM + 0.107, 0.182, lw=0.9)
     arrow(ax, XM + WM / 2, 0.245, XM + 0.328, 0.182, lw=0.9)
 
@@ -152,8 +152,8 @@ def fig_streams():
                "S3  Cloud and serverless", "S4  Agentic AI", "S5  Organisational conditions"]
     raw = [422, 152, 51, 131, 172]
     uniq = [372, 56, 50, 131, 57]
-    inc = [27, 7, 2, 15, 7]
-    ft = [9, 3, 0, 9, 3]
+    inc = [26, 7, 1, 14, 7]
+    ft = [10, 3, 0, 9, 3]
 
     fig, ax = plt.subplots(figsize=(6.6, 3.5))
     y = range(len(streams))
@@ -162,7 +162,7 @@ def fig_streams():
             label="Raw records retrieved")
     ax.barh(list(y), uniq, height=h, color=ACC2, edgecolor="none", label="Unique after deduplication")
     ax.barh([i - h for i in y], inc, height=h, color=ACC, edgecolor="none",
-            label="Included at title and abstract")
+            label="Included after full-text stage")
 
     for i, (r, u, n, f) in enumerate(zip(raw, uniq, inc, ft)):
         ax.text(r + 6, i + h, str(r), va="center", fontsize=7.5, color=GREY)
@@ -189,20 +189,20 @@ def fig_codes():
                              gridspec_kw={"width_ratios": [1.45, 1]})
 
     labels = ["Enabling", "Conditional", "Mixed", "Neutral", "Constraining", "Unsupported"]
-    vals = [9, 7, 1, 1, 0, 0]
+    vals = [10, 7, 1, 1, 0, 0]
     cols = [ACC, ACC2, GREY, GREY, "#c9c9c9", "#c9c9c9"]
     axes[0].bar(labels, vals, color=cols, edgecolor="none", width=0.62)
     for i, v in enumerate(vals):
         axes[0].text(i, v + 0.15, str(v), ha="center", fontsize=8, color=INK)
-    axes[0].set_ylim(0, 10.5)
-    axes[0].set_ylabel("Studies (n = 18)", fontsize=8)
+    axes[0].set_ylim(0, 11.5)
+    axes[0].set_ylabel("Studies (n = 19)", fontsize=8)
     axes[0].set_title("(a) Reported relationship", fontsize=8.5, loc="left")
     axes[0].tick_params(axis="x", labelsize=7.5, rotation=25)
     for t in axes[0].get_xticklabels():
         t.set_ha("right")
 
     lab2 = ["Direct", "Adjacent"]
-    val2 = [13, 5]
+    val2 = [13, 6]
     axes[1].bar(lab2, val2, color=[ACC, ACC2], edgecolor="none", width=0.5)
     for i, v in enumerate(val2):
         axes[1].text(i, v + 0.15, str(v), ha="center", fontsize=8)
@@ -222,7 +222,7 @@ def fig_codes():
 # ---------------------------------------------------------------- Figure 2.3
 def fig_years():
     years = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"]
-    vals = [1, 8, 4, 6, 5, 3, 16]
+    vals = [1, 8, 3, 6, 5, 2, 15]
     fig, ax = plt.subplots(figsize=(6.0, 2.7))
     ax.bar(years, vals, color=[ACC if y != "2026" else ACC2 for y in years],
            edgecolor="none", width=0.62)
@@ -301,14 +301,14 @@ def fig_confidence():
              "P5  Explainability", "P6  Stalled adoption without conditions",
              "P7  Cloud and serverless"]
     # 0 none, 1 very low, 2 low, 3 moderate
-    levels = [3, 2, 3, 2, 2, 3, 0.6]
+    levels = [3, 2, 2, 2, 2, 3, 0.6]
     designs = [
-        "2 designs (technical + observational)",
+        "2 full-text designs (technical + observational)",
         "2 design-science, single setting",
-        "1 qualitative case + 2 abstract-level",
+        "2 qualitative cases + 2 abstract-level",
         "argued consistently; untested",
         "prototype + meta-analysis",
-        "2 designs, no counter-case",
+        "2 full-text designs, no counter-case",
         "no direct evidence",
     ]
     fig, ax = plt.subplots(figsize=(6.6, 3.4))

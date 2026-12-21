@@ -47,6 +47,8 @@ table { break-inside: auto; }
 hr { border: 0; border-top: 0.5pt solid #bbb; margin: 12pt 0; }
 blockquote { margin: 6pt 0 6pt 12pt; padding-left: 8pt; border-left: 2pt solid #ccc; font-size: 9.6pt; }
 code { font-family: "DejaVu Sans Mono"; font-size: 8.6pt; }
+pre { white-space: pre-wrap; word-break: break-all; font-family: "DejaVu Sans Mono"; font-size: 7.6pt; background: #f5f5f5; padding: 3pt 5pt; margin: 2pt 0 8pt; break-inside: avoid; }
+pre code { font-size: 7.6pt; }
 ul, ol { margin: 0 0 8pt 16pt; }
 li { margin-bottom: 3pt; }
 .titlepage { text-align: center; page: titlepage; break-after: page; }
@@ -75,10 +77,12 @@ PARTS = [
     ("02_Chapter1", "Chapter1_Methodology.md"),
     ("03_Chapter2", "Chapter2_Results.md"),
     ("04_Chapter3", "Chapter3_Synthesis.md"),
-    ("05_References", "References.md"),
-    ("06_AppendixA", "AppendixA_Search_Architecture.md"),
-    ("07_AppendixC", "AppendixC_References.md"),
-    ("08_AppendixD", "AppendixD_PRISMA.md"),
+    ("05_Chapter4", "Chapter4_Discussion.md"),
+    ("06_Chapter5", "Chapter5_Conclusion.md"),
+    ("07_References", "References.md"),
+    ("08_AppendixA", "AppendixA_Search_Architecture.md"),
+    ("09_AppendixC", "AppendixC_References.md"),
+    ("10_AppendixD", "AppendixD_PRISMA.md"),
 ]
 
 TITLEPAGE = """
@@ -179,5 +183,5 @@ components = [TITLEPAGE,
 for name, md in PARTS[1:]:
     components.append(md_to_html(md))
 
-build(components, "typeset/Thesis_Introduction_and_Chapters_1-3.pdf",
+build(components, "typeset/Thesis_Draft_Introduction_to_Chapter_5.pdf",
       "ERP-Enabled Process Agility")

@@ -1,0 +1,21 @@
+# Change log, version 1.1 (21 December 2026)
+
+Trigger: a review of the submitted thesis found the methodology weakly evidenced, the literature selection hard to reproduce, and the 14 queries on one database unexplained. All counts were recomputed from the exports and the register without relying on earlier records.
+
+| Area | Before | After | Reason |
+|---|---|---|---|
+| Included studies | 43 (18 full text, 25 abstract) | 40 (19 full text, 21 abstract) | Four open-access full texts read on 21 Dec 2026: one included (R320), three excluded at F2 (R336, R470, R500) |
+| Full-text exclusions | 3 | 6 | As above |
+| Included by stream at title/abstract | S1 27, S4 15 | S1 29, S4 16 (S2 7, S3 2, S5 7 unchanged) | Recounted from the register |
+| Records in several streams | 13 | 69 of 540 (8 of the 46 included) | Earlier figure counted only one overlap type |
+| Records with an ERP term | 38 (7.0 per cent), stable 4.9 to 7.6 per cent by query | 40 (7.4 per cent), 0 to 15.9 per cent by query | Recounted from the RIS exports; the "disjunctive expansion" explanation is withdrawn as untested |
+| Search strings | Table A.4 gave strings "as specified" that were not those used | Appendix A gives the 14 strings as executed, with operators, counts and rationale | Strings were recovered from the pilot record; identity with the November entries is inferred and stated |
+| Calibration | Described as done | Stated as planned and not recorded | No record exists |
+| T1 criterion | "No meaningful ERP context" | "No enterprise-system or business-process-system context" | Wording matched to the rule actually applied |
+| Re-screen | Mentioned, no figures | Blind second pass on 106 records, reported with agreement and kappa, labelled AI-assisted | Reproducibility |
+| ERP anchor | Five of 18 mention ERP explicitly | Six explicit, six incidental, seven none among 19 full-text studies | Full-text term counts |
+| Proposition P3 | Moderate for mechanism | Low | Grading rule needs two design families among full-text studies |
+| Robustness | None | Table 3.2 | Weakness a second reviewer could use |
+| Abstract-level design families | Review 12, quantitative 5 | Design science 5, review 3, qualitative 1, conceptual 2, quantitative 10 | Earlier split not reproducible |
+| Record identifiers | Claimed in Chapters Two and Three, absent | Table 2.1, Table 3.1 and Appendix C | Claim and text aligned |
+| Re-run of the 14 searches | Not done | Attempted on 21 Dec 2026, blocked by the publisher; permalinks supplied | Honest limit |

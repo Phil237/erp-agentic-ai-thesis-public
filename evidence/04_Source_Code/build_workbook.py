@@ -1,0 +1,271 @@
+import csv,json,re,collections,datetime
+from openpyxl import Workbook
+from openpyxl.styles import Font,Alignment,PatternFill,Border,Side
+from openpyxl.utils import get_column_letter
+PUB='/home/user/workspace/pubrepo/evidence/03_Data_Sets/'
+TH='/home/user/workspace/thesis/'
+reg=list(csv.DictReader(open(PUB+'Screening_Register_540.csv')))
+ris=json.load(open(TH+'evidence_build/ris_records.json'))
+queries=json.load(open(TH+'rerun/queries.json'))
+ext=list(csv.DictReader(open(PUB+'Extraction_18_full_text.csv')))
+app=list(csv.DictReader(open(PUB+'Appraisal_18_full_text.csv')))
+resc=json.load(open(TH+'diagnostics/rescreen_results.json'))
+corp=json.load(open('/home/user/workspace/corpus_text.json'))
+oa=json.load(open(TH+'diagnostics/oa_status_25.json'))
+erp_re=re.compile(r'\b(ERP|enterprise resource planning|enterprise systems?|enterprise information systems?)\b',re.I)
+
+# ---------- updated evidence tables
+ext.append(dict(Record='R320',RQ='RQ1, RQ2',**{'Finding extracted':'A consensus process model of 10 level-1 and 80 level-2 humanitarian supply chain processes, built by 14 international humanitarian organisations, treats modularity as a dynamic capability: subprocesses can be activated, deactivated, combined, skipped or resequenced to fit an organisation or an emergency, and the model is proposed as the data-model backbone for humanitarian ERP. The evidence is expert consensus on a design, not an observed agility outcome.'},Relationship='Enabling',Proximity='Adjacent',Locator='Abstract; Findings (process model and degrees of customisation); Discussion (modularity as dynamic capability)'))
+app.append(dict(Record='R320',Design='Qualitative multifocus group study with document analysis (eight organisations) and expert panel (19 experts, 14 organisations)',Family='Qualitative',**{'Criterion ratings':'S1=P; S2=Y; S3=Y; S4=P; S5=Y','Overall judgement':'Moderate'}))
+FT_EXCL={'R065':('F2','Enterprise-architecture dynamism studied without connection to process execution','original'),
+ 'R331':('F2','Optimisation of process placement across cloud and edge for throughput and timeliness; adaptability not conceptualised','original'),
+ 'R457':('F2','Retrieval-augmented generation deployment stack on an open-source ERP platform; no agility construct','original'),
+ 'R336':('F2','Attention-based architecture for business information systems evaluated on latency and prediction accuracy; ERP appears as a comparator, no process-adaptation construct','21 Dec 2026 open-access PDF (publisher, CMC)'),
+ 'R470':('F2','Generative-AI maturity model for new product development; ERP named once as an integration target, no process-adaptation construct','21 Dec 2026 open-access PDF (publisher, JMTM)'),
+ 'R500':('F2','Cost-aware placement of integration processes across clouds; ERP appears as an example message source, no adaptability construct','21 Dec 2026 open-access preprint (arXiv)')}
+NEWFT={'R320':'21 Dec 2026 open-access PDF (publisher, IJOPM)','R336':FT_EXCL['R336'][2],'R470':FT_EXCL['R470'][2],'R500':FT_EXCL['R500'][2]}
+oa_map={o[0]:o for o in oa}
+
+# ---------- ERP term counts in FT corpus
+def norm(s): return re.sub(r'[^a-z0-9]','',s.lower())
+heads=[(c,norm(c['text'][:6000])) for c in corp]
+ftcount={}
+for r in reg:
+    if r['decision']=='I' and r['full_text_verified']=='Y':
+        t=norm(r['title'])[:45]
+        m=[c for c,x in heads if t in x]
+        if m: ftcount[r['rid']]=max(len(erp_re.findall(c['text'])) for c in m)
+ftcount['R320']=len(erp_re.findall(json.loads(open('/home/user/.perplexity/sessions/811cdc55-309f-49d0-996e-d9d7edf3a0b0/tool_calls/fetch_url/output_2c321cca318f459685969046870a7dd5.txt').read())['content'])) if True else None
+ftcount['R470']=1
+json.dump(ftcount,open(TH+'evidence_build/ft_erp_counts.json','w'))
+
+# ---------- register extended
+def tak(r):
+    d=ris[r['doi'].lower().replace('https://doi.org/','')]
+    return d
+E_blk=re.compile(r'enterprise resource planning|\bERP\b|enterprise systems?|enterprise information systems?|cloud ERP|cloud-based ERP|ERP-enabled|ERP system',re.I)
+A_blk=re.compile(r'business process agility|process agility|business process flexibility|process flexibility|process adaptability|business process adaptability|process reconfiguration|business process reconfiguration|process adaptation|business process adaptation',re.I)
+final_status={}
+for r in reg:
+    if r['decision']=='E': final_status[r['rid']]='Excluded at title/abstract ('+r['reason_code']+')'
+    elif r['rid'] in FT_EXCL: final_status[r['rid']]='Excluded at full text ('+FT_EXCL[r['rid']][0]+')'
+    elif r['full_text_verified']=='Y' or r['rid']=='R320': final_status[r['rid']]='Included, full text'
+    else: final_status[r['rid']]='Included, abstract level only'
+reg_rows=[]
+for r in reg:
+    d=tak(r); t=d['title']+' '+d['kw']+' '+d['ab']
+    reg_rows.append([r['rid'],r['year'],r['journal'],r['title'],r['doi'],d['ty'],r['streams'],', '.join(sorted(set(q for q in d['queries'] if q))),'Y' if E_blk.search(t) else 'N','Y' if A_blk.search(t) else 'N',len(d['ab']),r['decision'],r['reason_code'],r['justification'],final_status[r['rid']]])
+
+# ---------- PRISMA
+pris=[('Records identified from ScienceDirect (14 queries, 18 export files)',928,''),
+('Duplicates removed',388,'exact DOI, then normalised title plus year'),
+('Records screened at title, abstract and keywords',540,''),
+('Excluded at title and abstract',494,'T1 377; T6 45; T8 28; T2 25; T4 11; T3 8'),
+('Reports sought for retrieval',46,''),
+('Reports retrieved and read in full',25,'21 from the document archive, 4 open-access PDFs retrieved on 21 Dec 2026'),
+('Reports not retrieved',21,'no open-access route found, or route blocked; abstract-level evidence only'),
+('Reports assessed for eligibility at full text',25,'F1 to F11'),
+('Excluded at full text',6,'F2: R065, R331, R457 (archive); R336, R470, R500 (21 Dec 2026)'),
+('Studies included in the review',40,'19 full text + 21 abstract level'),
+('of which appraised and extracted at full text',19,''),
+('of which abstract-level evidence only',21,'')]
+
+# ---------- streams
+fs=[r for r in reg if final_status[r['rid']].startswith('Included')]
+def sc(rows):
+    c=collections.Counter()
+    for r in rows:
+        for s in r['streams'].split(';'): c[s]+=1
+    return c
+inc46=[r for r in reg if r['decision']=='I']
+ftrows=[r for r in fs if final_status[r['rid']]=='Included, full text']
+streams=[]
+raw={'S1':422,'S2':152,'S3':51,'S4':131,'S5':172}; uniq=sc(reg)
+for s in ['S1','S2','S3','S4','S5']:
+    streams.append([s,raw[s],uniq[s],sc(inc46)[s],sc(fs)[s],sc(ftrows)[s]])
+
+# ---------- Query log
+meta={
+'S1a':('S1','ERP block 1 x agility block 1 (core pairing)','458','245 (2020-2027)',3,'Core phenomenon. Eight-operator ceiling forced the S1 pairing to be split into four complete sub-queries (S1a to S1d); the union is the S1 concept.'),
+'S1b':('S1','ERP block 1 x agility block 2 (reconfiguration, adaptation)','195','99 (2020-2027)',2,'Second phenomenon vocabulary (reconfiguration, adaptation), same ERP block.'),
+'S1c':('S1','ERP block 2 x agility block 1','96','44 (2020-2027)',1,'Second enterprise-system vocabulary (enterprise information system, cloud ERP), agility block 1.'),
+'S1d':('S1','ERP block 2 x agility block 2','38','19 (2020-2027)',1,'Second enterprise-system vocabulary, agility block 2; smallest result set.'),
+'S2a':('S2','Technological capability added to ERP x process agility','50','',1,'RQ2: technological and IT capability vocabulary.'),
+'S2b':('S2','Integration and interoperability added','54','',1,'RQ2: integration and interoperability vocabulary.'),
+'S2c':('S2','Automation and orchestration added','42','',1,'RQ2: automation and orchestration vocabulary.'),
+'S3a':('S3','FaaS / serverless added to ERP x process agility','1','',1,'RQ2 cloud and serverless probe. S3b (a serverless-terminology variant) returned 0 in the pilot and was not run as an export.'),
+'S3c':('S3','FaaS / serverless x ERP x workflow or business process','47','',1,'Sensitivity route: agility vocabulary relaxed because the direct intersection (S3a) was 1. Records had to meet eligibility on their own merits.'),
+'S4c':('S4','Agentic AI x ERP x workflow or business process','111','',2,'Sensitivity route: direct intersections S4a and S4b returned 0 in the pilot, so agility vocabulary was relaxed. Records had to meet eligibility on their own merits.'),
+'S5a':('S5','Implementation and adoption added','53','',1,'RQ3: organisational mechanism vocabulary (implementation, adoption).'),
+'S5b':('S5','Readiness and governance added','36','',1,'RQ3: readiness and governance vocabulary. Count accepted after the year filter was corrected to 2020-2026.'),
+'S5c':('S5','Coordination and competence added','41','',1,'RQ3: coordination and competence vocabulary.'),
+'S5d':('S5','Institution and regulation added','34','',1,'RQ3: institutional and regulatory vocabulary (environmental dimension).')}
+exp={'S1a':247,'S1b':111,'S1c':44,'S1d':20,'S2a':52,'S2b':56,'S2c':44,'S3a':1,'S3c':50,'S4c':131,'S5a':55,'S5b':38,'S5c':43,'S5d':36}
+pq=collections.defaultdict(lambda:[0,0,0,0])
+for d in ris.values():
+    t=d['title']+' '+d['kw']+' '+d['ab']; e=bool(E_blk.search(t)); a=bool(A_blk.search(t))
+    for q in set(d['queries']):
+        pq[q][0]+=1; pq[q][1]+=e; pq[q][2]+=a; pq[q][3]+=(e and a)
+qrows=[]
+for q,s in queries.items():
+    m=meta[q]
+    qrows.append([q,m[0],m[1],s,s.count(' OR ')+s.count(' AND '),'Protocol: Title, abstract or keywords. Not recorded at execution; see Probe sheet','2020-2026 (pilot of S1: 2020-2027)','25-28 Nov 2026 (pilots 21 Sep 2026)',m[2],m[3],exp[q],m[4],pq[q][1],pq[q][2],pq[q][3],m[5]])
+
+# ---------- rerun protocol
+import urllib.parse
+rr=[]
+for q,s in queries.items():
+    for field in ('qs','tak'):
+        url='https://www.sciencedirect.com/search?'+field+'='+urllib.parse.quote(s,safe='')+'&years=2020%2C2021%2C2022%2C2023%2C2024%2C2025%2C2026&show=100'
+        rr.append([q,'Advanced Search "Find articles with these terms" (qs)' if field=='qs' else 'Advanced Search "Title, abstract or author-specified keywords" (tak)',field,url,exp[q],'','','','not run: access blocked on 21 Dec 2026'])
+
+# ---------- probes
+probes=[['S1a','qs (general box)','2020-2026','205','21 Dec 2026','Parenthesised string as in Query_Log; 205 result links with 205 distinct DOIs read from the page; no screenshot retained'],
+['S1a','tak (title, abstract, keywords)','2020-2026','2','21 Dec 2026','Parenthesised string; no screenshot retained'],
+['S2a','qs (general box)','2020-2026','35','21 Dec 2026','Pilot count 50 (21 Sep 2026), export 52 (Nov 2026); no screenshot retained'],
+['S2a','tak (title, abstract, keywords)','2020-2026','0','21 Dec 2026','No screenshot retained'],
+['S3b','pilot, title/abstract/keywords field as instructed','2020-2026','0','21 Sep 2026','Pilot-only query: ("enterprise resource planning" OR ERP) AND ("business process agility" OR "process agility") AND ("serverless computing" OR "cloud function"); not exported'],
+['S4a','pilot, same settings','2020-2026','0','21 Sep 2026','Pilot-only query: ... AND ("agentic AI" OR "agentic artificial intelligence"); not exported'],
+['S4b','pilot, same settings','2020-2026','0','21 Sep 2026','Pilot-only query: ... AND ("AI agent" OR "autonomous AI"); not exported'],
+['S1a','qs, parentheses removed','2020-2026','4,560','21 Dec 2026','Without grouping the Boolean logic collapses and ERP also matches event-related potential literature; shows that the executed strings must have been parenthesised']]
+
+# ---------- screening reasons
+rc=collections.Counter(r['reason_code'] for r in reg if r['decision']=='E')
+defs={'T1':'No enterprise-system or business-process-system anchor in title, abstract or keywords (register wording; Chapter 1 now states the same)','T6':'Ineligible publication type (index, contents, glossary, book chapter)','T8':'Out of domain; no management or information-systems content','T2':'No process-level agility, adaptation or reconfiguration phenomenon','T4':'Technology or capability incidental to the phenomenon','T3':'Wrong agility domain'}
+reasons=[[k,defs[k],v,round(100*v/494,1)] for k,v in sorted(rc.items(),key=lambda x:-x[1])]
+
+# ---------- rescreen
+rs=[[r['k'],r['rid'],r['year'],r['title'],r['orig'],r['orig_code'] or '',r['strict'],'I' if r['strict_inc'] else 'E',r['flag']] for r in resc]
+def kap(f):
+    tp=sum(1 for r in resc if r['orig']=='I' and r[f]); fn=sum(1 for r in resc if r['orig']=='I' and not r[f])
+    fp=sum(1 for r in resc if r['orig']=='E' and r[f]); tn=sum(1 for r in resc if r['orig']=='E' and not r[f])
+    n=len(resc); po=(tp+tn)/n; pe=((tp+fn)*(tp+fp)+(fp+tn)*(fn+tn))/n**2
+    return tp,fn,fp,tn,round(po,3),round((po-pe)/(1-pe),2)
+rsum=[]
+for lab,f in [('Strict reading of the published T1 definition (ERP or enterprise-system term required)','strict_inc'),('Register wording (enterprise-system or business-process anchor with process-level relevance); uncertain cases excluded','broad_inc'),('Register wording; uncertain cases included','broad_inc_u')]:
+    rsum.append([lab]+list(kap(f)))
+ex_ok=[r for r in resc if r['orig']=='E']
+code_agree=sum(1 for r in ex_ok if r['orig_code']==r['strict'] and not r['broad_inc_u'])
+# ---------- full-text retrieval
+ftr=[]
+for r in inc46:
+    rid=r['rid']
+    if r['full_text_verified']=='Y': route='Document archive (title-verified PDF)'; out='Read in full'
+    elif rid in NEWFT: route=NEWFT[rid]; out='Read in full'
+    else:
+        o=oa_map.get(rid); 
+        route='Publisher page, no access route found' if not (o and o[2]) else 'Open-access location listed ('+str(o[3])+') but file not retrievable on 21 Dec 2026'
+        out='Not retrieved'
+    status=final_status[rid]
+    ftr.append([rid,r['year'],r['title'],r['doi'],route,out,status,(oa_map[rid][3] if rid in oa_map else ''),ftcount.get(rid,'')])
+# R373: HAL abstract page read
+for row in ftr:
+    if row[0]=='R373': row[4]='HAL record page (abstract only); PDF blocked'; 
+# ---------- ERP anchor
+ANCH=[]
+for r in fs:
+    rid=r['rid']; d=tak(r); t=d['title']+' '+d['kw']+' '+d['ab']; n_abs=len(erp_re.findall(t))
+    ft=ftcount.get(rid)
+    if ft is not None:
+        cls='Explicit' if (ft>=8 or n_abs>=3) else ('Incidental' if ft>=1 else 'None')
+        basis=f'{ft} term mentions in full text; {n_abs} in title, abstract, keywords'
+    else:
+        cls='Named in abstract' if n_abs>=1 else 'Not named in abstract'
+        basis=f'abstract level only; {n_abs} term mentions in title, abstract, keywords'
+    ANCH.append([rid,r['year'],r['title'],final_status[rid],ft if ft is not None else '',n_abs,cls,basis])
+ANCH.sort()
+anch_ct=collections.Counter(a[6] for a in ANCH)
+json.dump(dict(anch=anch_ct,rsum=rsum,code_agree=code_agree,n_ex=len(ex_ok),streams=streams),open(TH+'evidence_build/summary.json','w'),default=str)
+print(anch_ct,rsum,code_agree,len(ex_ok)); print(streams)
+
+# ---------- proposition traceability
+AUTH={'R058':'Andrews et al. 2021','R291':'Wijnhoven et al. 2023','R277':'Seiger et al. 2022','R462':'Behrendt et al. 2026','R235':'Ofoeda et al. 2024','R260':'Ku 2022','R185':'Plugge et al. 2023','R320':'Saïah et al. 2023','R391':'Calvanese et al. 2026','R454':'Kumar et al. 2026','R424':'Kapkowicz & Wieczorkowski 2026','R350':'Skolik et al. 2026','R461':'Crespo Márquez & Gómez Fernández 2026 (ESWA)','R445':'Göndöcs et al. 2025','R399':'Chen et al. 2026','R435':'Márquez & Gómez Fernández 2026 (CAIE)','R290':'Eris Maghfiroh et al. 2026','R526':'Wang et al. 2021','R331':'excluded at full text (F2)','R500':'Ritter 2022 (excluded at full text, F2)'}
+design={r['Record']:r['Family'] for r in app}
+prox={e['Record']:e['Proximity'] for e in ext}
+props=[('P1','Where process logic resides, not functional richness, determines ERP-enabled process agility',['R058','R291'],'Moderate'),
+('P2','Event-driven integration raises responsiveness only where event processing is separated from process logic',['R277','R462'],'Low'),
+('P3','Integration capability yields process agility through reconfiguration of process and partner arrangements',['R235','R320','R260','R185'],'Moderate (mechanism), Low (generality)'),
+('P4','Autonomous execution yields agility only with a governance layer that authorises, records and reverses adaptation',['R391','R454','R424','R350'],'Moderate (conceptual), Low (empirical)'),
+('P5','Explainability is the mechanism through which autonomous adaptation becomes organisational practice',['R461','R445','R399'],'Low'),
+('P6','Without conversion conditions, capability produces stalled adoption',['R435','R290'],'Moderate'),
+('P7','Cloud and serverless platform relationship to agility is not established',['R526','R500','R331'],'Not a finding about the world')]
+trace=[]; rob=[]
+for pid,txt,ids,grade in props:
+    for i in ids:
+        lvl='Full text' if (i in ftcount or i=='R320') and i not in FT_EXCL else ('Excluded at full text' if i in FT_EXCL else 'Abstract level')
+        trace.append([pid,i,AUTH.get(i,''),lvl,design.get(i,''),prox.get(i,''),ftcount.get(i,''),])
+    ft_ok=[i for i in ids if i in design]
+    des={design[i] for i in ft_ok}
+    erp_ex=[i for i in ft_ok if ftcount.get(i,0)>=8]
+    adj_free=[i for i in ft_ok if prox.get(i)=='Direct']
+    lo='Fragile: removing any one full-text study leaves a single study' if 0<len(ft_ok)<=2 else ('Not applicable: no full-text study' if not ft_ok else 'Holds: at least three full-text studies remain after removing one' if len(ft_ok)>=4 else 'Check')
+    rob.append([pid,grade,len(ids),len(ft_ok),len(des),len(erp_ex),len(adj_free),lo])
+# ---------- write workbook
+wb=Workbook()
+hdrfill=PatternFill('solid',fgColor='1F3864'); hf=Font(color='FFFFFF',bold=True)
+def sheet(name,headers,rows,widths=None,note=None):
+    ws=wb.create_sheet(name[:31])
+    r0=1
+    if note:
+        ws.cell(1,1,note).alignment=Alignment(wrap_text=True,vertical='top'); ws.merge_cells(start_row=1,start_column=1,end_row=1,end_column=max(len(headers),4)); ws.row_dimensions[1].height=60; r0=2
+    for j,h in enumerate(headers,1):
+        c=ws.cell(r0,j,h); c.fill=hdrfill; c.font=hf; c.alignment=Alignment(wrap_text=True,vertical='center')
+    for i,row in enumerate(rows,r0+1):
+        for j,v in enumerate(row,1):
+            c=ws.cell(i,j,v); c.alignment=Alignment(wrap_text=True,vertical='top')
+    for j,w in enumerate(widths or [18]*len(headers),1): ws.column_dimensions[get_column_letter(j)].width=w
+    ws.freeze_panes=ws.cell(r0+1,1)
+    ws.auto_filter.ref=f'A{r0}:{get_column_letter(len(headers))}{r0+len(rows)}'
+    return ws
+ws=wb.active; ws.title='README'
+readme=[
+['Master Evidence Workbook','ERP-Enabled Process Agility: A Systematic Literature Review (Ekwebe, TSI Riga)'],
+['Version','v1.1, 21 December 2026'],
+['Purpose','Consolidates every log behind the thesis in one file. It supplements, and does not replace, the individual files in the evidence package (screening register CSV, extraction and appraisal CSVs, RIS exports, scripts).'],
+['Repository','https://github.com/Phil237/erp-agentic-ai-thesis-public (tag v1.1-review-response)'],
+['Sheets',''],
+['  Query_Log','All 14 executed ScienceDirect queries: exact strings, operator counts, dates, counts, rationale, and the share of returned records that carry the query terms in title, abstract or keywords.'],
+['  Rerun_Protocol','Permalinks for re-running every query in both search boxes; result cells are left for the reader or examiner to complete. The author attempted the re-run on 21 Dec 2026 and was blocked by the publisher; see Probe_Results.'],
+['  Probe_Results','The five exploratory probes that were completed before access was blocked. No screenshots were retained for these.'],
+['  PRISMA_Counts','Flow of records with reconciliation checks.'],
+['  Stream_Reconciliation','Raw, unique, included and full-text counts per stream.'],
+['  Screening_Register','All 540 unique records with stream, query of origin, publication type, term flags, decision, reason and final status.'],
+['  Exclusion_Reasons','Title and abstract exclusion codes with counts.'],
+['  Rescreen_Sample','Blind second pass by an AI model on 106 records (all 46 included, 60 random excluded); original decisions revealed afterwards.'],
+['  Rescreen_Summary','Agreement and Cohen kappa under three readings of the eligibility rule.'],
+['  FullText_Retrieval','Retrieval route and outcome for the 46 records sought in full.'],
+['  Extraction_19, Appraisal_19','Findings and appraisal for the 19 studies read in full.'],
+['  ERP_Anchor','Per included study: how often ERP or enterprise-system terms occur, and a three-level anchor class.'],
+['  Proposition_Trace, Robustness','Which studies support each proposition, and how the grade holds up when abstract-level, adjacent or non-ERP studies are removed, and under leave-one-out.'],
+['  Change_Log','What changed in this version and why.'],
+['Limits','Single researcher; one database; AI-assisted second pass is a consistency check, not independent dual screening. Re-run of the 14 searches could not be completed on 21 Dec 2026 because the publisher blocked automated access; Rerun_Protocol allows any reader to complete it.']]
+for i,(a,b) in enumerate(readme,1):
+    ws.cell(i,1,a).font=Font(bold=True); ws.cell(i,2,b).alignment=Alignment(wrap_text=True,vertical='top')
+ws.column_dimensions['A'].width=30; ws.column_dimensions['B'].width=120
+sheet('Query_Log',['Query','Stream','Concept','Exact string (as entered)','Boolean operators','Search field','Year filter','Dates','Pilot count (21 Sep 2026)','Pilot count with year filter','Export records (Nov 2026)','Export files','Records with an enterprise-system term in title/abstract/keywords','Records with a phenomenon term in title/abstract/keywords','Records with both','Rationale'],qrows,[8,8,34,70,10,26,18,22,12,16,12,8,16,16,10,60])
+sheet('Rerun_Protocol',['Query','Box','Parameter','Permalink','Count at export (Nov 2026)','Count on re-run','Date and time of re-run','Screenshot file','Status'],rr,[8,40,8,90,12,12,18,22,32],'Open each permalink while signed in through the institutional route, record the count shown in the page heading, and save a screenshot. Compare the DOIs of the first 100 results with the corresponding RIS file.')
+sheet('Probe_Results',['Query','Box','Years','Result count','Date','Note'],probes,[8,30,12,14,14,90])
+sheet('PRISMA_Counts',['Stage','n','Note'],[list(p) for p in pris],[70,10,80])
+sheet('Stream_Reconciliation',['Stream','Raw records','Unique records with membership','Included at title/abstract (46)','Included after full text (40)','Of which full text (19)'],streams,[10,12,18,18,18,16],'Counting rule: a record counts once in every stream it belongs to, so columns do not sum to the totals. 69 of 540 unique records belong to more than one stream (13 in two, 55 in three, 1 in four); 8 of the 46 included records do.')
+sheet('Screening_Register',['rid','year','journal','title','doi','RIS type','streams','queries of origin','ERP/enterprise-system term in title, abstract, keywords','Phenomenon term in title, abstract, keywords','abstract length (chars)','title/abstract decision','reason code','justification','final status'],reg_rows,[8,6,28,60,28,8,10,14,12,12,10,8,8,40,28])
+sheet('Exclusion_Reasons',['Code','Definition','n','% of 494'],reasons,[8,80,8,10])
+sheet('Rescreen_Sample',['Blind id','rid','year','title','Original decision','Original code','Re-screen code (strict)','Re-screen strict include','Register-wording flag (I include, U uncertain)'],rs,[8,8,6,70,10,10,14,12,16],'AI-assisted second pass on title, abstract and keywords, completed blind to the original decisions. Not independent dual screening.')
+sheet('Rescreen_Summary',['Reading of the eligibility rule','Both include','Original include, re-screen exclude','Original exclude, re-screen include','Both exclude','Observed agreement','Cohen kappa'],rsum,[70,10,14,14,10,12,10],f'Sample is stratified (46 included, 60 excluded), so kappa describes this sample and not the full register. Among the 60 sampled exclusions the second pass found none it would include. Among the {len(ex_ok)} original exclusions, the second pass agreed on the code in {code_agree} cases.')
+sheet('FullText_Retrieval',['rid','year','title','doi','Route','Outcome','Final status','Open-access status (OpenAlex, 21 Dec 2026)','ERP-term mentions in full text'],ftr,[8,6,60,28,50,16,28,16,12])
+sheet('Extraction_19',['Record','RQ','Finding extracted','Relationship','Proximity','Locator'],[[e['Record'],e['RQ'],e['Finding extracted'],e['Relationship'],e['Proximity'],e['Locator']] for e in ext],[8,12,100,14,12,40])
+sheet('Appraisal_19',['Record','Design','Family','Criterion ratings','Overall judgement'],[[a['Record'],a['Design'],a['Family'],a['Criterion ratings'],a['Overall judgement']] for a in app],[8,70,16,50,14])
+sheet('ERP_Anchor',['rid','year','title','final status','ERP-term mentions in full text','mentions in title/abstract/keywords','Anchor class','Basis'],ANCH,[8,6,60,26,12,12,20,50],'Explicit: eight or more full-text mentions or three or more in title, abstract and keywords. Incidental: one to seven full-text mentions. None: no mention in the full text. For abstract-level studies the full text was not read, so only the abstract can be classified.')
+sheet('Proposition_Trace',['Proposition','rid','Study','Evidence level','Design family','Proximity','ERP-term mentions in full text'],trace,[10,8,40,20,16,12,12])
+sheet('Robustness',['Proposition','Grade in Chapter 3','Supporting studies cited','Of which read in full','Distinct designs among full-text studies','Full-text studies with explicit ERP anchor','Full-text studies coded direct','Leave-one-out result'],rob,[10,28,12,12,14,14,14,80],'Re-grade rule from Chapter 3: Moderate needs at least two designs converging with at least one empirical. Low is one design or one setting. A proposition whose grade drops under leave-one-out depends on a single study.')
+cl=[['21 Dec 2026','Search documentation','Appendix A rewritten: one row per query with exact string, operators, dates, counts and rationale; S3b, S4a, S4b recorded as pilot-only zero-result probes; search-field statement corrected to what could be verified.'],
+['21 Dec 2026','Retrieval behaviour','Replaced the claim of disjunctive expansion (38 of 540, 4.9 to 7.6 per cent) with recomputed figures: 40 of 540 carry an enterprise-system term and 14 a phenomenon term in title, abstract or keywords; none carry both; 486 carry neither. Mechanism not established.'],
+['21 Dec 2026','Full-text retrieval','Four of 25 abstract-level studies obtained in full text from open-access routes: R320 included (extracted and appraised); R336, R470, R500 excluded at full text (F2). Included studies 43 to 40; full text 18 to 19; abstract level 25 to 21.'],
+['21 Dec 2026','Eligibility wording','T1 restated to match the register wording (enterprise-system or business-process-system anchor). Blind re-screen shows the published wording was stricter than the rule applied.'],
+['21 Dec 2026','Stream counts','Recomputed from the register. Included by stream (46 at title/abstract): S1 29, S2 7, S3 2, S4 16, S5 7; 8 included records in more than one stream (earlier text: 13).'],
+['21 Dec 2026','Traceability','Record identifiers added to Chapters 2 and 3; Proposition_Trace and Robustness sheets added; ERP-anchor class added per study.'],
+['21 Dec 2026','Proposition grading','P3 regraded from moderate (mechanism) to low: the grading rule needs two design families among full-text studies; the two full-text studies (R235, R320) are both qualitative and abstract-level studies cannot lift a grade. Robustness sheet added.'],
+['21 Dec 2026','Design families','Abstract-level design families recomputed by the author from abstracts (design science 5, review 3, qualitative 1, conceptual 2, quantitative 10); the earlier split was not reproducible.'],
+['21 Dec 2026','Re-run','Attempted and blocked by the publisher; Rerun_Protocol sheet supplied.']]
+sheet('Change_Log',['Date','Area','Change'],cl,[14,24,140])
+wb.save(TH+'evidence_build/Master_Evidence_Workbook.xlsx')
+for r in rob: print(r)
