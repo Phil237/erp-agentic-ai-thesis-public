@@ -150,7 +150,8 @@ code_agree=sum(1 for r in ex_ok if r['orig_code']==r['strict'] and not r['broad_
 ftr=[]
 for r in inc46:
     rid=r['rid']
-    if r['full_text_verified']=='Y': route='Document archive (title-verified PDF)'; out='Read in full'
+    if r['full_text_verified']=='Y' and rid in NEWFT: route=NEWFT[rid]; out='Read in full'
+    elif r['full_text_verified']=='Y': route=('Document archive: web-search document, title-verified' if rid in ('R019','R454') else 'Document archive: ScienceDirect download, title-verified'); out='Read in full'
     elif rid in NEWFT: route=NEWFT[rid]; out='Read in full'
     else:
         o=oa_map.get(rid); 
