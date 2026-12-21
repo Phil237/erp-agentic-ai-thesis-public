@@ -7,7 +7,8 @@
 | README | Index and limits |
 | Query_Log | The 14 executed ScienceDirect queries: exact strings, operator counts, dates, pilot and export counts, rationale, share of records carrying the query terms |
 | Rerun_Protocol | Permalinks for re-running each query in both search boxes, with blank result cells for the reader |
-| Probe_Results | Probes of 21 December 2026 and pilot-only queries |
+| Probe_Results | Exploratory probes and pilot-only queries |
+| Rerun_Results, Rerun_Titles, Rerun_Export_Only | Re-run of the 14 queries on 21 December 2026: per-query comparison with the November exports, every result listed, and the export entries that did not return |
 | PRISMA_Counts, Stream_Reconciliation | Flow and per-stream counts |
 | Screening_Register | 540 records with stream, query of origin, publication type, term flags, decision, reason and final status |
 | Exclusion_Reasons | Title and abstract exclusion codes |
@@ -20,4 +21,4 @@
 
 `build_workbook.py` in `../04_Source_Code` regenerates the workbook from the register, the RIS-derived record file and the query strings (`executed_query_strings.json`).
 
-Limit: the re-run of the 14 queries could not be completed on 21 December 2026 because the publisher blocked access. The Rerun_Protocol sheet is provided so that the re-run can be completed and checked against the exports.
+The folder `rerun_21Dec2026` holds the screenshot of each results page, the saved title lists and the comparison script. Limits: results pages show no DOI, so records were matched on normalised title; the search box used in November was not recorded and is inferred from the re-run; 180 export entries did not return in December and the cause is not established.

@@ -18,4 +18,5 @@ Trigger: a review of the submitted thesis found the methodology weakly evidenced
 | Robustness | None | Table 3.2 | Weakness a second reviewer could use |
 | Abstract-level design families | Review 12, quantitative 5 | Design science 5, review 3, qualitative 1, conceptual 2, quantitative 10 | Earlier split not reproducible |
 | Record identifiers | Claimed in Chapters Two and Three, absent | Table 2.1, Table 3.1 and Appendix C | Claim and text aligned |
-| Re-run of the 14 searches | Not done | Attempted on 21 Dec 2026, blocked by the publisher; permalinks supplied | Honest limit |
+| Re-run of the 14 searches | Not done | Done on 21 Dec 2026: 757 results, 740 in the November exports, 7 not in them; 180 export entries did not return; screenshots and title lists in 08_Master_Workbook/rerun_21Dec2026 | Reproducibility |
+| Search box | Recorded as title, abstract or keywords | Thesis states that the general terms box was most likely used (inferred) and that this deviates from the protocol | Explains the 7.4 per cent ERP-term share |

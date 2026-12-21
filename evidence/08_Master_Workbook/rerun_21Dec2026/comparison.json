@@ -1,0 +1,164 @@
+{
+ "rows": [
+  [
+   "S1a",
+   247,
+   246,
+   205,
+   203,
+   203,
+   43,
+   0
+  ],
+  [
+   "S1b",
+   111,
+   111,
+   100,
+   100,
+   98,
+   13,
+   2
+  ],
+  [
+   "S1c",
+   44,
+   44,
+   35,
+   35,
+   35,
+   9,
+   0
+  ],
+  [
+   "S1d",
+   20,
+   20,
+   17,
+   17,
+   17,
+   3,
+   0
+  ],
+  [
+   "S2a",
+   52,
+   52,
+   35,
+   35,
+   35,
+   17,
+   0
+  ],
+  [
+   "S2b",
+   56,
+   56,
+   37,
+   37,
+   37,
+   19,
+   0
+  ],
+  [
+   "S2c",
+   44,
+   44,
+   33,
+   33,
+   33,
+   11,
+   0
+  ],
+  [
+   "S3a",
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   "S3c",
+   50,
+   46,
+   50,
+   46,
+   46,
+   0,
+   0
+  ],
+  [
+   "S4c",
+   131,
+   128,
+   125,
+   121,
+   116,
+   12,
+   5
+  ],
+  [
+   "S5a",
+   55,
+   55,
+   37,
+   37,
+   37,
+   18,
+   0
+  ],
+  [
+   "S5b",
+   38,
+   38,
+   26,
+   26,
+   26,
+   12,
+   0
+  ],
+  [
+   "S5c",
+   43,
+   43,
+   31,
+   31,
+   31,
+   12,
+   0
+  ],
+  [
+   "S5d",
+   36,
+   36,
+   25,
+   25,
+   25,
+   11,
+   0
+  ]
+ ],
+ "new_titles": [
+  "ai integration in manufacturing execution systems",
+  "are ai agents suitable objects of management accounting research a commentary",
+  "artificial intelligence in b2b marketing and sales from augmentation to agentic ai",
+  "business to business e commerce foundations marketplaces and digital transformation",
+  "implementing selected advanced warehouse solutions a study of strategic drivers criteria and performance impact",
+  "learning by changing a dual case study on the knowledge orchestration in developing enterprise situated ai capabilities"
+ ],
+ "included_missing_live": [
+  "a prescriptive generative ai maturity model for new product development processes",
+  "business process reengineering in health care sector application for the central sterilization unit",
+  "how enterprise information systems strategies enabled strategy making influences organizational agility mediated role of it enabled dynamic capabilities in two brics countries study",
+  "information technology it governance and it capability to realize firm performance enabling role of agility and innovative capability",
+  "ok cesare can you do this for me insights on how artificial intelligence fosters knowledge management",
+  "orchestrating a global business services portfolio in a plural sourcing context the mediating role of modularised business processes",
+  "technostress in the workplace a social network perspective",
+  "toward a common humanitarian supply chain process model the frontline humanitarian logistics initiative",
+  "training trust and user satisfaction in mandatory cloud based expense management systems in higher education",
+  "unveiling the transformative role of artificial intelligence in improving business process performance"
+ ]
+}

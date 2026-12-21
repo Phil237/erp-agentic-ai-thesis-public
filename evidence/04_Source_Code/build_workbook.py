@@ -7,8 +7,8 @@ TH='/home/user/workspace/thesis/'
 reg=list(csv.DictReader(open(PUB+'Screening_Register_540.csv')))
 ris=json.load(open(TH+'evidence_build/ris_records.json'))
 queries=json.load(open(TH+'rerun/queries.json'))
-ext=list(csv.DictReader(open(PUB+'Extraction_18_full_text.csv')))
-app=list(csv.DictReader(open(PUB+'Appraisal_18_full_text.csv')))
+ext=list(csv.DictReader(open(PUB+'Extraction_19_full_text.csv')))
+app=list(csv.DictReader(open(PUB+'Appraisal_19_full_text.csv')))
 resc=json.load(open(TH+'diagnostics/rescreen_results.json'))
 corp=json.load(open('/home/user/workspace/corpus_text.json'))
 oa=json.load(open(TH+'diagnostics/oa_status_25.json'))
@@ -184,7 +184,7 @@ design={r['Record']:r['Family'] for r in app}
 prox={e['Record']:e['Proximity'] for e in ext}
 props=[('P1','Where process logic resides, not functional richness, determines ERP-enabled process agility',['R058','R291'],'Moderate'),
 ('P2','Event-driven integration raises responsiveness only where event processing is separated from process logic',['R277','R462'],'Low'),
-('P3','Integration capability yields process agility through reconfiguration of process and partner arrangements',['R235','R320','R260','R185'],'Moderate (mechanism), Low (generality)'),
+('P3','Integration capability yields process agility through reconfiguration of process and partner arrangements',['R235','R320','R260','R185'],'Low'),
 ('P4','Autonomous execution yields agility only with a governance layer that authorises, records and reverses adaptation',['R391','R454','R424','R350'],'Moderate (conceptual), Low (empirical)'),
 ('P5','Explainability is the mechanism through which autonomous adaptation becomes organisational practice',['R461','R445','R399'],'Low'),
 ('P6','Without conversion conditions, capability produces stalled adoption',['R435','R290'],'Moderate'),
@@ -225,8 +225,11 @@ readme=[
 ['Repository','https://github.com/Phil237/erp-agentic-ai-thesis-public (tag v1.1-review-response)'],
 ['Sheets',''],
 ['  Query_Log','All 14 executed ScienceDirect queries: exact strings, operator counts, dates, counts, rationale, and the share of returned records that carry the query terms in title, abstract or keywords.'],
-['  Rerun_Protocol','Permalinks for re-running every query in both search boxes; result cells are left for the reader or examiner to complete. The author attempted the re-run on 21 Dec 2026 and was blocked by the publisher; see Probe_Results.'],
-['  Probe_Results','The five exploratory probes that were completed before access was blocked. No screenshots were retained for these.'],
+['  Rerun_Protocol','Permalinks for re-running every query in both search boxes; result cells are left for the reader or examiner to complete. Completed by the author on 21 Dec 2026 in the general box; results are in Rerun_Results. Cells for the title, abstract and keywords box are left blank for a reader to complete.'],
+['  Probe_Results','Exploratory probes made before the full re-run (no screenshots).'],
+['  Rerun_Results','Per-query comparison of the 21 Dec 2026 re-run with the November exports, with the count shown on each results page and the screenshot file name.'],
+['  Rerun_Titles','Every result returned by the re-run: query, page, rank, title, publication line, whether the title is in the November export of that query, and the DOI where the title matches a register record.'],
+['  Rerun_Export_Only','Export entries (distinct titles) that did not return in the re-run, with DOI, year, register decision and final status.'],
 ['  PRISMA_Counts','Flow of records with reconciliation checks.'],
 ['  Stream_Reconciliation','Raw, unique, included and full-text counts per stream.'],
 ['  Screening_Register','All 540 unique records with stream, query of origin, publication type, term flags, decision, reason and final status.'],
@@ -238,7 +241,7 @@ readme=[
 ['  ERP_Anchor','Per included study: how often ERP or enterprise-system terms occur, and a three-level anchor class.'],
 ['  Proposition_Trace, Robustness','Which studies support each proposition, and how the grade holds up when abstract-level, adjacent or non-ERP studies are removed, and under leave-one-out.'],
 ['  Change_Log','What changed in this version and why.'],
-['Limits','Single researcher; one database; AI-assisted second pass is a consistency check, not independent dual screening. Re-run of the 14 searches could not be completed on 21 Dec 2026 because the publisher blocked automated access; Rerun_Protocol allows any reader to complete it.']]
+['Limits','Single researcher; one database; AI-assisted second pass is a consistency check, not independent dual screening. The 21 Dec 2026 re-run reproduced 740 of 757 results but not 180 of the 928 export entries; matching was by normalised title because results pages show no DOI; the November search box was not recorded and is inferred (general box).']]
 for i,(a,b) in enumerate(readme,1):
     ws.cell(i,1,a).font=Font(bold=True); ws.cell(i,2,b).alignment=Alignment(wrap_text=True,vertical='top')
 ws.column_dimensions['A'].width=30; ws.column_dimensions['B'].width=120
@@ -265,7 +268,50 @@ cl=[['21 Dec 2026','Search documentation','Appendix A rewritten: one row per que
 ['21 Dec 2026','Traceability','Record identifiers added to Chapters 2 and 3; Proposition_Trace and Robustness sheets added; ERP-anchor class added per study.'],
 ['21 Dec 2026','Proposition grading','P3 regraded from moderate (mechanism) to low: the grading rule needs two design families among full-text studies; the two full-text studies (R235, R320) are both qualitative and abstract-level studies cannot lift a grade. Robustness sheet added.'],
 ['21 Dec 2026','Design families','Abstract-level design families recomputed by the author from abstracts (design science 5, review 3, qualitative 1, conceptual 2, quantitative 10); the earlier split was not reproducible.'],
-['21 Dec 2026','Re-run','Attempted and blocked by the publisher; Rerun_Protocol sheet supplied.']]
+['21 Dec 2026','Re-run','All 14 strings re-run through an institutional sign-in in the general box (years 2020-2026): 757 results, 740 in the November exports, 7 new, 180 export entries not returned. Title, abstract and keywords box returns almost nothing (S1a 2, S2a 0). Appendix A.6 and sheets Rerun_Results, Rerun_Titles, Rerun_Export_Only.'],
+['21 Dec 2026','Search box','Thesis now states that the November searches were most likely run in the general box and not in the field the protocol specified; inferred, not recorded.']]
+
+# ---------- re-run sheets
+import glob as _g, json as _j, csv as _c, zipfile as _z
+def rn(t): return re.sub(r'[^a-z0-9]+',' ',t.lower()).strip()
+RR=TH+'rerun/'
+qj=_j.load(open(RR+'queries.json'))
+zf=_z.ZipFile('/home/user/workspace/pubrepo/evidence/03_Data_Sets/ScienceDirect_Search_Exports.zip')
+nov={}
+for n in zf.namelist():
+    if n.endswith('.ris'):
+        q=re.search(r'SD_(S\d[a-d])_',n).group(1)
+        for rec in zf.read(n).decode('utf-8','ignore').split('\nER  -'):
+            ti=re.search(r'^(?:TI|T1)  - (.+)$',rec,re.M); doi=re.search(r'^DO  - (.+)$',rec,re.M); py=re.search(r'^(?:PY|Y1)  - (\d{4})',rec,re.M)
+            if ti: nov.setdefault(q,[]).append((rn(ti.group(1)),doi.group(1).strip() if doi else '',py.group(1) if py else ''))
+regr={rn(r['title']):r for r in _c.DictReader(open('/home/user/workspace/pubrepo/evidence/03_Data_Sets/Screening_Register_540.csv'))}
+cnt={}
+for line in open(RR+'live_counts.tsv'):
+    k,c,u=line.rstrip('\n').split('\t'); cnt[k]=(c.replace(' results','').replace(' result',''),u)
+cnt['S1a']=('205',cnt.get('S1a',('',''))[1])
+res=[];titles=[];allnov=set();alllive=set()
+for k in qj:
+    items=[]
+    for f in sorted(_g.glob(RR+f'results/{k}_*.json'),key=lambda x:int(x.split('_')[-1].split('.')[0])): items+=_j.load(open(f))
+    N=set(t for t,_,_ in nov[k]); L=set(rn(i['title']) for i in items)
+    allnov|=N; alllive|=L
+    for r,i in enumerate(items,1):
+        t=rn(i['title']); rg=regr.get(t)
+        titles.append([k,r,i['title'],i['meta'].split(' | ',1)[-1][:120],'Y' if t in N else 'N',rg['doi'] if rg else '',rg['rid'] if rg else ''])
+    res.append([k,len(nov[k]),len(N),cnt[k][0],len(items),len(L),len(N&L),len(N-L),len(L-N),f'shots/{k}_qs.png',cnt[k][1]])
+tot=['Total',sum(r[1] for r in res),'', '',sum(r[4] for r in res),'',sum(r[6] for r in res),sum(r[7] for r in res),sum(r[8] for r in res),'','']
+res.append(tot)
+sheet('Rerun_Results',['Query','Export records (Nov)','Distinct titles in export','Count shown on results page (21 Dec)','Results listed','Distinct titles listed','Titles in both','In export only','In re-run only','Screenshot','Address used'],res,[8,12,12,14,12,12,12,12,12,20,90],'Re-run on 21 Dec 2026 through an institutional sign-in, general box, years 2020-2026, 100 per page, at least 50 s between page loads. Matching by normalised title because results pages show no DOI. The title, abstract and keywords box returned 2 results for S1a and none for S2a.')
+sheet('Rerun_Titles',['Query','Rank','Title','Publication line','In November export of this query','DOI (register match)','Register ID'],titles,[8,6,90,60,12,32,10])
+eo=[]
+for k in qj:
+    Lk=set(t[2] and rn(t[2]) for t in titles if t[0]==k)
+    seen=set()
+    for t,d,y in nov[k]:
+        if t not in Lk and t not in seen:
+            seen.add(t); rg=regr.get(t)
+            eo.append([k,y,d,t,rg['rid'] if rg else '',rg['decision'] if rg else '',rg['final_status'] if rg else ''])
+sheet('Rerun_Export_Only',['Query','Year','DOI','Title (normalised)','Register ID','Decision at title/abstract','Final status'],eo,[8,8,34,100,10,10,34])
 sheet('Change_Log',['Date','Area','Change'],cl,[14,24,140])
 wb.save(TH+'evidence_build/Master_Evidence_Workbook.xlsx')
 for r in rob: print(r)

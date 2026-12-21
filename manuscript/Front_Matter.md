@@ -53,6 +53,7 @@ The thesis proposes a four-layer framework in which capability does not convert 
 | 4.2 | Practitioner claims and the review findings |
 | A.1 | Stream-level reconciliation |
 | A.2 | Pilot-only queries |
+| A.3 | Re-run of 21 December 2026 compared with the November exports |
 | D.1 | Records at each stage of the PRISMA flow |
 | D.2 | Exclusion reasons at title and abstract |
 | D.3 | Full-text exclusions |
