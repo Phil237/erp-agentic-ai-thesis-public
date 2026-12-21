@@ -122,10 +122,12 @@ def md_to_html(md):
 
     def keep(m):
         tbl = m.group(0)
-        return '<div class="keep">' + tbl + "</div>" if tbl.count("<tr") <= 8 else tbl
+        return '<div class="keep">' + tbl + "</div>" if tbl.count("<tr") <= 6 else tbl
     out = re.sub(r"<table.*?</table>", keep, out, flags=re.S)
-    out = re.sub(r"(<h[23][^>]*>.*?</h[23]>\s*)(<table.*?</table>)",
-                 r'<div class="keep">\1\2</div>', out, flags=re.S)
+    def keephead(m):
+        return ('<div class="keep">' + m.group(1) + m.group(2) + "</div>") if m.group(2).count("<tr") <= 3 else m.group(0)
+    out = re.sub(r"(<h[23][^>]*>(?:(?!</h[23]>).)*</h[23]>\s*)(<table(?:(?!</table>).)*</table>)",
+                 keephead, out, flags=re.S)
     return out
 
 

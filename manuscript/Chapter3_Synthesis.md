@@ -10,7 +10,7 @@ The framework does not introduce a construct that the evidence does not contain,
 
 The literature reviewed in Chapter Two contains a persistent gap between what enterprise systems are said to offer and what organisations are observed to achieve. Four accounts of process agility coexist, six capability families are claimed, and seven of nineteen extracted findings report that a capability works only under a condition. None of the accounts explains the gap, because each describes one side of it.
 
-The framework proposed here treats the gap as the thing to be explained and not as an anomaly. Its central claim is that ERP-enabled process agility is produced at the point where three things meet: where the process definition is stored and executed, which capabilities the enterprise architecture exposes to the process, and whether the organisation can authorise, observe and justify a change to that process while it runs. Agility is not a property of the ERP, nor a capability of the firm, but the outcome of that meeting.
+The framework proposed here treats the gap as the thing to be explained and not as an anomaly. Its central claim is that ERP-enabled process agility is produced at the point where three things meet: where the process definition is stored and executed, which capabilities the enterprise architecture exposes to the process, and whether the organisation can authorise, observe and justify a change to that process while it runs. Agility is not a property of the ERP, nor a capability of the organisation, but the outcome of that meeting.
 
 ## 3.3 Definition adopted
 
@@ -40,7 +40,7 @@ The framework has four layers and one loop.
 
 **Layer 3: Conversion.** The four mechanisms identified in Section 2.5: governance and accountability, explainability and observability, staged adoption with prerequisites, and human and relational conditions. This layer is what turns capability into realised agility. It is the layer the literature most often omits and the one the evidence most consistently supports.
 
-**Layer 4: Realised agility.** The four facets of the definition: tolerance of deviation, attention to change, revision of execution, and preservation of integrity and accountability. These are process-level outcomes, not firm-level capabilities.
+**Layer 4: Realised agility.** The four facets of the definition: tolerance of deviation, attention to change, revision of execution, and preservation of integrity and accountability. These are process-level outcomes, not organisation-level capabilities.
 
 **The loop.** Realised agility feeds back into anchorage. A process that has adapted successfully changes the process model that the next adaptation starts from, and a process that has adapted badly degrades the data the ERP holds. The corpus contains one study that observes this loop directly, Wijnhoven et al. (2023), whose workaround analysis is precisely an analysis of the residue that previous adaptations leave in the executed process.
 
@@ -66,9 +66,9 @@ Basis: Seiger et al. (2022), who build the separation into the architecture and 
 Confidence: low. Both are single-setting design-science demonstrations, and the conditional clause is asserted by the authors and not tested against a case without separation.
 
 **P3. Integration capability produces process-level agility through the reconfiguration of process and partner arrangements, not through the technology itself.**
-Basis: Ofoeda et al. (2024), a qualitative study of API integration in a digital music firm, reporting operational agility through improved business process and reduced delay; Saïah et al. (2023), a qualitative study of modular process design in humanitarian supply chains; Ku (2022), abstract-level, modelling external IT linkage and analytical capability as antecedents of business process agility through absorptive capacity; Plugge et al. (2023), abstract-level, on modularised processes in plural sourcing.
+Basis: Ofoeda et al. (2024), a qualitative study of API integration in a digital music company, reporting operational agility through improved business process and reduced delay; Saïah et al. (2023), a qualitative study of modular process design in humanitarian supply chains; Ku (2022), abstract-level, modelling external IT linkage and analytical capability as antecedents of business process agility through absorptive capacity; Plugge et al. (2023), abstract-level, on modularised processes in plural sourcing.
 Saïah et al. (2023), a full-text qualitative study of humanitarian supply chain processes, add a second setting in which modular, reconfigurable process design is treated as the means of fitting a process to an organisation. Their evidence is expert consensus on a model and is coded adjacent, because it does not observe an agility outcome.
-Confidence: low. Two full-text qualitative studies in two settings point the same way, and the abstract-level studies are consistent with them, but they share one design family and only one of them observes an outcome. An earlier draft graded the mechanism moderate; under the grading rule above that is not supported, and the grade is corrected here. The mechanism is plausible and consistently reported, and its generality is untested.
+Confidence: low. Two full-text qualitative studies in two settings point the same way, and the abstract-level studies are consistent with them, but they share one design family and only one of them observes an outcome. Under the grading rule above, a moderate grade would need two design families among the full-text studies, which this mechanism does not have. The mechanism is plausible and consistently reported, and its generality is untested.
 
 **P4. Autonomous process execution produces agility only where a governance layer authorises, records and reverses the adaptation.**
 Basis: Calvanese et al. (2026), who treat governance as a core part of agentic BPM; Kumar et al. (2026), who frame evaluation around transparency and contestability; Kapkowicz and Wieczorkowski (2026), who build control into the artefact; Skolik et al. (2026), who report improved adaptability alongside reduced predictability.
@@ -136,7 +136,7 @@ Business process management supplies the process frame: the unit is the end-to-e
 
 The technology–organisation–environment framework is used as a taxonomy only. Its technological dimension maps to Layer 2, its organisational dimension to Layer 3, and its environmental dimension is retained as a placeholder that the corpus does not populate. Section 2.5.5 records that no included study tests an environmental condition against a process-level outcome, and the framework therefore does not claim an environmental component.
 
-Dynamic capabilities were considered and not retained. The construct would have required firm-level measures of sensing, seizing and reconfiguring that no included study provides, and using it would have produced a framework that the evidence could not support at any level of confidence.
+Dynamic capabilities were considered and not retained. The construct would have required organisation-level measures of sensing, seizing and reconfiguring that no included study provides, and using it would have produced a framework that the evidence could not support at any level of confidence.
 
 ## 3.8 Requirements for testing the framework
 

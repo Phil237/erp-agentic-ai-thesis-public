@@ -8,7 +8,7 @@ The review is systematic in the sense that the search, the screening and the app
 
 Three considerations shaped the design.
 
-First, the phenomenon is a relationship, not a single variable. Process agility in an ERP environment is not a property of the software, nor of the firm, but of the fit between the two as it is enacted over time. A review that counted studies for and against would produce a misleading symmetry. The design therefore extracts, for each finding, both the direction of the reported relationship and the proximity of the evidence to the phenomenon, so that a plausible inference from an adjacent literature is never counted as a direct observation.
+First, the phenomenon is a relationship, not a single variable. Process agility in an ERP environment is not a property of the software, nor of the organisation, but of the fit between the two as it is enacted over time. A review that counted studies for and against would produce a misleading symmetry. The design therefore extracts, for each finding, both the direction of the reported relationship and the proximity of the evidence to the phenomenon, so that a plausible inference from an adjacent literature is never counted as a direct observation.
 
 Second, the concept of ERP-enabled process agility is itself unsettled. The review therefore treats the construct as provisional and lets the evidence refine it instead of importing a definition and testing studies against it. Chapter Three states the definition that the evidence supports.
 

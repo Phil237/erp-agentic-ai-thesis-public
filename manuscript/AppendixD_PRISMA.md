@@ -83,7 +83,7 @@ Eight included records belong to more than one stream, so the columns exceed the
 | Quantitative survey or modelling | 0 | 10 | 10 |
 | **Total** | **19** | **21** | **40** |
 
-Design family for abstract-only records is assigned by the author from the abstract's stated method and is therefore indicative rather than verified. An earlier version of this table gave different abstract-level counts; those were not reproducible and are replaced.
+Design family for abstract-only records is assigned by the author from the abstract's stated method and is therefore indicative rather than verified.
 
 ## D.7 Appraisal and extraction summary for the 19 full-text studies
 

@@ -78,7 +78,7 @@ On this account agility is the capacity of the process to decide, not merely to 
 
 ### 2.3.4 Agility as an outcome bundle
 
-The fourth conceptualisation is empirical and breaks agility into separate parts. Ofoeda et al. (2024), studying API integration in a digital music firm, identify four distinct agility outcomes, of which operational agility, expressed as improved business process and reduced delay, is the one relevant here. Ku (2022), in an abstract-level study of airline and travel-agency inter-organisational systems, models business process agility as a dependent construct shaped by external IT linkage, proactive IT stance and analytical capability through absorptive capacity.
+The fourth conceptualisation is empirical and breaks agility into separate parts. Ofoeda et al. (2024), studying API integration in a digital music company, identify four distinct agility outcomes, of which operational agility, expressed as improved business process and reduced delay, is the one relevant here. Ku (2022), in an abstract-level study of airline and travel-agency inter-organisational systems, models business process agility as a dependent construct shaped by external IT linkage, proactive IT stance and analytical capability through absorptive capacity.
 
 The value of this fourth position is that it refuses to treat agility as a single thing. The cost is that it multiplies constructs without a common measurement, and the corpus contains no study that compares two of these conceptualisations against each other.
 
@@ -88,7 +88,7 @@ Three gaps are visible in the RQ1 evidence.
 
 No study defines ERP-enabled process agility as such. Each defines agility in a process setting, and the ERP appears as background and not as an essential part of the definition. The nearest approaches are Martins and Belfo (2024), whose systemic framework positions process integration as the link between ERP modules and organisational performance, and Nguyen et al. (2024), who connect cloud ERP to enterprise resilience through visibility, integration and continuity of execution. Neither treats the ERP as shaping what agility is possible.
 
-No study measures agility at the process level and at the firm level simultaneously. The construct is either a process property or an organisational capability, and the transfer between the two is assumed.
+No study measures agility at the process level and at the organisational level simultaneously. The construct is either a process property or an organisational capability, and the transfer between the two is assumed.
 
 And no study examines the negative case: a process that became less agile because of its ERP. The absence is a property of the literature, not a finding about the world.
 
