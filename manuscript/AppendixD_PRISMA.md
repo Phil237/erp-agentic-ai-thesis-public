@@ -151,4 +151,4 @@ The second pass of Section 1.6 covered 106 records: all 46 included at title and
 | Register wording, uncertain cases excluded | 22 | 24 | 0 | 60 | 0.77 | 0.51 |
 | Register wording, uncertain cases included | 30 | 16 | 0 | 60 | 0.85 | 0.68 |
 
-The second pass was made by an AI model that saw titles, abstracts and keywords only and was blind to the original decisions. It is a consistency check, not independent human screening. The sample is stratified, so kappa describes the sample and not the register.
+The second pass was made by an AI model that saw titles, shortened abstracts and keywords only and was blind to the original decisions. It is a consistency check, not independent human screening. The sample is stratified, so kappa describes the sample and not the register.
