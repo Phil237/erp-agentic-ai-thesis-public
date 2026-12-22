@@ -2,20 +2,20 @@ Item,n,Note
 Raw records exported,928,"14 queries, 5 streams, ScienceDirect"
 Duplicates removed,388,"DOI, then normalised title + year"
 Unique records screened,540,screening population
-Included at title/abstract,46,
-Excluded at title/abstract,494,
-Reports sought for retrieval,46,
-Reports retrieved and read in full,25,21 from document archive (title-verified) + 4 open-access PDFs on 21 Dec 2026
-Reports not retrieved,21,abstract-level evidence only
-Reports assessed for eligibility,25,F1-F11
-Excluded at full text (F2),6,"R065, R331, R457, R336, R470, R500"
-Studies included,40,19 full-text appraised + 21 abstract-only
+Included at title/abstract,52,after second-pass reconciliation
+Excluded at title/abstract,488,
+Reports sought for retrieval,52,
+Reports retrieved and read in full,30,26 from document archive (title-verified) + 4 open-access PDFs on 21 Dec 2026
+Reports not retrieved,22,abstract-level evidence only
+Reports assessed for eligibility,30,F1-F11
+Excluded at full text (F2),8,"R065, R099, R331, R336, R356, R457, R470, R500"
+Studies included,44,22 full-text appraised + 22 abstract-only
 ,,
 Exclusion code,n,Definition
-T1 no enterprise-system or business-process-system context,377,
-T6 publication type,45,"40 book chapters, 5 index/contents entries"
+T1 no enterprise-system or business-process-system context,373,
+T6 publication type,45,book chapters and index/contents entries
 T8 out of domain,28,
-T2 no process-agility phenomenon,25,title/abstract stage
-F2 process-agility phenomenon insufficient,6,full-text stage
+T2 no process-agility phenomenon,23,title/abstract stage
+F2 process-agility phenomenon insufficient,8,full-text stage
 T4 technology incidental,11,
 T3 wrong agility domain,8,

@@ -94,27 +94,29 @@ A framework is only as defensible as the link between each proposition and the s
 
 | Proposition | Full-text studies (record, design, ERP anchor) | Abstract-level or excluded studies |
 |---|---|---|
-| P1 | Andrews et al. 2021 (R058; design science; none); Wijnhoven et al. 2023 (R291; qualitative; incidental) | none |
-| P2 | Seiger et al. 2022 (R277; design science; incidental); Behrendt et al. 2026 (R462; design science; incidental) | none |
+| P1 | Andrews et al. 2021 (R058; design science; incidental); Wijnhoven et al. 2023 (R291; qualitative; explicit) | none |
+| P2 | Seiger et al. 2022 (R277; design science; explicit); Behrendt et al. 2026 (R462; design science; incidental) | none |
 | P3 | Ofoeda et al. 2024 (R235; qualitative; none); Saïah et al. 2023 (R320; qualitative; explicit) | Ku 2022 (R260); Plugge et al. 2023 (R185) |
-| P4 | Calvanese et al. 2026 (R391; conceptual; none); Kumar et al. 2026 (R454; conceptual; incidental); Kapkowicz and Wieczorkowski 2026 (R424; design science; explicit); Skolik et al. 2026 (R350; design science; none) | none |
-| P5 | Crespo Márquez and Gómez Fernández 2026 (R461; design science; none); Göndöcs et al. 2025 (R445; review; incidental) | Chen et al. 2026 (R399) |
-| P6 | Márquez and Gómez Fernández 2026 (R435; review; none); Eris Maghfiroh et al. 2026 (R290; mixed methods; incidental) | none |
+| P4 | Calvanese et al. 2026 (R391; conceptual; incidental); Kumar et al. 2026 (R454; conceptual; incidental); Kapkowicz and Wieczorkowski 2026 (R424; design science; explicit); Skolik et al. 2026 (R350; design science; incidental) | none |
+| P5 | Crespo Márquez and Gómez Fernández 2026 (R461; design science; incidental); Göndöcs et al. 2025 (R445; review; incidental) | Chen et al. 2026 (R399) |
+| P6 | Márquez and Gómez Fernández 2026 (R435; review; incidental); Eris Maghfiroh et al. 2026 (R290; mixed methods; incidental) | none |
 | P7 | none | Wang et al. 2021 (R526), abstract-level; Ritter 2022 (R500), excluded at full text |
 
 **Table 3.2. Robustness of the grades**
 
 | Proposition | Grade | Full-text studies | Designs | Explicit ERP anchor | Without abstract-level studies | Remove any one full-text study |
 |---|---|---:|---:|---:|---|---|
-| P1 | Moderate | 2 | 2 | 0 | unchanged | one study left, falls to low |
-| P2 | Low | 2 | 1 | 0 | unchanged | one study left |
+| P1 | Moderate | 2 | 2 | 1 | unchanged | one study left, falls to low |
+| P2 | Low | 2 | 1 | 1 | unchanged | one study left |
 | P3 | Low | 2 | 1 | 1 | unchanged | one study left |
 | P4 | Moderate (conceptual), low (empirical) | 4 | 2 | 1 | unchanged | holds |
 | P5 | Low | 2 | 2 | 0 | unchanged | one study left |
 | P6 | Moderate | 2 | 2 | 0 | unchanged | one study left, falls to low |
 | P7 | Not a finding about the world | 0 | 0 | 0 | not applicable | not applicable |
 
-Three results follow. First, no grade depends on an abstract-level study, because the rule excludes them from lifting a grade. Second, the two moderate grades among the empirically supported propositions, P1 and P6, rest on exactly two full-text studies each, and either would fall to low if one study were removed; only P4 survives the removal of any single study. Third, only P3 and P4 are supported by any full-text study that is explicit about ERP, one study each. For the other propositions every supporting full-text study mentions ERP incidentally or not at all. The propositions are therefore best read as claims about adaptable processes in enterprise settings that the literature supports, with the ERP anchor of Layer 1 inferred, as Section 3.9 states.
+Three results follow. First, no grade depends on an abstract-level study, because the rule excludes them from lifting a grade. Second, the two moderate grades among the empirically supported propositions, P1 and P6, rest on exactly two full-text studies each, and either would fall to low if one study were removed; only P4 survives the removal of any single study. Third, only P1 to P4 are supported by any full-text study that is explicit about ERP, one study each, and for P1 and P2 that study is explicit on frequency of mention and does not take ERP as its object. For P5 and P6 every supporting full-text study mentions ERP only incidentally. The propositions are therefore best read as claims about adaptable processes in enterprise settings that the literature supports, with the ERP anchor of Layer 1 inferred, as Section 3.9 states.
+
+Two further full-text studies bear on the propositions without being counted in the grades. Belkadi et al. (2022) claim agility through connectors that reconfigure the links between processes. This relates to P3, but the reconfiguration is technical, the framework does not address process or partner arrangements, and it is conceptual and unevaluated. Had it been counted as a second design family, P3 would have met the rule for a moderate grade on the strength of a proposal that does not test the mechanism P3 states. Amarilli and Facchini (2026) find that activities governed by rigid information systems were the least adaptable. This is consistent with P1, but the study does not compare where process logic resides.
 
 ## 3.6 Explanatory scope of the framework
 
@@ -136,7 +138,7 @@ Business process management supplies the process frame: the unit is the end-to-e
 
 The technology–organisation–environment framework is used as a taxonomy only. Its technological dimension maps to Layer 2, its organisational dimension to Layer 3, and its environmental dimension is retained as a placeholder that the corpus does not populate. Section 2.5.5 records that no included study tests an environmental condition against a process-level outcome, and the framework therefore does not claim an environmental component.
 
-Dynamic capabilities were considered and not retained. The construct would have required organisation-level measures of sensing, seizing and reconfiguring that no included study provides, and using it would have produced a framework that the evidence could not support at any level of confidence.
+Dynamic capabilities were considered and not retained. The construct would have required organisation-level measures of sensing, seizing and reconfiguring that no included study provides. Amarilli and Facchini (2026) use sensing, seizing and transforming as a qualitative lens on a single case, which does not measure them, and and using it would have produced a framework that the evidence could not support at any level of confidence.
 
 ## 3.8 Requirements for testing the framework
 
@@ -156,7 +158,7 @@ Until at least the first of these exists, the framework should be described in t
 
 Three weaknesses are stated here so that the reader does not have to find them.
 
-The framework's central construct, ERP-anchoredness, is the least evidenced part of it. No included study defines process agility with the ERP as an essential part of it, and the framework's placement of the ERP in Layer 1 is therefore an inference from the corpus's context and not a finding within it. The count in Section 2.2.4 quantifies this: six of the 19 studies read in full are explicit about ERP, and seven never use the term in the full text. Table 3.2 shows that only two propositions have any explicit-ERP full-text support. This is the framework's most significant vulnerability, and it is the one a supervisor or examiner should press on.
+The framework's central construct, ERP-anchoredness, is the least evidenced part of it. No included study defines process agility with the ERP as an essential part of it, and the framework's placement of the ERP in Layer 1 is therefore an inference from the corpus's context and not a finding within it. The count in Section 2.2.4 quantifies this: nine of the 22 studies read in full are explicit about ERP, three of them on frequency of mention alone, and two never use the term in the full text. Table 3.2 shows that four propositions have explicit-ERP full-text support, one study each. This is the framework's most significant vulnerability, and empirical work should address it first.
 
 The framework cannot distinguish between agility that is exercised and agility that is merely available. The corpus measures capacity, or reports it, and no study observes an organisation choosing not to adapt when it could. An unused capability and an absent one are indistinguishable in this evidence.
 

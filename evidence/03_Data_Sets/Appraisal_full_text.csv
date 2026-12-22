@@ -18,3 +18,6 @@ R461,Design science: multi-agent architecture implemented as a Python prototype 
 R462,Design science: closed-loop software-defined production planning and control system,Design science,CR1=Y; CR2=Y; CR3=P; CR4=Y; CR5=Y,Moderate
 R465,Bibliometric and thematic review of LLM applications in business and management,Review,RV1=Y; RV2=Y; RV3=N; RV4=Y; RV5=Y,High
 R320,"Qualitative multifocus group study with document analysis (eight organisations) and expert panel (19 experts, 14 organisations)",Qualitative,S1=P; S2=Y; S3=Y; S4=P; S5=Y,Moderate
+R027,"Conceptual framework for dynamic interoperability, not evaluated",Conceptual,CC1=P; CC2=P; CC3=P; CC4=P; CC5=Y,Low
+R252,"Participatory action research, single case (12 meetings and documents, Gioia coding)",Qualitative,S1=Y; S2=Y; S3=Y; S4=P; S5=Y,Moderate
+R358,Design-science method with offline experiments on 22 real-life event logs,Design science,CR1=Y; CR2=Y; CR3=P; CR4=Y; CR5=Y,Moderate

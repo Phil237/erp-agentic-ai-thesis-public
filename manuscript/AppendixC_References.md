@@ -1,10 +1,12 @@
-# APPENDIX C: REFERENCE LIST OF INCLUDED STUDIES (n = 40)
+# APPENDIX C: REFERENCE LIST OF INCLUDED STUDIES (n = 44)
 
-All 40 included studies are listed alphabetically by first author. The record identifier (R0xx) is the stable identifier used in the screening register and workbook in Appendix B. Chapters Two and Three give the identifier at first mention of each study. Status indicates the level of evidence: FT = full text read, appraised and extracted; AB = abstract-level evidence only, full text not retrieved. Three records that were included at title and abstract and later excluded at full text after open-access retrieval (R336, R470, R500) are listed in Table D.3 and not here.
+All 44 included studies are listed alphabetically by first author. The record identifier (R0xx) is the stable identifier used in the screening register and workbook in Appendix B. Chapters Two and Three give the identifier at first mention of each study. Status indicates the level of evidence: FT = full text read, appraised and extracted; AB = abstract-level evidence only, full text not retrieved. Records included at title and abstract and later excluded at full text are listed in Table D.3 and not here.
 
 Volume, issue and page ranges are to be completed from publisher records at final formatting; every entry carries a DOI that resolves to the version of record.
 
 **R058** (FT). Andrews, Kevin; Steinau, Sebastian; Reichert, Manfred (2021). Enabling runtime flexibility in data-centric and data-driven process execution engines. *Information Systems*. https://doi.org/10.1016/j.is.2019.101447
+
+**R252** (FT). Amarilli, Fabrizio; Facchini, Roberta (2026). How dynamic capabilities enable digital resilience: insights from an organizational transformation case. *Procedia Computer Science*. https://doi.org/10.1016/j.procs.2026.02.460
 
 **R465** (FT). Arslan, Muhammad; Munawar, Saba; Riaz, Zainab; Cruz, Christophe (2026). Large language models for business and management applications: A review. *Information Processing & Management*. https://doi.org/10.1016/j.ipm.2026.104864
 
@@ -14,6 +16,8 @@ Volume, issue and page ranges are to be completed from publisher records at fina
 
 **R462** (FT). Behrendt, Sebastian; Enke, Constantin; Rüdt, Marvin; Bussmann, Michel; Tutsch, Hansjörg; Spieckermann, Sven; Lanza, Gisela (2026). Closing the loop: A software-defined approach to agile production planning and control. *Journal of Manufacturing Systems*. https://doi.org/10.1016/j.jmsy.2026.03.025
 
+**R027** (FT). Belkadi, F.; Vieille, J.; Tanous, B. (2022). Towards a smart connector for dynamic interoperability in agile enterprises. *IFAC-PapersOnLine*. https://doi.org/10.1016/j.ifacol.2022.10.058
+
 **R391** (FT). Calvanese, Diego; Casciani, Angelo; De Giacomo, Giuseppe; Dumas, Marlon; Fournier, Fabiana; Kampik, Timotheus; Malfa, Emanuele La; Limonad, Lior; Marrella, Andrea; Metzger, Andreas; Montali, Marco; Amyot, Daniel; Fettke, Peter; Polyvyanyy, Artem; Rinderle-Ma, Stefanie; Sardiña, Sebastian; Tax, Niek; Weber, Barbara (2026). Agentic Business Process Management: A research manifesto. *Information Systems*. https://doi.org/10.1016/j.is.2026.102738
 
 **R091** (AB). Chen, Xinyu; Voigt, Tobias (2020). Implementation of the Manufacturing Execution System in the food and beverage industry. *Journal of Food Engineering*. https://doi.org/10.1016/j.jfoodeng.2020.109932
@@ -21,6 +25,8 @@ Volume, issue and page ranges are to be completed from publisher records at fina
 **R399** (AB). Chen, Lijun; Chen, Charlie; Xiong, Jason (2026). Training, trust, and user satisfaction in mandatory cloud-based expense management systems in higher education. *International Journal of Accounting and Information Management*. https://doi.org/10.1108/ijaim-12-2025-0402
 
 **R461** (FT). Crespo Márquez, Adolfo; Gómez Fernández, Juan F. (2026). Agentic AI for autonomous preventive maintenance policy governance: a multi-agent framework for dynamic industrial environments. *Expert Systems with Applications*. https://doi.org/10.1016/j.eswa.2026.131767
+
+**R358** (FT). Donadello, Ivan; Di Francescomarino, Chiara; Maggi, Fabrizio Maria; Ricci, Francesco; Shikhizada, Aladdin (2023). Outcome-Oriented Prescriptive Process Monitoring based on Temporal Logic Patterns. *Engineering Applications of Artificial Intelligence*. https://doi.org/10.1016/j.engappai.2023.106899
 
 **R353** (AB). Dursun, Mehtap; Fındık, S. Sirin; Goker, Nazli (2021). Business process reengineering in health-care sector: application for the central sterilization unit. *Kybernetes*. https://doi.org/10.1108/k-11-2020-0777
 
@@ -55,6 +61,8 @@ Volume, issue and page ranges are to be completed from publisher records at fina
 **R235** (FT). Ofoeda, Joshua; Boateng, Richard; Effah, John (2024). API integration and organisational agility outcomes in digital music platforms: A qualitative case study. *Heliyon*. https://doi.org/10.1016/j.heliyon.2024.e31756
 
 **R035** (AB). Panda, Sukanya (2026). The impact of IT capability on organizational agility and performance: the role of IT spending. *Information Discovery and Delivery*. https://doi.org/10.1108/idd-09-2024-0134
+
+**R105** (AB). Pancote, Admir; Souza, Alceu; Veiga, Claudimar Pereira da (2026). Enterprise architecture and building blocks: steering digital transformation in dynamic environments. *Kybernetes*. https://doi.org/10.1108/k-02-2024-0444
 
 **R185** (AB). Plugge, Albert; Nikou, Shahrokh; Robben, Henry; Kievit, Henk (2023). Orchestrating a global business services portfolio in a plural sourcing context: the mediating role of modularised business processes. *Journal of Enterprise Information Management*. https://doi.org/10.1108/jeim-04-2023-0217
 

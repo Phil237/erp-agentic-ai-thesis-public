@@ -19,7 +19,7 @@ Run `python3 evidence/04_Source_Code/verify_counts.py`. It recomputes the screen
 
 ## Version
 
-Version 1.1 (tag `v1.1-review-response`, 21 December 2026) follows a review of the submitted thesis. It documents the 14 executed queries and compares a re-run of them on 21 December 2026 with the November exports, recomputes every count from the exports, reads four further full texts, adds a blind second-pass screening check, an ERP-anchor classification and a proposition trace, and adds the master evidence workbook. `evidence/06_Version_History/Change_Log_v1.1.md` lists the changes.
+Version 1.1 (tag `v1.1-review-response`, 21 December 2026) follows a review of the submitted thesis. It documents the 14 executed queries and compares a re-run of them on 21 December 2026 with the November exports, recomputes every count from the exports, reads four further full texts, adds a second-pass screening check by the author with reconciliation, an ERP-anchor classification and a proposition trace, and adds the master evidence workbook. `evidence/06_Version_History/Change_Log_v1.1.md` lists the changes.
 
 ## Rights
 

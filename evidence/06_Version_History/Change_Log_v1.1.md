@@ -20,3 +20,19 @@ Trigger: a review of the submitted thesis found the methodology weakly evidenced
 | Record identifiers | Claimed in Chapters Two and Three, absent | Table 2.1, Table 3.1 and Appendix C | Claim and text aligned |
 | Re-run of the 14 searches | Not done | Done on 21 Dec 2026: 757 results, 740 in the November exports, 7 not in them; 180 export entries did not return; screenshots and title lists in 08_Master_Workbook/rerun_21Dec2026 | Reproducibility |
 | Search box | Recorded as title, abstract or keywords | Thesis states that the general terms box was most likely used (inferred) and that this deviates from the protocol | Explains the 7.4 per cent ERP-term share |
+
+## Update of 22 December 2026: second screening pass
+
+The figures in the table above are those of 21 December. The following replace them.
+
+| Area | Before | After | Reason |
+|---|---|---|---|
+| Second screening pass | AI model on 106 records | Author repeat screening of the same 106 records (agreement 0.74, kappa 0.47), 28 disagreements reconciled, keyword check of other exclusions; AI pass kept as an additional check | Screening check by the author |
+| Included at title and abstract | 46 | 52 (R027, R099, R105, R252, R356, R358 added) | Reconciliation and keyword check |
+| Read in full / excluded at F2 | 25 / 6 | 30 / 8 (R099, R356) | As above |
+| Included studies | 40 (19 full text, 21 abstract) | 44 (22 full text, 22 abstract) | As above |
+| Publication-type and abstract breakdown | 16 book chapters and 6 others without abstract | 16 records coded T6 and 6 coded T1 | Recounted from the register |
+| ERP anchor, full-text studies | 6 explicit, 6 incidental, 7 none (of 19) | 9 explicit, 11 incidental, 2 none (of 22) | Earlier counts were made on truncated document text; recounted on complete text without reference lists |
+| Archived documents with both an ERP and a process-agility term | 17 of 376 | 142 of 377 | Same cause |
+| Design-science evaluation rigour | Five of six rated partial | Five of seven rated partial | Recounted from the appraisal records |
+| Proposition grades | as of 21 December | unchanged | |

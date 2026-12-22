@@ -12,9 +12,11 @@
 | PRISMA_Counts, Stream_Reconciliation | Flow and per-stream counts |
 | Screening_Register | 540 records with stream, query of origin, publication type, term flags, decision, reason and final status |
 | Exclusion_Reasons | Title and abstract exclusion codes |
-| Rescreen_Sample, Rescreen_Summary | Blind second pass on 106 records (AI-assisted consistency check) with agreement and kappa |
-| FullText_Retrieval | Route and outcome for each of the 46 records sought in full |
-| Extraction_19, Appraisal_19 | Findings and appraisal for the 19 full-text studies |
+| Rescreen_Sample, Rescreen_Summary | Blind pass by an AI model on the 106 sampled records, an additional consistency check |
+| Second_Pass, Second_Pass_Summary | Repeat screening of the 106 records by the author, with agreement and kappa |
+| Reconciliation, Extra_Check | Decisions on the 28 disagreements and on records added after the keyword check |
+| FullText_Retrieval | Route and outcome for each of the 52 records sought in full |
+| Extraction, Appraisal | Findings and appraisal for the 22 full-text studies |
 | ERP_Anchor | Explicit, incidental or no ERP anchor for each included study |
 | Proposition_Trace, Robustness | Studies behind each proposition and how grades change under removal of weaker evidence |
 | Change_Log | What changed in v1.1 and why |

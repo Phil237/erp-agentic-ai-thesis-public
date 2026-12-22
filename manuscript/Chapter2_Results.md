@@ -4,7 +4,7 @@
 
 This chapter reports what the included evidence contains. It does not yet interpret: the conceptual synthesis is Chapter Three.
 
-The evidence base is 40 studies, of which 19 were read in full and appraised and 21 were assessed at abstract level only. Findings drawn from the 21 are marked as such throughout, and no finding in this chapter rests on an abstract-only study alone where a full-text study is available on the same point. Where the two groups disagree, the full-text evidence governs. Studies are identified by author and year. Each study has a record identifier (R followed by three digits), given for the full-text studies in Table 2.1 and for every study in Appendix C, which links it to the screening register and the master evidence workbook (Appendix B).
+The evidence base is 44 studies, of which 22 were read in full and appraised and 22 were assessed at abstract level only. Findings drawn from abstract-level studies are marked as such throughout, and no finding in this chapter rests on an abstract-only study alone where a full-text study is available on the same point. Where the two groups disagree, the full-text evidence governs. Studies are identified by author and year. Each study has a record identifier (R followed by three digits), given for the full-text studies in Table 2.1 and for every study in Appendix C, which links it to the screening register and the master evidence workbook (Appendix B).
 
 The chapter proceeds by research question. Section 2.2 describes the corpus. Sections 2.3 to 2.5 answer RQ1, RQ2 and RQ3 respectively. Section 2.6 draws the cross-cutting pattern that the three answers share, and Section 2.7 states interim answers and the confidence attached to each.
 
@@ -12,45 +12,45 @@ The chapter proceeds by research question. Section 2.2 describes the corpus. Sec
 
 ### 2.2.1 Distribution and recency
 
-Of the 40 included studies, one was published in 2020, eight in 2021, three in 2022, six in 2023, five in 2024, two in 2025 and fifteen in 2026. The concentration in the search year is a property of the retrieval, not of the field: the broad queries returned large volumes of very recent material, and the 2026 cohort includes several studies still in press at the time of search.
+Of the 44 included studies, one was published in 2020, eight in 2021, four in 2022, seven in 2023, five in 2024, two in 2025 and seventeen in 2026. The concentration in the search year is a property of the retrieval, not of the field: the broad queries returned large volumes of very recent material, and the 2026 cohort includes several studies still in press at the time of search.
 
-The corpus is concentrated in a small number of venues. Information Systems, Procedia Computer Science, the Business Process Management Journal, the Journal of Enterprise Information Management, the Journal of Manufacturing Systems and the Journal of Industrial Information Integration account for the majority of included studies. This is a business-process and enterprise-systems literature, not a general management literature.
+The most frequent venues are Procedia Computer Science (five studies), Information Systems (four) and the Business Process Management Journal (three), and the rest are spread across journals with one or two studies each. This is mainly a business-process, information-systems and manufacturing-systems literature, and not a general management literature.
 
-By stream, S1 contributed 26 included studies, S4 fourteen, S2 seven, S5 seven and S3 one, with eight studies belonging to more than one stream.
+By stream, S1 contributed 30 included studies, S4 fourteen, S2 eight, S5 eight and S3 one, with nine studies belonging to more than one stream.
 
-![Figure 2.1. Included studies by publication year (n = 40). Fifteen of the 40 were published in 2026, the year of the search.](fig/fig_2_3_years.png){width=4.9in}
+![Figure 2.1. Included studies by publication year (n = 44). Seventeen of the 44 were published in 2026, the year of the search.](fig/fig_2_3_years.png){width=4.9in}
 
 ![Figure 2.2. Retrieval and screening yield by conceptual stream. S2 and S5 contributed no unique records beyond S1; S3 contributed one included study, appraised at abstract level only.](fig/fig_2_1_streams.png){width=6.0in}
 
 
 ### 2.2.2 Design families
 
-**Table 2.1. Design families in the full-text corpus (n = 19)**
+**Table 2.1. Design families in the full-text corpus (n = 22)**
 
 | Design family | n | Studies |
 |---|---:|---|
-| Design science / technical artefact | 6 | Andrews et al. 2021 [R058]; Seiger et al. 2022 [R277]; Skolik et al. 2026 [R350]; Kapkowicz & Wieczorkowski 2026 [R424]; Crespo Márquez & Gómez Fernández 2026 (Expert Systems with Applications) [R461]; Behrendt et al. 2026 [R462] |
+| Design science / technical artefact | 7 | Andrews et al. 2021 [R058]; Seiger et al. 2022 [R277]; Skolik et al. 2026 [R350]; Kapkowicz & Wieczorkowski 2026 [R424]; Crespo Márquez & Gómez Fernández 2026 (Expert Systems with Applications) [R461]; Behrendt et al. 2026 [R462]; Donadello et al. 2023 [R358] |
 | Systematic or bibliometric review | 5 | Nguyen et al. 2024 [R019]; Martins & Belfo 2024 [R025]; Márquez & Gómez Fernández 2026 (Computers & Industrial Engineering) [R435]; Göndöcs et al. 2025 [R445]; Arslan et al. 2026 [R465] |
-| Qualitative empirical | 4 | Gessa et al. 2023 [R040]; Wijnhoven et al. 2023 [R291]; Ofoeda et al. 2024 [R235]; Saïah et al. 2023 [R320] |
-| Conceptual | 3 | Calvanese et al. 2026 [R391]; Dziembek & Turek 2025 [R407]; Kumar et al. 2026 [R454] |
+| Qualitative empirical | 5 | Gessa et al. 2023 [R040]; Wijnhoven et al. 2023 [R291]; Ofoeda et al. 2024 [R235]; Saïah et al. 2023 [R320]; Amarilli & Facchini 2026 [R252] |
+| Conceptual | 4 | Calvanese et al. 2026 [R391]; Dziembek & Turek 2025 [R407]; Kumar et al. 2026 [R454]; Belkadi et al. 2022 [R027] |
 | Mixed methods | 1 | Eris Maghfiroh et al. 2026 [R290] |
 
-The design-science dominance is the single most important characteristic of the corpus. Six of nineteen studies build an artefact and demonstrate it. That is a literature about what is technically possible, not a literature about what organisations achieve. Its findings are admissible as evidence of capability and inadmissible as evidence of realised agility, and the rest of this chapter keeps that distinction.
+The design-science dominance is the single most important characteristic of the corpus. Seven of 22 studies build an artefact and demonstrate it. That is a literature about what is technically possible, not a literature about what organisations achieve. Its findings are admissible as evidence of capability and inadmissible as evidence of realised agility, and the rest of this chapter keeps that distinction.
 
 ### 2.2.3 Where the evidence sits
 
-Thirteen of the nineteen extracted findings are direct: the study measures or observes a process-level agility outcome. Six are adjacent: the study addresses the technology or the condition but stops short of the outcome.
+Fourteen of the 22 extracted findings are direct: the study measures or observes a process-level agility outcome. Eight are adjacent: the study addresses the technology or the condition but stops short of the outcome.
 
-Relationship codes are distributed as follows: enabling 10, conditional 7, neutral 1, mixed 1, constraining 0, unsupported 0.
+Relationship codes are distributed as follows: enabling 12, conditional 7, mixed 2, neutral 1, constraining 0, unsupported 0.
 
-![Figure 2.3. Relationship and proximity codes across the 19 full-text studies. No study reports a constraining relationship; six address the technology or condition without reaching a process-level agility outcome.](fig/fig_2_2_codes.png){width=6.0in}
+![Figure 2.3. Relationship and proximity codes across the 22 full-text studies. No study is coded constraining; eight address the technology or condition without reaching a process-level agility outcome.](fig/fig_2_2_codes.png){width=6.0in}
 
 
-That distribution is reported as a property of the literature. Seventeen of nineteen findings report that the capability or condition helps, ten without qualification and seven only under a stated condition, and none reports that it harms. A literature in which no study finds a negative effect is a literature whose publication practices reward positive results, and the absence of constraining findings should not be read as evidence that constraints are rare. Two of the included studies make this point from inside the corpus: the modular agent architecture of Skolik et al. (2026) reports improved adaptability alongside reduced predictability and greater complexity, and it is coded mixed for that reason, and Kumar et al. (2026) build their agenda around the managerial risks of autonomy and not its benefits.
+That distribution is reported as a property of the literature. Nineteen of the 22 findings report that the capability or condition helps, twelve without qualification and seven only under a stated condition. Two report help and harm together and one reports no relationship. None is coded as purely constraining. A literature that so rarely finds a negative effect is likely to reflect publication practices that reward positive results, and the scarcity of constraining findings should not be read as evidence that constraints are rare. The two mixed findings show what such evidence looks like. The modular agent architecture of Skolik et al. (2026) reports improved adaptability alongside reduced predictability and greater complexity. Amarilli and Facchini (2026) report that a rigid legacy system held back adaptation in some tasks, while the tasks that adapted quickly lost traceability and control.
 
 ### 2.2.4 How firmly the evidence is anchored in ERP
 
-Chapter One explains why each study was classified by its ERP anchor. Of the 19 studies read in full, six are explicit about ERP (Nguyen et al. 2024; Martins and Belfo 2024; Gessa et al. 2023; Dziembek and Turek 2025; Kapkowicz and Wieczorkowski 2026; Saïah et al. 2023). Six mention ERP or enterprise systems incidentally, between one and five times in the whole text (Wijnhoven et al. 2023; Seiger et al. 2022; Behrendt et al. 2026; Kumar et al. 2026; Eris Maghfiroh et al. 2026; Göndöcs et al. 2025). Seven never use the terms ERP or enterprise system in the full text (Andrews et al. 2021; Ofoeda et al. 2024; Calvanese et al. 2026; Skolik et al. 2026; Crespo Márquez and Gómez Fernández 2026; Márquez and Gómez Fernández 2026; Arslan et al. 2026). Of the 21 abstract-level studies, six name ERP or an enterprise system in the title, abstract or keywords and fifteen do not. Most of the process-agility evidence is therefore about adaptable business processes in organisations that run enterprise systems, and not about ERP as the object of study. Proposition-level consequences are drawn in Section 3.5 and Section 3.9.
+Chapter One explains why each study was classified by its ERP anchor. Of the 22 studies read in full, nine are explicit about ERP. Six of them have ERP as their object of study (Nguyen et al. 2024; Martins and Belfo 2024; Gessa et al. 2023; Dziembek and Turek 2025; Kapkowicz and Wieczorkowski 2026; Saïah et al. 2023). The other three reach the threshold on frequency of mention, with ERP as a data source or a neighbouring system (Seiger et al. 2022; Wijnhoven et al. 2023; Arslan et al. 2026). Eleven mention ERP or enterprise systems incidentally, between one and six times in the body of the text (Andrews et al. 2021; Behrendt et al. 2026; Belkadi et al. 2022; Calvanese et al. 2026; Crespo Márquez and Gómez Fernández 2026; Donadello et al. 2023; Eris Maghfiroh et al. 2026; Göndöcs et al. 2025; Kumar et al. 2026; Márquez and Gómez Fernández 2026; Skolik et al. 2026). Two never use the terms (Ofoeda et al. 2024; Amarilli and Facchini 2026). Of the 22 abstract-level studies, six name ERP or an enterprise system in the title, abstract or keywords and sixteen do not. Much of the process-agility evidence is therefore about adaptable business processes in organisations that run enterprise systems, and not about ERP as the object of study. Proposition-level consequences are drawn in Section 3.5 and Section 3.9.
 
 ## 2.3 RQ1: How is ERP-enabled process agility conceptualised and characterised in the literature?
 
@@ -90,7 +90,7 @@ No study defines ERP-enabled process agility as such. Each defines agility in a 
 
 No study measures agility at the process level and at the organisational level simultaneously. The construct is either a process property or an organisational capability, and the transfer between the two is assumed.
 
-And no study examines the negative case: a process that became less agile because of its ERP. The absence is a property of the literature, not a finding about the world.
+No study examines a process that became less agile because of its ERP. The nearest case is Amarilli and Facchini (2026), where a rigid legacy policy system that is not an ERP limited how far an insurance brokerage could adapt during the Covid-19 pandemic. The absence of an ERP case is a property of the literature, not a finding about the world.
 
 ## 2.4 RQ2: Which technological capabilities does the literature identify as enabling or constraining ERP-enabled process agility?
 
@@ -100,6 +100,8 @@ The evidence identifies six capability families. They are ordered here by the st
 
 The best-evidenced capability is the capacity of the process engine to support change at execution time. Andrews et al. (2021) provide a design-level demonstration with an implemented prototype and scenarios, and Wijnhoven et al. (2023) provide an empirical demonstration that flexibility is exercised in practice. This is the only capability family in the corpus supported by both a technical and an observational study, and it is the only one where the mechanism is specified precisely enough to be tested.
 
+Donadello et al. (2023) add a related form of flexibility. Their monitoring method recommends temporal relations that a running case should satisfy, instead of one mandatory next activity, so that users keep a choice of path. It was tested offline on 22 real-life event logs, and no user acted on its recommendations.
+
 ### 2.4.2 Event-driven integration
 
 Seiger et al. (2022) and Behrendt et al. (2026) establish event-driven integration as a capability that changes the temporal structure of process response. The mechanism is architectural: separating event processing from process logic allows a process to react without the reaction being pre-modelled. Both are design-science studies evaluated in single settings, and the capability is therefore shown to be feasible but not shown to be generally effective.
@@ -107,6 +109,8 @@ Seiger et al. (2022) and Behrendt et al. (2026) establish event-driven integrati
 ### 2.4.3 Modularity and interoperability
 
 Modularity appears as an enabling capability in three places. Seiger et al. (2022) rely on layer separation; Plugge et al. (2023), in an abstract-level study, examine modularised business processes as the mechanism through which a global business services portfolio is orchestrated across plural sourcing arrangements; and Qu et al. (2026), also abstract-level, trace the evolution of manufacturing enterprise integration from connectivity to cognitive interoperability. The full-text evidence supports modularity as an architectural precondition for the other capabilities and not as an independent source of agility. Saïah et al. (2023), who report a full-text study of humanitarian supply chains, treat modularity as a dynamic capability. Their consensus model of 10 first-level and 80 second-level processes can be switched on or off, combined or resequenced, and organisations choose among four degrees of customisation. The evidence is the agreement of 14 humanitarian organisations and 19 experts on a design, and it does not observe an agility outcome, so it supports modularity as a plausible mechanism and not as an effective one.
+
+On interoperability, Belkadi et al. (2022) propose self-adapting connectors, built from ontologies and software agents, that reconfigure the links between collaborating processes when the business or technical environment changes. The framework is conceptual and has not been evaluated. At abstract level, a review by Pancote et al. (2026) reports that standard enterprise architecture frameworks fall short on adaptability.
 
 ### 2.4.4 API and service integration
 
@@ -122,19 +126,19 @@ This is where the evidence is thinnest, and the thinness is itself a result.
 
 Stream S3 retrieved 51 records, of which two met the title and abstract criteria. One of them, Ritter (2022), models cost-aware deployment of business processes across multiclouds. It was read in full on retrieval in December 2026 and excluded, because ERP appears only as an example source of messages and agility is not a construct. The other, Wang et al. (2021), describes a cloud-based advanced planning and scheduling system deployed alongside ERP and manufacturing execution systems in small and medium manufacturers. It remains abstract-level only, and the abstract does not treat agility as an outcome. S3 therefore leaves one included study and no full-text evidence.
 
-Of the 25 documents assessed at full text, two more were excluded for the same reason: one optimises business-process placement across cloud and edge for throughput and timeliness, and the other places integration processes across clouds at lowest cost, in neither case conceptualising adaptability. The pattern is consistent across the stream: the cloud and serverless literature is an engineering literature about deployment, elasticity and cost, and it does not engage the question of whether the process using it is more or less adaptable.
+Of the 30 documents assessed at full text, two more were excluded for the same reason: one optimises business-process placement across cloud and edge for throughput and timeliness, and the other places integration processes across clouds at lowest cost, in neither case conceptualising adaptability. The pattern is consistent across the stream: the cloud and serverless literature is an engineering literature about deployment, elasticity and cost, and it does not engage the question of whether the process using it is more or less adaptable.
 
 For this thesis the implication is direct. Function-as-a-service and serverless architectures cannot be presented as an established enabler of ERP-enabled process agility on this evidence. They can be presented as a plausible substrate whose relationship to agility is unexamined. Chapter Three treats it that way.
 
 ### 2.4.7 Capabilities claimed but not evidenced
 
-Three capabilities appear in the corpus as claims without supporting observation. Predictive and prescriptive analytics appears in Arslan et al. (2026) as a condition for LLM operationalisation in workflows, and in Eris Maghfiroh et al. (2026) as an enabler of BPM improvement, but no study measures an agility outcome from it. Knowledge management appears in Santoro et al. (2026) as a mediating organisational practice. Digital twins appear in the abstract-level literature but not in any full-text study in the included set.
+Three capabilities appear in the corpus as claims without an observed agility outcome. Predictive and prescriptive analytics appears in Arslan et al. (2026) as a condition for putting large language models to work in workflows, in Eris Maghfiroh et al. (2026) as an enabler of process improvement, and in Donadello et al. (2023) as a working method. The last shows that useful recommendations can be computed from event logs, not that processes adapt better when people receive them. Knowledge management appears in Santoro et al. (2026) as a mediating organisational practice. Digital twins appear in the abstract-level literature but not in any full-text study in the included set.
 
 These are reported here because a capability that is frequently claimed and never measured is a candidate for the research agenda rather than a finding.
 
 ## 2.5 RQ3: Which organisational, environmental and relational mechanisms connect those capabilities to realised process agility?
 
-Seven of the nineteen extracted findings are coded conditional: the capability produces agility only where something else is present. The conditions cluster into four mechanisms.
+Seven of the 22 extracted findings are coded conditional: the capability produces agility only where something else is present. The conditions cluster into four mechanisms.
 
 ### 2.5.1 Governance and accountability
 
@@ -154,7 +158,7 @@ Eris Maghfiroh et al. (2026) report a compatible finding from a mixed-methods st
 
 ### 2.5.4 Human and relational conditions
 
-Göndöcs et al. (2025), in a qualitative meta-analysis, find that hybrid human-AI performance is non-linear and depends on task, interaction mode and learning over time, which is to say that the relationship between AI capability and performance is shaped by how the collaboration is organised and not by the capability alone. Chen et al. (2026), at abstract level, examine training, trust and satisfaction in a mandatory cloud expense system and find that post-adoption outcomes depend on facilitating conditions and trust and not on the system's features. Sasidharan (2021), also abstract level, shows that knowledge acquired through workplace social networks reduces technostress during the use of a new and complex information system, which locates a relational condition for effective use outside the implementation project.
+Göndöcs et al. (2025), in a qualitative meta-analysis, find that hybrid human-AI performance is non-linear and depends on task, interaction mode and learning over time, which is to say that the relationship between AI capability and performance is shaped by how the collaboration is organised and not by the capability alone. Chen et al. (2026), at abstract level, examine training, trust and satisfaction in a mandatory cloud expense system and find that post-adoption outcomes depend on facilitating conditions and trust and not on the system's features. Sasidharan (2021), also abstract level, shows that knowledge acquired through workplace social networks reduces technostress during the use of a new and complex information system, which locates a relational condition for effective use outside the implementation project. In the brokerage studied by Amarilli and Facchini (2026), staff with room to act kept services running and built their own workarounds, and resilience depended on how much the information system guided each task and how much autonomy the task allowed.
 
 ### 2.5.5 Conditions that the corpus does not test
 
@@ -166,7 +170,7 @@ Nor does any study test a condition as a moderator in a design that could discon
 
 Read across the three questions, the corpus supports one proposition more strongly than any other: technological capability is necessary but never sufficient, and what converts it into process agility is the organisational capacity to govern, observe and justify process change.
 
-The pattern is visible in the relationship codes. Every study coded enabling either demonstrates a mechanism in a controlled setting (Andrews et al., 2021; Seiger et al., 2022) observes a capability being used in an organisation that had already arranged itself to use it (Ofoeda et al., 2024; Wijnhoven et al., 2023), or derives it by expert consensus (Saïah et al., 2023). Every study coded conditional names a governance, explainability or readiness condition. No study reports a capability producing agility in an organisation lacking those conditions, and none reports a condition producing agility without a capability.
+The pattern is visible in the relationship codes. The studies coded enabling show a mechanism in a demonstration or an offline test (for example Andrews et al., 2021; Seiger et al., 2022; Donadello et al., 2023), observe a capability in use in an organisation that had already arranged itself to use it (Ofoeda et al., 2024; Wijnhoven et al., 2023), derive it by expert consensus (Saïah et al., 2023), or propose it conceptually (Dziembek and Turek, 2025; Belkadi et al., 2022). Every study coded conditional names a governance, explainability or readiness condition. No study reports a capability producing agility in an organisation that lacked those conditions. One study qualifies the reverse claim. Amarilli and Facchini (2026) report that staff adapted loosely coupled tasks quickly with no new system capability, while the legacy system held back the tightly guided ones. The quick adaptation cost traceability and control, so it does not meet the definition adopted below, which requires both, but it does show that people can change a process that the technology does not support.
 
 The pattern also helps explain what the agent-based literature looks like. The design-science studies establish that autonomy is technically achievable and, in the same papers, identify governance as the main constraint. The literature has reached the organisational question more quickly than it reached the technical one, which is unusual. Chapter Three treats this as a real finding and not as a side effect of how the studies were sampled.
 
