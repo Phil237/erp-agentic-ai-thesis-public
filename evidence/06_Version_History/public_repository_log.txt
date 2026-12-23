@@ -1,3 +1,15 @@
+ef43abf | 2026-12-22 | Second screening pass: 44 included studies, updated thesis, data and workbook
+edec34b | 2026-12-22 | State that the AI second pass used shortened abstracts
+840c1e8 | 2026-12-21 | Record provenance of web-search documents: R019 and R454 full texts
+bd11bc3 | 2026-12-21 | State provenance of full-text documents obtained outside the database
+b76cbf6 | 2026-12-21 | Remove procedural note from Chapter 1; report publisher concentration of non-returned records
+f555b7b | 2026-12-21 | Add 21 Dec 2026 re-run of the 14 searches with screenshots and title comparison; state search box deviation
+a3e9935 | 2026-12-21 | Remove process notes from thesis body, replace 'firm', fix blank pages in Chapter 4
+def7aab | 2026-12-21 | Version 1.1: recomputed counts, documented queries, second-pass check, master evidence workbook
+24be7cd | 2026-12-09 | Address supervisor feedback on 4.3.2, 4.8, 5.5, 5.6 and the reference list
+524daa2 | 2026-12-08 | Consistency pass and register revision across all chapters
+d11c1e8 | 2026-12-07 | Add draft Chapters Four and Five, update grey literature log and package
+b7551dd | 2026-12-07 | Add public README, version history note and path references
 8cd3849 | 2026-12-07 | Add submission evidence folder and current manuscript (Introduction to Chapter 3, chapter 4-5 outline)
 00af74c | 2026-09-21 | docs: update SLR protocol boundary decisions
 9246e3d | 2026-09-21 | docs: add study dataset schema

@@ -3,7 +3,7 @@
 Author: Ajugonyi Ekwebe Phelim, Master of Management of Information Systems, Transport and Telecommunication Institute (TSI)
 Supervisor: Dr Aleksandrs Popovs
 Working title: ERP-Enabled Process Agility: A Systematic Literature Review of How Technology and Organisational Conditions Shape the Adaptability of ERP-Supported Business Processes
-Last updated: 7 December 2026
+Last updated: 23 December 2026
 
 ## 1. Plan in outline
 
@@ -37,17 +37,16 @@ Last updated: 7 December 2026
 | 1 to 6 Dec | Register rebuilt record by record (928 raw, 388 duplicates, 540 screened); full-text eligibility, appraisal and extraction completed; Introduction and Chapters One to Three rewritten | 03_Data_Sets, 04_Source_Code, GitHub commit log |
 | 7 Dec | Introduction and Chapters One to Three submitted to the supervisor | 02_Supervision_Log |
 | 7 Dec | Supervisor approves the theoretical positioning and the treatment of unsupported propositions; Chapters Four and Five to follow | 02_Supervision_Log |
+| 16 Dec | Pre-defence presentation | |
+| 21 to 23 Dec | Thesis revised after review: search documentation, re-run of the queries, screening consistency check, further full texts, final formatting | 06_Version_History, 08_Master_Workbook |
 
 ## 3. Remaining plan
 
 | Task | Status |
 |---|---|
-| Chapter Four outline (agreed structure, scenario, practitioner comparison) | Drafted 7 Dec |
-| Chapter Four draft | Next |
-| Chapter Five draft | After Chapter Four |
-| Consistency pass across all chapters, abstract and front matter | After Chapter Five |
-| Pre-defence | Date to be confirmed by the institution |
-| Final upload with this evidence folder | After the pre-defence |
+| Chapters Four and Five, consistency pass, abstract and front matter | Done |
+| Official title page and confirmation from the institution's portal | To be added |
+| Final upload with this evidence folder | To be done |
 
 ## 4. Working principles
 

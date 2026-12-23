@@ -2,7 +2,7 @@
 """Recompute the review counts from the screening register and the RIS exports.
 
 Run from the folder that contains 03_Data_Sets:  python3 04_Source_Code/verify_counts.py
-Every figure reported in Chapter One, Appendix D and the PRISMA diagram is re-derived here.
+Every figure reported in Chapter One, Annex 4 and the PRISMA diagram is re-derived here.
 Expected results are asserted, so the script fails loudly if the data and the thesis diverge.
 """
 import pandas as pd

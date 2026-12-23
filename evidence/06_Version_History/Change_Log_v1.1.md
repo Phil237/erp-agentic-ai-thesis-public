@@ -21,13 +21,13 @@ Trigger: a review of the submitted thesis found the methodology weakly evidenced
 | Re-run of the 14 searches | Not done | Done on 21 Dec 2026: 757 results, 740 in the November exports, 7 not in them; 180 export entries did not return; screenshots and title lists in 08_Master_Workbook/rerun_21Dec2026 | Reproducibility |
 | Search box | Recorded as title, abstract or keywords | Thesis states that the general terms box was most likely used (inferred) and that this deviates from the protocol | Explains the 7.4 per cent ERP-term share |
 
-## Update of 22 December 2026: second screening pass
+## Update of 22 December 2026: screening consistency check
 
 The figures in the table above are those of 21 December. The following replace them.
 
 | Area | Before | After | Reason |
 |---|---|---|---|
-| Second screening pass | AI model on 106 records | Author repeat screening of the same 106 records (agreement 0.74, kappa 0.47), 28 disagreements reconciled, keyword check of other exclusions; AI pass kept as an additional check | Screening check by the author |
+| Screening consistency check | AI check on shortened abstracts | AI-assisted check of the same 106 records on full available abstracts, suggestions reviewed and validated by the author (agreement 0.74, kappa 0.47), 28 disagreements reconciled, keyword check of other exclusions | Check of decision consistency; not independent dual screening |
 | Included at title and abstract | 46 | 52 (R027, R099, R105, R252, R356, R358 added) | Reconciliation and keyword check |
 | Read in full / excluded at F2 | 25 / 6 | 30 / 8 (R099, R356) | As above |
 | Included studies | 40 (19 full text, 21 abstract) | 44 (22 full text, 22 abstract) | As above |
@@ -36,3 +36,7 @@ The figures in the table above are those of 21 December. The following replace t
 | Archived documents with both an ERP and a process-agility term | 17 of 376 | 142 of 377 | Same cause |
 | Design-science evaluation rigour | Five of six rated partial | Five of seven rated partial | Recounted from the appraisal records |
 | Proposition grades | as of 21 December | unchanged | |
+
+## Update of 23 December 2026: final submission version
+
+Counts, screening decisions and proposition grades are unchanged. Front matter and a declaration on the use of generative AI were added, figures redrawn and tables reformatted, appendices renamed to annexes, the two 2026 papers by Crespo Márquez and Gómez Fernández distinguished as 2026a and 2026b, and wording about the screening consistency check corrected. Superseded build scripts, chapter drafts and the chapter planning outline were removed from the current files and remain in the commit history.
