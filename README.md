@@ -19,7 +19,7 @@ Run `python3 evidence/04_Source_Code/verify_counts.py`. It recomputes the screen
 
 ## Version
 
-Version 1.3 (tag `v1.3-final`, 23 December 2026) is the final submission version of the thesis and its evidence. It reports 540 screened records and 44 included studies (22 read in full, 22 at abstract level). `evidence/06_Version_History/Change_Log_v1.1.md` lists the changes since version 1.0.
+Version 1.3 (tag `v1.3-final`, 23 December 2026) is the final submission version of the thesis and its evidence. It reports 540 screened records and 44 included studies (22 read in full, 22 at abstract level). `evidence/06_Version_History/Change_Log_v1.1.md` lists the changes since version 1.0. The PDF and Word copies here include the institution title pages, with the student code left blank, and a placeholder for the confirmation page.
 
 The use of generative AI is described in the declaration included in the thesis.
 

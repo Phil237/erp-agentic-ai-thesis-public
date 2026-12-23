@@ -45,7 +45,7 @@ Last updated: 23 December 2026
 | Task | Status |
 |---|---|
 | Chapters Four and Five, consistency pass, abstract and front matter | Done |
-| Official title page and confirmation from the institution's portal | To be added |
+| Official title page and confirmation from the institution's portal | Title pages added (student code blanked in this public copy); confirmation page to be added |
 | Final upload with this evidence folder | To be done |
 
 ## 4. Working principles
